@@ -1,0 +1,4 @@
+lxml>=5.0
+verovio>=4.0
+numpy>=1.26
+pytest>=8.0

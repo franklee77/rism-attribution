@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local downloaded data, indexes, and scratch outputs (not committed)
+data/rism/
+data/breitkopf/scans/
+catalogs/*/scans/
+out/
+tmp/
+scratch/
+*.sqlite
+*.sqlite3
+*.marcxml
+*.mrc
