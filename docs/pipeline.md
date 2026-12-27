@@ -20,7 +20,7 @@ My goal was to build a systematic, rigorously calibrated bridge between **all 22
 
 ## 2. Architecture Overview
 
-The workflow splits into two halves: an **extraction & triage pipeline** (Stages 1–4 and 6) and an **open, 100% offline symbolic matching engine** (Stage 5, published in this repository), followed by **multi-model adversarial auditing** (Stage 7).
+The workflow splits into two halves: an **extraction & triage pipeline** (Stages 1–4 and 6) and an **open, deterministic symbolic matching engine** (Stage 5, published in this repository), followed by **multi-model adversarial auditing** (Stage 7).
 
 ```text
   MDZ Munich IIIF Scans (22 Breitkopf vols)       RISM Open Bulk MARCXML (1.66M records)
@@ -44,7 +44,7 @@ The workflow splits into two halves: an **extraction & triage pipeline** (Stages
             (pae.py + strict Verovio engraving                       │
              + interior-bar beat-sum checks)                         │
                      │                                               │
-                     └────────────► [Stage 5] Offline Multi-Signal Matcher ◄────────────┘
+                     └────────────► [Stage 5] Multi-Signal RISM Matcher ◄────────────┘
                                      (rism_attribution/match.py)
                                                      │
                                                      ▼
@@ -104,8 +104,8 @@ Vision models make subtle musical mistakes—missing a dot, dropping a ledger li
 2. **Strict Verovio Engraving Check (`rism_attribution/verify_omr.py`):** Every PAEC string is compiled through **Verovio**; any warning fails validation.
 3. **Interior-Bar Beat-Sum Validator:** Checks that complete interior measures sum to the declared time signature (catching dropped beats or misread flags). Failures are flagged and re-inspected against the scan pixels.
 
-### Stage 5: Offline Multi-Signal RISM Matching *(Open in This Repo — No LLM)*
-This is the core matching engine published in `rism_attribution/` and `scripts/search_rism.py`. It uses pure deterministic Python, SQLite, and NumPy—no LLM and no API keys—running **100% locally** against RISM's open bulk MARCXML export:
+### Stage 5: Multi-Signal RISM Matching *(Open in This Repo — Deterministic Python)*
+This is the core matching engine published in `rism_attribution/` and `scripts/search_rism.py`. It runs locally in deterministic Python, SQLite, and NumPy against RISM's open bulk MARCXML export:
 
 1. **Streaming MARCXML Ingest (`rism_ingest.py`):** Streams RISM's compressed bulk export into a local SQLite database (`1.66M` records, `2.15M` musical incipits, `292,716` *Anonymus*) and builds a compact CSR inverted index of **transposition-invariant chromatic 4-grams** (plus grace-note-inclusive variants) and **diatonic 5-grams**.
 2. **Rarity Weighting (Corpus IDF) & Cliché Gating:** Common 18th-century formulas—like a plain C-major triad fanfare or a descending scale—appear in thousands of unrelated pieces. Every 4-gram is weighted by its **Inverse Document Frequency (IDF)** across all 2.15M RISM incipits, and low-entropy/formulaic openings are automatically gated into `AMBIGUOUS_FORMULA` rather than producing false attribution claims.
@@ -153,7 +153,7 @@ I subjected my top candidates for rediscovered manuscripts to an **adversarial c
 
 Each auditor was instructed to *try to disprove* every candidate by checking:
 1. **The raw pixels** of both the cropped incipit and the full Breitkopf page,
-2. **Live `rism.online` MARC records** (which expose copyists, historical shelfmarks, watermarks, and recent scholarship not flattened into my offline SQLite table),
+2. **Live `rism.online` MARC records** (which expose copyists, historical shelfmarks, watermarks, and recent scholarship not flattened into my local SQLite table),
 3. **Whole-set sibling works** (checking whether Works I, II, III in the same Breitkopf commercial set confirm or contradict the composer heading),
 4. **Every inner movement** of multi-movement anonymous manuscripts against all 2.15M RISM incipits, and
 5. **External thematic catalogues & digitized primary sources** (e.g., Kaiser 1962 for Stamitz, Kade 1893 for Schwerin, Eitner, Manuscriptorium facsimiles).
@@ -174,7 +174,7 @@ This adversarial step revealed errors that disqualified several leading candidat
 - **All 22 cleaned Breitkopf JSONL volumes (`11,868` incipits)** in a uniform, deduplicated 4-block schema (`catalogs/breitkopf/volumes/`). I hope this will be useful to anyone who wants to search the Breitkopf catalogues!
 - **Illustrated findings showcase (`FINDINGS.md`)** with cropped Breitkopf scan excerpts, Verovio-rendered RISM incipits, plain-English evidence summaries, and explicit verification caveats.
 - **Playable modern edition** of Maria Teresa Agnesi's *Sonata in G major* (`findings/breitkopf/agnesi_sonata_g/`).
-- **100% offline, zero-API-key RISM search & benchmark tools** (`rism_attribution/`, `scripts/fetch_rism.py`, `scripts/search_rism.py`, `scripts/eval_matcher.py`), so anyone can index RISM locally and test their own queries or future thematic catalogues.
+- **Local RISM search & benchmark tools** (`rism_attribution/`, `scripts/fetch_rism.py`, `scripts/search_rism.py`, `scripts/eval_matcher.py`), so anyone can index RISM locally and test their own queries or future thematic catalogues.
 
 ### Where Musicologists & Archivists Can Help
 Computation can narrow 2.15 million incipits down to a handful of extraordinary candidates, but **final confirmation still lives in physical books and undigitized archives**. In particular, my flagship leads still need offline checks of printed thematic catalogues (such as Pfeiffer's 1988 *FaWV* for Fasch, Rhodes 1983/1994 for Stamitz/Schwerin, LaRue Vol. 1 for Fiorillo, and Carrer & Petrucci 2003–2007 / Šedivá 2023 for Agnesi) and scans of undigitized manuscripts in Rudolstadt (`D-RUl SH 598`), Schwerin (`D-SWl Mus.346`), Melk (`A-M VI 1231`), and Trondheim (`N-T XM 120`).
