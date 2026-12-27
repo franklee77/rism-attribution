@@ -252,7 +252,11 @@ def _load_all_breitkopf() -> List[dict]:
 
 
 def eval_brookb_recall(matcher: RISMMatcher, bk_items: List[dict]) -> dict:
-    """Pair held-out [BrookB 1966] RISM incipits with same-composer Breitkopf entries (>=7 iv, align>=0.90) & test recall."""
+    """Measure retrieval/classification recall on pre-filtered high-similarity [BrookB 1966] pairs.
+
+    Pairs are selected via `_local_align_intervals` (align>=0.90, rhythm>=0.70, offset<=1, len>=7),
+    so this evaluates inverted-index retrieval & classification rather than unconstrained recall.
+    """
     rows = matcher.conn.execute(
         """
         SELECT i.rism_id, i.clef, i.key_sig, i.time_sig, i.pae_raw, i.chrom_iv, i.diat_iv, i.dur_ratios,
@@ -374,7 +378,7 @@ def _make_reversed_decoy(item: dict) -> Optional[dict]:
         return None
     midis = [n.midi for n in main]
     durs = [n.ioi for n in main]
-    # Reverse pitch sequence while keeping original rhythm & starting register!
+    # Reverse pitch sequence while keeping original rhythm & register (explicit accidentals; key_sig cleared)
     rev_midis = list(reversed(midis))
     pae = _notes_to_pae(rev_midis, durs)
     d = dict(item)

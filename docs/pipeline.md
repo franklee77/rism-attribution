@@ -118,12 +118,19 @@ This is the core matching engine published in `rism_attribution/` and `scripts/s
 5. **Classification & Confidence Tiers:** Every entry is assigned to one of 7 buckets (`KNOWN_CONCORDANCE`, `ANONYMUS_CONCORDANCE_CANDIDATE`, `ATTRIBUTION_CONFLICT`, `BREITKOPF_ANONYMO_IDENTIFIED`, `AMBIGUOUS_FORMULA`, `ALREADY_NOTED_IN_RISM`, `UNMATCHED`) and a confidence tier (`TIER_A_HIGH`, `TIER_B_REVIEW`, `TIER_C_LOW`).
 
 #### Empirical Calibration Benchmarks (`scripts/eval_matcher.py`)
-Rather than trusting intuition, I calibrated Stage 5 against ground-truth references and synthetic decoys:
-- **Held-out `[BrookB 1966]` Recall:** **`98.76%`** (`159 / 161` known Breitkopf–RISM concordances already cited in Barry Brook's 1966 edition recovered automatically).
-- **Empirical Decoy False Discovery Rate (`n = 3,000` decoys):**
-  - **`2.21%`** `TIER_A_HIGH` false-hit rate on 1,500 **pitch-reversed decoys** (exact key, meter, and rhythm preserved, pitch intervals negated).
-  - **`0.00%`** `TIER_A_HIGH` false-hit rate on 1,500 **chimeric decoys** (splicing the first half of one real incipit onto the second half of another in the same key and meter).
+Rather than trusting intuition, I calibrated Stage 5 against pre-filtered `[BrookB 1966]` concordances and synthetic decoys on the finalized 22-volume dataset (full machine-readable output and RISM snapshot provenance in [`docs/benchmark_v3.json`](benchmark_v3.json)):
+- **Pre-filtered `[BrookB 1966]` Retrieval Benchmark (`n = 180` pairs):** **`96.11%`** top-10 exact target RISM ID retrieval (`173 / 180`) and **`98.89%`** `KNOWN_CONCORDANCE` classification (`178 / 180`; `67.22%` `TIER_A_HIGH`). *Methodological caveat:* because candidate `[BrookB 1966]` pairs are pre-selected with the matcher's own local-alignment threshold (`align >= 0.90`, `rhythm >= 0.70`, `offset <= 1`, `len >= 7`), this measures **inverted-index retrieval and classification recall on high-similarity pairs**, not unconstrained end-to-end recall across all Brook concordances (including shorter, ornamented, or noisy incipits).
+- **Synthetic Decoy Benchmark (`n = 1,500` real, `1,500` pitch-reversed, `1,500` chimeric; `seed = 42`):**
+  - **Pitch-reversed decoys (`n = 1,500`):** **`0.20%`** raw `TIER_A_HIGH` discovery false-hit rate (`3 / 1,500`), corresponding to an estimated **`2.23%`** `TIER_A_HIGH` discovery FDR (against a `4.93%` real `TIER_A_HIGH` discovery rate, `p_non_known = 0.5493`).
+  - **Chimeric decoys (`n = 1,500`):** **`0.00%`** raw `TIER_A_HIGH` discovery false-hit rate (`0 / 1,500`; 95% binomial upper confidence bound `~0.20%`) and **`0.00%`** estimated `TIER_A_HIGH` discovery FDR.
+  - *Methodological caveats:* both decoy generators serialize pitches with explicit accidentals and clear `key_sig` metadata (preserving pitch-class content and rhythm, not the key-signature field), and synthetic reversed/spliced decoys are an easier negative control than genuinely distinct 18th-century works sharing common clichés, key, meter, and scoring.
 - **22-Volume Corpus Totals (`11,868` incipits):** `5,000` `KNOWN_CONCORDANCE` (`2,754` `TIER_A_HIGH`), `162` `ANONYMUS_CONCORDANCE_CANDIDATE` (`45` `TIER_A_HIGH`), `986` `ATTRIBUTION_CONFLICT` (`453` `TIER_A_HIGH`), `70` `BREITKOPF_ANONYMO_IDENTIFIED` (`51` `TIER_A_HIGH`), `881` `AMBIGUOUS_FORMULA`, `1` `ALREADY_NOTED_IN_RISM`, `4,768` `UNMATCHED`.
+
+#### Reproducibility & RISM Snapshot Provenance
+All matching results and benchmarks in this repository were generated against a single archived RISM bulk MARCXML snapshot (full metadata in [`docs/benchmark_v3.json`](benchmark_v3.json)):
+- **RISM Bulk Export:** `source-latest.xml.gz` (RISM `modified_date`: **`2026-12-01`**, downloaded `2026-12-25T11:24:29Z`, `563,456,802` bytes)
+- **SHA-256:** `f49a4c15b7f9b4cc74312b3a27ff03d99201b92715fc8bef8d5b5acd34017205`
+- **Indexed SQLite Counts:** `1,659,551` sources (`350,349` `is_anonymus=1` total; `258,402` anonymous sources carrying `366,424` encoded incipits), `2,152,716` total musical incipits (`2,152,532` parsed cleanly).
 
 ### Stage 6: Automated Verification Gates (`gemini-decision-2`) & Known Blind Spots
 High-tier `ANONYMUS` hits next pass two calibrated automated checks powered by **`gemini-decision-2`** (Gemini Decisions 2 API):

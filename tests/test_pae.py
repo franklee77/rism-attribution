@@ -172,3 +172,44 @@ def test_rest_aware_ioi_prevents_bernasconi_graupner_collapse():
     # Bernasconi IOIs: [0.5, 0.25, 0.25, 0.5, 0.25] -> ratios [-1.0, 0.0, 1.0, -1.0]
     assert bf["duration_ratios"] == [-1.0, 0.0, 1.0, -1.0]
     assert bf["duration_ratios"] != gf["duration_ratios"][:4]
+
+
+def test_dataset_features_match_current_parser():
+    """Every stored Breitkopf JSONL record must match the current PAEC parser."""
+    import json
+
+    vol_dir = _ROOT / "catalogs" / "breitkopf" / "volumes"
+    if not vol_dir.exists():
+        vol_dir = _ROOT / "data" / "breitkopf" / "extracted"
+    if not vol_dir.exists():
+        return
+
+    jsonl_files = sorted(vol_dir.glob("*.jsonl"))
+    assert len(jsonl_files) == 22
+
+    checked = 0
+    for path in jsonl_files:
+        with path.open(encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                notat = rec.get("notation") or {}
+                feats = rec.get("features") or rec.get("search_features") or {}
+                clef = notat.get("clef") or rec.get("clef") or "G-2"
+                key_sig = notat.get("key_sig") if notat.get("key_sig") is not None else (rec.get("key_sig") or "")
+                time_sig = notat.get("time_sig") if notat.get("time_sig") is not None else (rec.get("time_sig") or "")
+                pae_soprano = notat.get("pae_soprano") if notat.get("pae_soprano") is not None else (rec.get("pae_soprano") or "")
+
+                expected = parse_pae(pae_soprano, clef=clef, key_sig=key_sig, time_sig=time_sig).to_features()
+                rid = rec.get("id")
+                assert feats.get("inferred_key") == infer_key_from_sig(key_sig), f"{rid}: inferred_key mismatch"
+                assert feats.get("note_count") == expected["note_count"], f"{rid}: note_count mismatch"
+                assert feats.get("midi_pitches") == expected["midi_pitches"], f"{rid}: midi_pitches mismatch"
+                assert feats.get("chromatic_intervals") == expected["chromatic_intervals"], f"{rid}: chromatic_intervals mismatch"
+                assert feats.get("diatonic_intervals") == expected["diatonic_intervals"], f"{rid}: diatonic_intervals mismatch"
+                assert feats.get("duration_ratios") == expected["duration_ratios"], f"{rid}: duration_ratios mismatch"
+                checked += 1
+
+    assert checked == 11868

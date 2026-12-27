@@ -1,0 +1,161 @@
+{
+  "rism_snapshot": {
+    "source_url": "https://rism.digital/exports/source-latest.xml.gz",
+    "rism_modified_date": "2026-12-01",
+    "downloaded_at_utc": "2026-12-25T11:24:29Z",
+    "bytes": 563456802,
+    "sha256": "f49a4c15b7f9b4cc74312b3a27ff03d99201b92715fc8bef8d5b5acd34017205",
+    "sha1_from_rism_files_json": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
+    "sqlite_counts": {
+      "sources": 1659551,
+      "anonymus_sources_total": 350349,
+      "anonymus_sources_with_incipit": 258402,
+      "incipits_total": 2152716,
+      "incipits_parsed_ok": 2152532,
+      "anonymus_incipits": 366424,
+      "brook_ref_sources": 456
+    }
+  },
+  "breitkopf_corpus": {
+    "volumes": 22,
+    "records": 11868,
+    "command": "python scripts/eval_matcher.py --n-decoys 1500 --seed 42 --out-json docs/benchmark_v3.json"
+  },
+  "verovio_parity": {
+    "n_evaluated": 344,
+    "pitch_exact": 343,
+    "pitch_pct": 99.71,
+    "rhythm_ioi_exact": 342,
+    "rhythm_ioi_pct": 99.42
+  },
+  "brookb_recall": {
+    "note": "Pre-filtered high-similarity [BrookB 1966] pairs (align>=0.90, rhythm>=0.70, offset<=1, len>=7); measures inverted-index retrieval & classification recall rather than unconstrained end-to-end recall.",
+    "n_pairs": 180,
+    "retrieved_top10": 173,
+    "retrieved_top10_pct": 96.11,
+    "known_concordance": 178,
+    "known_concordance_pct": 98.89,
+    "tier_a_pct": 67.22
+  },
+  "cohorts": {
+    "real": {
+      "label": "real_breitkopf",
+      "n": 1500,
+      "elapsed_sec": 202.8,
+      "buckets": {
+        "KNOWN_CONCORDANCE": 676,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 20,
+        "ATTRIBUTION_CONFLICT": 129,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 132,
+        "UNMATCHED": 543
+      },
+      "bucket_pcts": {
+        "KNOWN_CONCORDANCE": 45.07,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 1.33,
+        "ATTRIBUTION_CONFLICT": 8.6,
+        "ALREADY_NOTED_IN_RISM": 0.0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0.0,
+        "AMBIGUOUS_FORMULA": 8.8,
+        "UNMATCHED": 36.2
+      },
+      "discovery_all": 149,
+      "discovery_all_pct": 9.93,
+      "tier_a_buckets": {
+        "KNOWN_CONCORDANCE": 364,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 3,
+        "ATTRIBUTION_CONFLICT": 71,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 0,
+        "UNMATCHED": 0
+      },
+      "tier_a_discovery": 74,
+      "tier_a_discovery_pct": 4.93
+    },
+    "reversed": {
+      "label": "reversed_decoys",
+      "n": 1500,
+      "elapsed_sec": 173.5,
+      "buckets": {
+        "KNOWN_CONCORDANCE": 18,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 15,
+        "ATTRIBUTION_CONFLICT": 46,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 81,
+        "UNMATCHED": 1340
+      },
+      "bucket_pcts": {
+        "KNOWN_CONCORDANCE": 1.2,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 1.0,
+        "ATTRIBUTION_CONFLICT": 3.07,
+        "ALREADY_NOTED_IN_RISM": 0.0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0.0,
+        "AMBIGUOUS_FORMULA": 5.4,
+        "UNMATCHED": 89.33
+      },
+      "discovery_all": 61,
+      "discovery_all_pct": 4.07,
+      "tier_a_buckets": {
+        "KNOWN_CONCORDANCE": 1,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 1,
+        "ATTRIBUTION_CONFLICT": 2,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 0,
+        "UNMATCHED": 0
+      },
+      "tier_a_discovery": 3,
+      "tier_a_discovery_pct": 0.2
+    },
+    "chimeric": {
+      "label": "chimeric_decoys",
+      "n": 1500,
+      "elapsed_sec": 134.1,
+      "buckets": {
+        "KNOWN_CONCORDANCE": 2,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 34,
+        "ATTRIBUTION_CONFLICT": 28,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 12,
+        "UNMATCHED": 1424
+      },
+      "bucket_pcts": {
+        "KNOWN_CONCORDANCE": 0.13,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 2.27,
+        "ATTRIBUTION_CONFLICT": 1.87,
+        "ALREADY_NOTED_IN_RISM": 0.0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0.0,
+        "AMBIGUOUS_FORMULA": 0.8,
+        "UNMATCHED": 94.93
+      },
+      "discovery_all": 62,
+      "discovery_all_pct": 4.13,
+      "tier_a_buckets": {
+        "KNOWN_CONCORDANCE": 0,
+        "ANONYMUS_CONCORDANCE_CANDIDATE": 0,
+        "ATTRIBUTION_CONFLICT": 0,
+        "ALREADY_NOTED_IN_RISM": 0,
+        "BREITKOPF_ANONYMO_IDENTIFIED": 0,
+        "AMBIGUOUS_FORMULA": 0,
+        "UNMATCHED": 0
+      },
+      "tier_a_discovery": 0,
+      "tier_a_discovery_pct": 0.0
+    }
+  },
+  "fdr_summary": {
+    "note": "Decoy generators preserve pitch-class content and rhythm using explicit accidentals while clearing key_sig metadata. 0/1500 observed chimeric false hits has a ~0.20% binomial 95% upper confidence bound.",
+    "p_non_known_real": 0.5493,
+    "overall_discovery_fdr_reversed_pct": 22.52,
+    "overall_discovery_fdr_chimeric_pct": 22.85,
+    "tier_a_discovery_fdr_reversed_pct": 2.23,
+    "tier_a_discovery_fdr_chimeric_pct": 0.0,
+    "tier_a_raw_fp_rate_reversed_pct": 0.2,
+    "tier_a_raw_fp_rate_chimeric_pct": 0.0,
+    "tier_a_raw_fp_chimeric_95pct_upper_bound_pct": 0.2
+  }
+}
