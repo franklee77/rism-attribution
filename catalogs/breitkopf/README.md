@@ -12,7 +12,7 @@ Rather than storing bare melody strings alone, every record combines four layers
 
 ## Files in This Folder
 
-- **[`index.html`](index.html)** — Interactive browser explorer covering all 22 volumes (5 sample entries per volume pre-loaded for offline viewing, live Verovio sheet-music rendering of every incipit, one-click loading and pagination of full `.jsonl` volumes, a searchable 1,307-composer index, and raw JSON inspection).
+- **[Live Interactive Explorer (GitHub Pages)](https://franklee77.github.io/rism-attribution/catalogs/breitkopf/)** ([`index.html`](index.html)) — Interactive browser explorer covering all 22 volumes (auto-loads full `.jsonl` volumes over HTTPS with 5 sample entries pre-loaded for offline viewing, live Verovio sheet-music rendering of every incipit, pagination, a searchable 1,307-composer index, and raw JSON inspection).
 - **[`catalog.json`](catalog.json)** — Volume-level index with Bayerische Staatsbibliothek (`bsb_id`) identifiers, call numbers, publication years, genres, and MDZ Munich IIIF manifest URLs.
 - **`volumes/*.jsonl`** — 22 newline-delimited JSON files (`part1_1762_sinfonie.jsonl` through `supp16_1785_87.jsonl`), one record per musical incipit (`15.1 MB` total).
 
