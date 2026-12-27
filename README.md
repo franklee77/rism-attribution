@@ -14,7 +14,7 @@ This repository brings together three pieces:
 
 | # | Composer | Work | Matched RISM Source | Highlight |
 |---:|---|---|---|---|
-| 1 | [**Maria Teresa Agnesi**](FINDINGS.md#1-maria-teresa-agnesi--harpsichord-sonata-ii-in-g-major) | Harpsichord Sonata II in G major | `CZ-Pu 59 R 3876` (Prague) | Complete 48-bar work recovered ([PDF](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.pdf) · [MIDI](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.mid)) |
+| 1 | [**Maria Teresa Agnesi**](FINDINGS.md#1-maria-teresa-agnesi--harpsichord-sonata-ii-in-g-major) | Harpsichord Sonata II in G major | `CZ-Pu 59 R 3876` (Prague) | Listed lost in Grove/Wikipedia; complete 48-bar work recovered ([PDF](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.pdf) · [MIDI](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.mid)) |
 | 2 | [**Johann Friedrich Fasch**](FINDINGS.md#2-johann-friedrich-fasch--musique-de-table-in-g-major) | *Musique de Table* in G major | `D-RUl SH 598` (Rudolstadt) | 16/16 unique match + exact subtitle; signed by E. L. Gerber (1776) |
 | 3 | [**Carl Stamitz**](FINDINGS.md#3-carl-stamitz--bassoon-concerto-i-in-f-major) | Bassoon Concerto I in F major | `D-SWl Mus.346` (Schwerin) | Listed *verschollen* ("completely lost") in Kaiser (1962) |
 | 4 | [**Wilhelm Gottfried Enderle**](FINDINGS.md#4-wilhelm-gottfried-enderle--violin-concerto-in-a-major) | Violin Concerto in A major | `A-M VI 1231` (Melk Abbey) | Unique 9-note triplet fingerprint; all 5 parts survive complete |
