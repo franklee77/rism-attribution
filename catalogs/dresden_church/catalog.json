@@ -1,0 +1,4249 @@
+{
+  "collection": "dresden_catholic_court_church",
+  "volumes": {
+    "sbb_1765": {
+      "slug": "sbb_1765",
+      "title": "Catalogo [Thematico] della Musica di Chiesa catholica in Dresda (1765)",
+      "repository": "Staatsbibliothek zu Berlin (D-B)",
+      "shelfmark": "Mus.ms.theor. Kat. 186",
+      "identifier": "PPN828245908",
+      "year": "1765",
+      "license": "Public Domain Mark 1.0",
+      "manifest_url": "https://content.staatsbibliothek-berlin.de/dc/PPN828245908/manifest",
+      "purl": "http://resolver.staatsbibliothek-berlin.de/SBB0001A38800000000",
+      "music_canvas_start": 7,
+      "music_canvas_end": 176,
+      "manifest_path": "data/dresden_church/sbb_1765/manifest.json",
+      "manifest_label": "Schürer, Johann Georg: CATALOGO | [erg. von Poelchau: Thematico] | della | Musica di Chiesa | [Poelchau: catholica in Dresda] | composta | Da diversi Autori | secondo l'Alfabetto | [Poelchau: 1765 | (Zum Theil von der Hand des Churfürstl. Kirchen- | componisten J.G. Schürer)]",
+      "canvas_count": 182,
+      "music_page_count": 170,
+      "downloaded_count": 170,
+      "total_bytes": 167218194,
+      "pages": [
+        {
+          "canvas_index": 1,
+          "file": "p001.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p001.jpg",
+          "iiif_label": "-  [1]",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Vorderdeckel"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0001/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 2,
+          "file": "p002.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p002.jpg",
+          "iiif_label": "II [2]",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Spiegel"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0002/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 3,
+          "file": "p003.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p003.jpg",
+          "iiif_label": "III [3]",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Vorsatz",
+            "Titelblatt"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0003/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 4,
+          "file": "p004.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p004.jpg",
+          "iiif_label": "IV [4]",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Vorsatz"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0004/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 5,
+          "file": "p005.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p005.jpg",
+          "iiif_label": "1r [5]",
+          "folio_or_page": "1r",
+          "section": "front_matter",
+          "structures": [
+            "Titelblatt"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0005/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 6,
+          "file": "p006.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p006.jpg",
+          "iiif_label": "1v [6]",
+          "folio_or_page": "1v",
+          "section": "front_matter",
+          "structures": [
+            "Titelblatt"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0006/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 7,
+          "file": "p007.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p007.jpg",
+          "iiif_label": "2r [7]",
+          "folio_or_page": "2r",
+          "section": "music",
+          "structures": [],
+          "bytes": 699456,
+          "sha256": "c2527c25cda7bb2459546634e3202b1a8b707b325f08085c8165c60b91ced966",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0007/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 8,
+          "file": "p008.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p008.jpg",
+          "iiif_label": "2v [8]",
+          "folio_or_page": "2v",
+          "section": "music",
+          "structures": [],
+          "bytes": 695121,
+          "sha256": "e8041cc7e223d5ba1db84b9bf71c95af9bbc2aaf56a02379fe308f00f2c04bff",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0008/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 9,
+          "file": "p009.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p009.jpg",
+          "iiif_label": "3r [9]",
+          "folio_or_page": "3r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 998014,
+          "sha256": "4fa0e9de769392600d81286a24fa6d3109b8deb0b0cb9e13d782258322779ab4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0009/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 10,
+          "file": "p010.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p010.jpg",
+          "iiif_label": "3v [10]",
+          "folio_or_page": "3v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1023903,
+          "sha256": "f2c7ce5ff090d61052d1f1033b553e6a722bc8ff1addf45e968565e0df59fa28",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0010/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 11,
+          "file": "p011.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p011.jpg",
+          "iiif_label": "4r [11]",
+          "folio_or_page": "4r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1022347,
+          "sha256": "f078173b573f90daa533a5dc81501a0e15d6fbc1ca2149776743cfdf94f0e106",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0011/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 12,
+          "file": "p012.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p012.jpg",
+          "iiif_label": "4v [12]",
+          "folio_or_page": "4v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1038202,
+          "sha256": "cc824d7a04d30cc3dad72d77c2eed0ad0233560551463a54c70e39779d93a587",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0012/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 13,
+          "file": "p013.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p013.jpg",
+          "iiif_label": "5r [13]",
+          "folio_or_page": "5r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1063929,
+          "sha256": "736570ad2eb8daaa98784f211ab1f77c5954b92466aa4477c995558e66a44612",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0013/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 14,
+          "file": "p014.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p014.jpg",
+          "iiif_label": "5v [14]",
+          "folio_or_page": "5v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1043534,
+          "sha256": "f506de250aa4da2ea20fb0b1d0506bb1fc3b9afaca3930e60925046475d0e816",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0014/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 15,
+          "file": "p015.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p015.jpg",
+          "iiif_label": "6r [15]",
+          "folio_or_page": "6r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1041951,
+          "sha256": "d7a2cae65884736d5676f119ef1af53943e9afbac9ed1c4f97f60b3bfc23345f",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0015/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 16,
+          "file": "p016.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p016.jpg",
+          "iiif_label": "6v [16]",
+          "folio_or_page": "6v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 902480,
+          "sha256": "e5e4a61c61b04bca91088247297d38d3c8db0f5e3ac968cad4092bc4b8c305bf",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0016/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 17,
+          "file": "p017.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p017.jpg",
+          "iiif_label": "7r [17]",
+          "folio_or_page": "7r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 936044,
+          "sha256": "ad48795f682b1fffd9897792ce99d34a3a771432038e06640ecb5e2f9f0f9f45",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0017/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 18,
+          "file": "p018.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p018.jpg",
+          "iiif_label": "7v [18]",
+          "folio_or_page": "7v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1020627,
+          "sha256": "63b09a14e98d1210387a1d63597788cd2b1e5dd14afec307abb025948d61f3fc",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0018/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 19,
+          "file": "p019.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p019.jpg",
+          "iiif_label": "8r [19]",
+          "folio_or_page": "8r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 996432,
+          "sha256": "70a2ce36efc1efaf8ed3dc0f0ab7d17998b7f6031a2746c036633df74eb2ebae",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0019/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 20,
+          "file": "p020.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p020.jpg",
+          "iiif_label": "8v [20]",
+          "folio_or_page": "8v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1017413,
+          "sha256": "23c414fa49161b486dde43efa71641115679a527b371521eef0309432560a3f9",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0020/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 21,
+          "file": "p021.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p021.jpg",
+          "iiif_label": "9r [21]",
+          "folio_or_page": "9r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1008527,
+          "sha256": "e48e6cec7f9baf599168e243241ed21cd3d5965f57faa67911c212a64467ea0c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0021/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 22,
+          "file": "p022.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p022.jpg",
+          "iiif_label": "9v [22]",
+          "folio_or_page": "9v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 985001,
+          "sha256": "40a9a01386b47e9868b69f3bb9707bf12dd602c9b407573be7b03b7fd67f2d8f",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0022/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 23,
+          "file": "p023.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p023.jpg",
+          "iiif_label": "10r [23]",
+          "folio_or_page": "10r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1033113,
+          "sha256": "9e2e7d8031c8b1a0a7c3a02f3f3f1bb9a70f629ed44c2798029d8643a7afb1bd",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0023/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 24,
+          "file": "p024.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p024.jpg",
+          "iiif_label": "10v [24]",
+          "folio_or_page": "10v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 818055,
+          "sha256": "28134170a024ea4791d2efcd3ffd8d55a5a6d07acf32b2fd44b2c92b8b56d1b5",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0024/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 25,
+          "file": "p025.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p025.jpg",
+          "iiif_label": "11r [25]",
+          "folio_or_page": "11r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 789455,
+          "sha256": "87bb23b1f1abf4f6fd5bb6a152e6986a4481fddcf2862e43f7c2018d1a9d52aa",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0025/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 26,
+          "file": "p026.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p026.jpg",
+          "iiif_label": "11v [26]",
+          "folio_or_page": "11v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1036379,
+          "sha256": "48a1433c64624aec63ffab3d9b9fa917b95612657ea09219e22a2a594cd39a66",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0026/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 27,
+          "file": "p027.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p027.jpg",
+          "iiif_label": "12r [27]",
+          "folio_or_page": "12r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1018225,
+          "sha256": "fa021751e70f35db632a85b6fd5021af6ac79cabaeb6a37e1eb6ba84a14067ee",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0027/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 28,
+          "file": "p028.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p028.jpg",
+          "iiif_label": "12v [28]",
+          "folio_or_page": "12v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1034295,
+          "sha256": "b469abdc64ad5b0d2df372ec27c1ed5df2d979432c1ad9f915836dfd26a5bdd7",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0028/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 29,
+          "file": "p029.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p029.jpg",
+          "iiif_label": "13r [29]",
+          "folio_or_page": "13r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1048019,
+          "sha256": "5727ae809f93fb699bff8b128350e875d1163cf30bca5650fc8f02986a6d77e1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0029/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 30,
+          "file": "p030.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p030.jpg",
+          "iiif_label": "13v [30]",
+          "folio_or_page": "13v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 957502,
+          "sha256": "99f316e3c47ade79abb041ff0f5f03e46384cc3cf9400fab44b662f65a7fcfb1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0030/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 31,
+          "file": "p031.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p031.jpg",
+          "iiif_label": "14r [31]",
+          "folio_or_page": "14r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1068735,
+          "sha256": "2f4902a4c7f74635e5bc0d4a771a3831175cb1056f49bfc3ac5c9ba89698685d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0031/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 32,
+          "file": "p032.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p032.jpg",
+          "iiif_label": "14v [32]",
+          "folio_or_page": "14v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1063406,
+          "sha256": "9333672e1cd6934d0d1ee33ccdebcb4f9783cde30f3fc13b7c14ee73252f80b6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0032/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 33,
+          "file": "p033.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p033.jpg",
+          "iiif_label": "15r [33]",
+          "folio_or_page": "15r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1063021,
+          "sha256": "49b96f67490943a4e738db87969ff7bed8b11498fdab313d2313cbe3b7885f2b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0033/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 34,
+          "file": "p034.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p034.jpg",
+          "iiif_label": "15v [34]",
+          "folio_or_page": "15v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1056333,
+          "sha256": "0284aedf223402478c5c428ca671805f893723c9a9b99a22e8db18638b08a872",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0034/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 35,
+          "file": "p035.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p035.jpg",
+          "iiif_label": "16r [35]",
+          "folio_or_page": "16r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1035129,
+          "sha256": "7a14cdfa4999bc4ca3bc5b459583ef3b0537fe002830f6f645d4eb747b181586",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0035/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 36,
+          "file": "p036.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p036.jpg",
+          "iiif_label": "16v [36]",
+          "folio_or_page": "16v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1047709,
+          "sha256": "62d0a60c9998a6bb4013ecb3a784650bd100676ac52e6dcd2d545ce26e84da82",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0036/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 37,
+          "file": "p037.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p037.jpg",
+          "iiif_label": "17r [37]",
+          "folio_or_page": "17r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1026877,
+          "sha256": "b458338b9f5f4576feb325c2be51765743f4e8ab5c3a89d9919cebb495a6fec1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0037/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 38,
+          "file": "p038.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p038.jpg",
+          "iiif_label": "17v [38]",
+          "folio_or_page": "17v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1062558,
+          "sha256": "8161a0624d95ad21d0c47d6b85330e1b7a92ae2bb0a05922d04008f90e756b00",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0038/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 39,
+          "file": "p039.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p039.jpg",
+          "iiif_label": "18r [39]",
+          "folio_or_page": "18r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1021018,
+          "sha256": "0a42bafe72498c0817f4dfd08e04bbf65b3dbbd81906d21e8f75bc42d18c96b8",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0039/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 40,
+          "file": "p040.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p040.jpg",
+          "iiif_label": "18v [40]",
+          "folio_or_page": "18v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1037126,
+          "sha256": "e371ca36f11374409f66ee0d9d7cb012a18c7bbaa97ee36e9d66db87ce544f50",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0040/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 41,
+          "file": "p041.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p041.jpg",
+          "iiif_label": "19r [41]",
+          "folio_or_page": "19r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1025592,
+          "sha256": "95269561be250bcb380ff30c04b2e8dd5241ecd0ebee6454201a3521f91331ee",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0041/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 42,
+          "file": "p042.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p042.jpg",
+          "iiif_label": "19v [42]",
+          "folio_or_page": "19v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 795608,
+          "sha256": "739c3315f2cfbfcffd15cd18f88c3fc60503ca05005d3be63d1e5aa090ef20fa",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0042/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 43,
+          "file": "p043.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p043.jpg",
+          "iiif_label": "20r [43]",
+          "folio_or_page": "20r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 874139,
+          "sha256": "4a75ec4dcf01a9ab07b3c175fe2e8996c245aaba9e9936112b7277d54e04206d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0043/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 44,
+          "file": "p044.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p044.jpg",
+          "iiif_label": "20v [44]",
+          "folio_or_page": "20v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1022458,
+          "sha256": "e14c9679ba6c6db7de779fafeaa0126fe73cc87c570c46c77160c08d81fb197b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0044/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 45,
+          "file": "p045.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p045.jpg",
+          "iiif_label": "21r [45]",
+          "folio_or_page": "21r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1043421,
+          "sha256": "35ac22ad13efedaac74b1c4f9a575f1c9872b077a6fa817821e83cfe6c88f16e",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0045/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 46,
+          "file": "p046.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p046.jpg",
+          "iiif_label": "21v [46]",
+          "folio_or_page": "21v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1053527,
+          "sha256": "a12dcf24ab3d3b24950bb952796e7196aef9efd62f914828255493a86087046a",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0046/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 47,
+          "file": "p047.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p047.jpg",
+          "iiif_label": "22r [47]",
+          "folio_or_page": "22r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1055278,
+          "sha256": "77059a17f178605947538e7d0b502432c4029f4ba5b759c1087291aef42c9935",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0047/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 48,
+          "file": "p048.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p048.jpg",
+          "iiif_label": "22v [48]",
+          "folio_or_page": "22v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1043837,
+          "sha256": "38a2a414ecb5e818079f147147f0f9a15a8ec675cb7cd660891ce362c96c8980",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0048/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 49,
+          "file": "p049.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p049.jpg",
+          "iiif_label": "23r [49]",
+          "folio_or_page": "23r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 923764,
+          "sha256": "af992f750d3a72940f5da5387230e9ea3e29604d546dfbf451787d71945997e1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0049/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 50,
+          "file": "p050.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p050.jpg",
+          "iiif_label": "23v [50]",
+          "folio_or_page": "23v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 988839,
+          "sha256": "b10e69556e51b428dd9e6a76d1df2c03f5763e656467da6b7907bab2e12bbdb6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0050/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 51,
+          "file": "p051.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p051.jpg",
+          "iiif_label": "24r [51]",
+          "folio_or_page": "24r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1026938,
+          "sha256": "d328835371a923ef8d46f07de0c97c65a19859ae23c9d482b0cd555a9d145131",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0051/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 52,
+          "file": "p052.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p052.jpg",
+          "iiif_label": "24v [52]",
+          "folio_or_page": "24v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1037155,
+          "sha256": "b3c462381ee58972408019b80fccfcd79bb26628237122a9984dcdf72c4030f7",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0052/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 53,
+          "file": "p053.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p053.jpg",
+          "iiif_label": "25r [53]",
+          "folio_or_page": "25r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 990150,
+          "sha256": "02a1fef03fd86423f7510b8de456bf257e7396f1ccaacc14cb8e71076ad3ecbe",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0053/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 54,
+          "file": "p054.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p054.jpg",
+          "iiif_label": "25v [54]",
+          "folio_or_page": "25v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 973795,
+          "sha256": "14d93e011080cdcccd7c38b9218b9c35c02418770df1440054b105f92cc6aa7b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0054/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 55,
+          "file": "p055.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p055.jpg",
+          "iiif_label": "26r [55]",
+          "folio_or_page": "26r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 997066,
+          "sha256": "8e5a83281d77340db858369e24d3caf66a1ecd571119e74c73914c0bbe2937fa",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0055/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 56,
+          "file": "p056.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p056.jpg",
+          "iiif_label": "26v [56]",
+          "folio_or_page": "26v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 989487,
+          "sha256": "7f62e6a272fc3240131403e347f5426d2083cff77d17ba11c128a4c2d06b0f14",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0056/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 57,
+          "file": "p057.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p057.jpg",
+          "iiif_label": "27r [57]",
+          "folio_or_page": "27r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1001849,
+          "sha256": "4fff6f08e9ebdffcfd1bf6da16fde1d65144b382da4df3c16c175cbf08c28f5d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0057/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 58,
+          "file": "p058.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p058.jpg",
+          "iiif_label": "27v [58]",
+          "folio_or_page": "27v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 1010188,
+          "sha256": "1d31f5ac5ad31e23dce143229c60db8f9f9bbc9c2560747bbbe2cb90f4ca6baf",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0058/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 59,
+          "file": "p059.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p059.jpg",
+          "iiif_label": "28r [59]",
+          "folio_or_page": "28r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 927569,
+          "sha256": "58b954ba1dd0cf727f55b7b972eeff4c6893f79ca255a28562a3481653ae3b75",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0059/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 60,
+          "file": "p060.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p060.jpg",
+          "iiif_label": "28v [60]",
+          "folio_or_page": "28v",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 927949,
+          "sha256": "5fc33779fb8b54ac69cd58bae684052a121cae255a3bcbce3580c65fa8f8ca29",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0060/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 61,
+          "file": "p061.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p061.jpg",
+          "iiif_label": "29r [61]",
+          "folio_or_page": "29r",
+          "section": "music",
+          "structures": [
+            "Schranck N° I. [A - K]"
+          ],
+          "bytes": 993573,
+          "sha256": "6dc45f797172e162bd6c5f1df83579ab33746d45a6481db21e706c9317aff99e",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0061/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 62,
+          "file": "p062.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p062.jpg",
+          "iiif_label": "29v [62]",
+          "folio_or_page": "29v",
+          "section": "music",
+          "structures": [],
+          "bytes": 771764,
+          "sha256": "4facd6aa1ab8cffb0974d463a1ccbf2182efdceabd4552c7440f8a5345aa0a67",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0062/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 63,
+          "file": "p063.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p063.jpg",
+          "iiif_label": "30r [63]",
+          "folio_or_page": "30r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 984315,
+          "sha256": "60a37c586cdb9a659e5bb3d627620192d455284909eec7da6291f5362afdb251",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0063/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 64,
+          "file": "p064.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p064.jpg",
+          "iiif_label": "30v [64]",
+          "folio_or_page": "30v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 972221,
+          "sha256": "ad4ffbe4a24950fa7b37445deceab325e4f9cb551645dccb0edeb5cebe213fa6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0064/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 65,
+          "file": "p065.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p065.jpg",
+          "iiif_label": "31r [65]",
+          "folio_or_page": "31r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 993765,
+          "sha256": "71b171aad1550b1c8cc7f40cc9057abf269f7ac46529c6ef5560b1865372067e",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0065/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 66,
+          "file": "p066.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p066.jpg",
+          "iiif_label": "31v [66]",
+          "folio_or_page": "31v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 978808,
+          "sha256": "c4cc2fca2bf5f0b82aa1e49d9cde2de74e044889d3d5b3eec6307f59457164fd",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0066/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 67,
+          "file": "p067.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p067.jpg",
+          "iiif_label": "32r [67]",
+          "folio_or_page": "32r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 998809,
+          "sha256": "454f85da6bc6eeea3d58132d82028cedf8fddb279eda00fdd3125504883730de",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0067/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 68,
+          "file": "p068.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p068.jpg",
+          "iiif_label": "32v [68]",
+          "folio_or_page": "32v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1041288,
+          "sha256": "c05b7b52cb387afdcb67bb732cf929b805c9c3f12268b5d0d9598d9917f64e4b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0068/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 69,
+          "file": "p069.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p069.jpg",
+          "iiif_label": "33r [69]",
+          "folio_or_page": "33r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1008905,
+          "sha256": "1563cb5aea0046fa70b5ddbef43930af1090fc025af2e14bfd2d3ac10e0b37d7",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0069/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 70,
+          "file": "p070.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p070.jpg",
+          "iiif_label": "33v [70]",
+          "folio_or_page": "33v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1021845,
+          "sha256": "1fc40be25e183857869eb6446a6d4152cb577e56f869fdedd7ef1ab7266a24e4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0070/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 71,
+          "file": "p071.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p071.jpg",
+          "iiif_label": "34r [71]",
+          "folio_or_page": "34r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 880902,
+          "sha256": "cb0f28ad8db497d9b96654a648252e8e97f2956df0de465e30e8df7cdd02753f",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0071/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 72,
+          "file": "p072.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p072.jpg",
+          "iiif_label": "34v [72]",
+          "folio_or_page": "34v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 843994,
+          "sha256": "207e5a4344e37af9b1652469a461aeebd0886de295ce640cd47646f6cc469b90",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0072/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 73,
+          "file": "p073.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p073.jpg",
+          "iiif_label": "35r [73]",
+          "folio_or_page": "35r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 880107,
+          "sha256": "89cc68ff3638d33572b861358246b2a7163e021991c4a3651fca90672c0328ce",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0073/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 74,
+          "file": "p074.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p074.jpg",
+          "iiif_label": "35v [74]",
+          "folio_or_page": "35v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 885532,
+          "sha256": "2ff149f19c3c4a98ca0c48f25724ca670557b962d45fbfa5e3d0e1c3ba4319a8",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0074/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 75,
+          "file": "p075.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p075.jpg",
+          "iiif_label": "36r [75]",
+          "folio_or_page": "36r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 916352,
+          "sha256": "efd9380b23445d58ee27b988851df4e92fd116d0da3c8d178d73462c90710153",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0075/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 76,
+          "file": "p076.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p076.jpg",
+          "iiif_label": "36v [76]",
+          "folio_or_page": "36v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1020475,
+          "sha256": "4e389d973588c663c5ad8e9496ffe63ccd36939c524276e5fba700e80a8261fe",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0076/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 77,
+          "file": "p077.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p077.jpg",
+          "iiif_label": "37r [77]",
+          "folio_or_page": "37r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1034223,
+          "sha256": "4909c2fa2a2f19b7d0d5208f06309687c6c0a258b9aef3ad7d18e7dfba53779c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0077/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 78,
+          "file": "p078.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p078.jpg",
+          "iiif_label": "37v [78]",
+          "folio_or_page": "37v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1014926,
+          "sha256": "c53b896355e82d4715321828a50ba92d28069b985e171d32a1c0fb7b0d802f81",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0078/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 79,
+          "file": "p079.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p079.jpg",
+          "iiif_label": "38r [79]",
+          "folio_or_page": "38r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1010208,
+          "sha256": "fff2ed4d67ec45665fb31b3d9727b2f1edb96984564bd9ce81145297e81078c6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0079/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 80,
+          "file": "p080.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p080.jpg",
+          "iiif_label": "38v [80]",
+          "folio_or_page": "38v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 994417,
+          "sha256": "4548504b9f2b114723a63891943f060d80585e3682e9fb292a52327b07f6f86a",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0080/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 81,
+          "file": "p081.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p081.jpg",
+          "iiif_label": "39r [81]",
+          "folio_or_page": "39r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 994270,
+          "sha256": "e82352992ca17d0716a3dac41e7d24f9cbaab074c64e071c2de38e0c6e5ec8ea",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0081/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 82,
+          "file": "p082.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p082.jpg",
+          "iiif_label": "39v [82]",
+          "folio_or_page": "39v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 918893,
+          "sha256": "d80a230fd2552a9950f2e8b7fa3e663911c9d77d79458a6bdfc18be3714e157a",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0082/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 83,
+          "file": "p083.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p083.jpg",
+          "iiif_label": "40r [83]",
+          "folio_or_page": "40r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 944725,
+          "sha256": "f15101a22bccb83a2691bd1542c137ece69e14f198f83bacea9d6f39c41a2368",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0083/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 84,
+          "file": "p084.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p084.jpg",
+          "iiif_label": "40v [84]",
+          "folio_or_page": "40v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1033536,
+          "sha256": "543c4e0fe2c60f5c0fdd8cd0d133d1fdd03392c5ecbb65b273c168db6b5cea38",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0084/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 85,
+          "file": "p085.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p085.jpg",
+          "iiif_label": "41r [85]",
+          "folio_or_page": "41r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1049684,
+          "sha256": "286cf018d5f2593f138ecb1b23404a8f23e279183ffd0e61e713ace2bf1d9d61",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0085/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 86,
+          "file": "p086.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p086.jpg",
+          "iiif_label": "41v [86]",
+          "folio_or_page": "41v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 948929,
+          "sha256": "965ad2229c0d1572793eb6ff660f7d0c8cd19abbf98797be3d863dcd58f092de",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0086/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 87,
+          "file": "p087.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p087.jpg",
+          "iiif_label": "42r [87]",
+          "folio_or_page": "42r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 986142,
+          "sha256": "6108ece9895b3dc7692ba1769e6c42c5d97e690d0469b592bec7053df5ce4968",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0087/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 88,
+          "file": "p088.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p088.jpg",
+          "iiif_label": "42v [88]",
+          "folio_or_page": "42v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1051589,
+          "sha256": "5946af70a393e87ed14627ddf203ff73eda7e95e36e1ce7a24b385edc68baede",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0088/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 89,
+          "file": "p089.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p089.jpg",
+          "iiif_label": "43r [89]",
+          "folio_or_page": "43r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 825495,
+          "sha256": "3b01500163beada97b6b6493e9eb610e11742fd64e34aab671c82d06a5a6441c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0089/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 90,
+          "file": "p090.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p090.jpg",
+          "iiif_label": "43v [90]",
+          "folio_or_page": "43v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1011201,
+          "sha256": "a32a084d3ec02031e87c0a6e1b0f1337a072fbe605cad3a829dda151faabc91c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0090/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 91,
+          "file": "p091.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p091.jpg",
+          "iiif_label": "44r [91]",
+          "folio_or_page": "44r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1035771,
+          "sha256": "0ae769b0f78ea1bc88d956c72dc86b7b900a2c447428c1f8f847016372b23fd4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0091/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 92,
+          "file": "p092.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p092.jpg",
+          "iiif_label": "44v [92]",
+          "folio_or_page": "44v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 980377,
+          "sha256": "8031277d585eb9764b9f111351578965ebbdd6130611cedbf6b16f288001554b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0092/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 93,
+          "file": "p093.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p093.jpg",
+          "iiif_label": "45r [93]",
+          "folio_or_page": "45r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1088806,
+          "sha256": "e34e43b1fa390c8a3eba7683620d00dc5d41651a962f2290f4486a53e6e3616e",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0093/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 94,
+          "file": "p094.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p094.jpg",
+          "iiif_label": "45v [94]",
+          "folio_or_page": "45v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1051787,
+          "sha256": "f8f466912a687901042885b3670dfbc6ec5c0311a5f8780bfe2ff506f5dfc6e2",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0094/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 95,
+          "file": "p095.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p095.jpg",
+          "iiif_label": "46r [95]",
+          "folio_or_page": "46r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1020553,
+          "sha256": "d910d8ed60b3f4f9487039e978049c78963d5afd99589fa570f1e5ddc3fbb20b",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0095/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 96,
+          "file": "p096.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p096.jpg",
+          "iiif_label": "46v [96]",
+          "folio_or_page": "46v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1000386,
+          "sha256": "abdd0c10e14ccd35306b2ad724edc6a8729b5390ed5c9831cd65d10c1efad4e1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0096/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 97,
+          "file": "p097.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p097.jpg",
+          "iiif_label": "47r [97]",
+          "folio_or_page": "47r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 992186,
+          "sha256": "ba3c30d877d8c9c73dab9c0754f57a882ec92b75601412a9777de28b7162e1e2",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0097/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 98,
+          "file": "p098.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p098.jpg",
+          "iiif_label": "47v [98]",
+          "folio_or_page": "47v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1036089,
+          "sha256": "28acc1652f59119f763ddd746a460f995d2ed8499bc66f6beddb2d7561fd91b6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0098/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 99,
+          "file": "p099.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p099.jpg",
+          "iiif_label": "48r [99]",
+          "folio_or_page": "48r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1017817,
+          "sha256": "c86a9f53b2759779327e8f134250c909c150ce123f2d920ada8ed69dacc48f8c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0099/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 100,
+          "file": "p100.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p100.jpg",
+          "iiif_label": "48v [100]",
+          "folio_or_page": "48v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 999361,
+          "sha256": "ab1272b608af3d84a030d837992b3235b16b527b65a6f21235ac63fa99353220",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0100/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 101,
+          "file": "p101.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p101.jpg",
+          "iiif_label": "49r [101]",
+          "folio_or_page": "49r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 991506,
+          "sha256": "21a3e487e8c49a55401c44c79ccce1e4e4a423b73a9dffe65ec1d488d06a3866",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0101/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 102,
+          "file": "p102.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p102.jpg",
+          "iiif_label": "49v [102]",
+          "folio_or_page": "49v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 969922,
+          "sha256": "abd55852e6e4befe6a791a0b8015f75edd2305a6b08201be652a91eacab54d67",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0102/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 103,
+          "file": "p103.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p103.jpg",
+          "iiif_label": "50r [103]",
+          "folio_or_page": "50r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1022775,
+          "sha256": "d6ba592dce3350b0f91053c5ed6563d7bbb1775fe2e60df7b86537c11cf5c647",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0103/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 104,
+          "file": "p104.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p104.jpg",
+          "iiif_label": "50v [104]",
+          "folio_or_page": "50v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1002397,
+          "sha256": "cad0fb4f542af041aad9eae545eb4ce975167f4c07818b5f6bb99709d42e3517",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0104/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 105,
+          "file": "p105.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p105.jpg",
+          "iiif_label": "51r [105]",
+          "folio_or_page": "51r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 997327,
+          "sha256": "5968641fd289c85a7b8c140966ad61ceac2fc97cd4220611dcd0ba91da72c6cf",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0105/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 106,
+          "file": "p106.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p106.jpg",
+          "iiif_label": "51v [106]",
+          "folio_or_page": "51v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1041902,
+          "sha256": "a930dc3f75178e2637270e89b606edeb245a2686ce8a3e6d7f1b1b7d311c694d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0106/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 107,
+          "file": "p107.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p107.jpg",
+          "iiif_label": "52r [107]",
+          "folio_or_page": "52r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 983033,
+          "sha256": "20eb1ae72fa09a1b2fecf92d6d03e1b0b09ebdd2f0a325180928ccf57c239150",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0107/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 108,
+          "file": "p108.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p108.jpg",
+          "iiif_label": "52v [108]",
+          "folio_or_page": "52v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1003377,
+          "sha256": "de7fb354c0087ec6fa26beb1dbb17d537d04cb8c8c777362bd6867ab31de5fb8",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0108/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 109,
+          "file": "p109.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p109.jpg",
+          "iiif_label": "53r [109]",
+          "folio_or_page": "53r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1037312,
+          "sha256": "227d7be8b7df5b58be4e8e650fb1c331f6c43738c1df1729607aee18bcbaa545",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0109/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 110,
+          "file": "p110.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p110.jpg",
+          "iiif_label": "53v [110]",
+          "folio_or_page": "53v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 987493,
+          "sha256": "07c8411a0a64cd22b74ca263901b189b63a12b09f6f89667bf4d75e5c4befd45",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0110/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 111,
+          "file": "p111.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p111.jpg",
+          "iiif_label": "54r [111]",
+          "folio_or_page": "54r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1012614,
+          "sha256": "a886f12b4f74aa4477bc037bc40a0d5c3823c05db4ade833f7649dc34d5adad6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0111/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 112,
+          "file": "p112.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p112.jpg",
+          "iiif_label": "54v [112]",
+          "folio_or_page": "54v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1007340,
+          "sha256": "27766ba1eb122baa6e521c8cc2aa7c0b4a1c87eabce719cb653ff6dc057185d0",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0112/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 113,
+          "file": "p113.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p113.jpg",
+          "iiif_label": "55r [113]",
+          "folio_or_page": "55r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1000113,
+          "sha256": "7c13c1f0041091cd4a2c291282be8088d33816d09742d19ad489a2c0a41632e0",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0113/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 114,
+          "file": "p114.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p114.jpg",
+          "iiif_label": "55v [114]",
+          "folio_or_page": "55v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 979816,
+          "sha256": "0fb0858598d8af88c68cb8e9f1d06fa75bafef66dcacf0087e45d20bc8873f83",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0114/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 115,
+          "file": "p115.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p115.jpg",
+          "iiif_label": "56r [115]",
+          "folio_or_page": "56r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 964419,
+          "sha256": "90ef45046e367aee3873ff99087ec09e8802e229758f4dbdaec54bebd7083c49",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0115/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 116,
+          "file": "p116.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p116.jpg",
+          "iiif_label": "56v [116]",
+          "folio_or_page": "56v",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 1019766,
+          "sha256": "f296d2669cfaf3a27a07414e7b9d72588abdf62eec91d4b9b522d786785ea186",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0116/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 117,
+          "file": "p117.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p117.jpg",
+          "iiif_label": "57r [117]",
+          "folio_or_page": "57r",
+          "section": "music",
+          "structures": [
+            "Schranck N° II. [L - R]"
+          ],
+          "bytes": 927119,
+          "sha256": "8d54d931bb73d291bfd1d2d4b7a8ee73e0375c301598c2bcc8a26dee9fb0f521",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0117/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 118,
+          "file": "p118.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p118.jpg",
+          "iiif_label": "57v [118]",
+          "folio_or_page": "57v",
+          "section": "music",
+          "structures": [],
+          "bytes": 589720,
+          "sha256": "5742a5cd376c7daeb433694961dea62bc968a91e3a93ff00bc7dc7497ccd51d6",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0118/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 119,
+          "file": "p119.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p119.jpg",
+          "iiif_label": "58r [119]",
+          "folio_or_page": "58r",
+          "section": "music",
+          "structures": [],
+          "bytes": 563462,
+          "sha256": "1b2c36c224dad8fab10755931a56b2ba643e022f744fd8ac501b8fb90035e5b9",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0119/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 120,
+          "file": "p120.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p120.jpg",
+          "iiif_label": "58v [120]",
+          "folio_or_page": "58v",
+          "section": "music",
+          "structures": [],
+          "bytes": 763111,
+          "sha256": "4f2bf5fab9c4cb6508497bd9259baa1b82b9581c21757b3936bd8b58a262f8d5",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0120/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 121,
+          "file": "p121.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p121.jpg",
+          "iiif_label": "59r [121]",
+          "folio_or_page": "59r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1025689,
+          "sha256": "79142f2dbc743416ad37a4a05b4a8e680639fa741fefa49dce8c2d55e7986f79",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0121/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 122,
+          "file": "p122.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p122.jpg",
+          "iiif_label": "59v [122]",
+          "folio_or_page": "59v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1027567,
+          "sha256": "d480c8e617dedb2a697bd274e0ed20ec4b0c3a5d46285bf3481470c0cf498075",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0122/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 123,
+          "file": "p123.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p123.jpg",
+          "iiif_label": "60r [123]",
+          "folio_or_page": "60r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 926096,
+          "sha256": "15fce8f2d356aa795c68292646e32a6ac65708f0e6f3a2ba51e9b30578aa8971",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0123/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 124,
+          "file": "p124.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p124.jpg",
+          "iiif_label": "60v [124]",
+          "folio_or_page": "60v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 955607,
+          "sha256": "5d950c17b69df37d92fdb4ce9d351394196afd62cf75529ebfd1b00bb710adc4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0124/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 125,
+          "file": "p125.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p125.jpg",
+          "iiif_label": "61r [125]",
+          "folio_or_page": "61r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 975081,
+          "sha256": "5f323ac058b9c80fea694f866048649b4f52c9e6a90646152bfc2baa78faa7fb",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0125/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 126,
+          "file": "p126.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p126.jpg",
+          "iiif_label": "61v [126]",
+          "folio_or_page": "61v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 998442,
+          "sha256": "8c29d37e3f3511ce63efe1233c89026610f830abeae74885a3b572c9cb991b9f",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0126/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 127,
+          "file": "p127.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p127.jpg",
+          "iiif_label": "62r [127]",
+          "folio_or_page": "62r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1010826,
+          "sha256": "4967467ec736079c9881a2b854c598a8d0936102c0fb1589c2f64b7f2f930228",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0127/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 128,
+          "file": "p128.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p128.jpg",
+          "iiif_label": "62v [128]",
+          "folio_or_page": "62v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 917768,
+          "sha256": "741a9d21bb7fd0cab7c69040843ef880d1171123ee3b293c861598a86e47e3cb",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0128/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 129,
+          "file": "p129.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p129.jpg",
+          "iiif_label": "63r [129]",
+          "folio_or_page": "63r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1031510,
+          "sha256": "6173f02a49bffe054e1a1be4a6db9d95df2366fa0a2b477615e9af2ee1cfec88",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0129/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 130,
+          "file": "p130.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p130.jpg",
+          "iiif_label": "63v [130]",
+          "folio_or_page": "63v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1015561,
+          "sha256": "e760564caad8b1b835d5ae37f17f5861f1a3106beda3903f7b8b855f228ebb1e",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0130/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 131,
+          "file": "p131.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p131.jpg",
+          "iiif_label": "64r [131]",
+          "folio_or_page": "64r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1070456,
+          "sha256": "9c8874261884fa66ac5351d7adf1bf0dc611b118277dc503378a999ec85af220",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0131/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 132,
+          "file": "p132.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p132.jpg",
+          "iiif_label": "64v [132]",
+          "folio_or_page": "64v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1057282,
+          "sha256": "3d98f1f9485c831027e451b5637ad692c1672ecd0a426f4d9e074b90cef43e0c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0132/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 133,
+          "file": "p133.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p133.jpg",
+          "iiif_label": "65r [133]",
+          "folio_or_page": "65r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1091283,
+          "sha256": "50f0c29545dae5748958a78d40dd246f28d05d25d1868e72971607f912894300",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0133/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 134,
+          "file": "p134.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p134.jpg",
+          "iiif_label": "65v [134]",
+          "folio_or_page": "65v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1069104,
+          "sha256": "9604dd07f366de6118f9b8bb020e5d8c61b4d5f2ebb2f4bf590d27ece7b2f2f2",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0134/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 135,
+          "file": "p135.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p135.jpg",
+          "iiif_label": "66r [135]",
+          "folio_or_page": "66r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1032643,
+          "sha256": "79ced4835d6cdbae6c4bdef5fc6c38d53a3c21401493fcc3f2b64c1714b079a0",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0135/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 136,
+          "file": "p136.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p136.jpg",
+          "iiif_label": "66v [136]",
+          "folio_or_page": "66v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1027569,
+          "sha256": "c24b1e4546655b88e2fec40a19ed3ae8cf43ebb370253b2282d391fe8ca18540",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0136/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 137,
+          "file": "p137.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p137.jpg",
+          "iiif_label": "67r [137]",
+          "folio_or_page": "67r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1038111,
+          "sha256": "dc5df27af51b1ab7c1e70d56a8e05ba1fd6b9ba9232471219c6337d8b33487d3",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0137/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 138,
+          "file": "p138.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p138.jpg",
+          "iiif_label": "67v [138]",
+          "folio_or_page": "67v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1067599,
+          "sha256": "2b96e313cd8fedd15991aee31ccb5f1532b652baa33ed8340638cdabd41a56d0",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0138/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 139,
+          "file": "p139.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p139.jpg",
+          "iiif_label": "68r [139]",
+          "folio_or_page": "68r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1029597,
+          "sha256": "f25b6eefe7948cf0a68f2b29417df71c5a56a1d429489bdcea18f0d078301d77",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0139/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 140,
+          "file": "p140.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p140.jpg",
+          "iiif_label": "68v [140]",
+          "folio_or_page": "68v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 887288,
+          "sha256": "25932b7c60e6b96d213e34dee90332f6b3d80d7111bb04ba181522f4de812d9d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0140/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 141,
+          "file": "p141.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p141.jpg",
+          "iiif_label": "69r [141]",
+          "folio_or_page": "69r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 883171,
+          "sha256": "00f9ae9302257f3affcf692a33898a911d9ce97d3a28b6b7a04a0ea3fe23d0b1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0141/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 142,
+          "file": "p142.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p142.jpg",
+          "iiif_label": "69v [142]",
+          "folio_or_page": "69v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 998890,
+          "sha256": "7a1b3afc16bd8c04bb5fdb805764d00c1e16c8aeadce48f77558b65d9f340432",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0142/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 143,
+          "file": "p143.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p143.jpg",
+          "iiif_label": "70r [143]",
+          "folio_or_page": "70r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1010631,
+          "sha256": "9dbcea012f3e80381bda3027530d7fc8ece713033fecee59dae3d1f350f5f27d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0143/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 144,
+          "file": "p144.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p144.jpg",
+          "iiif_label": "70v [144]",
+          "folio_or_page": "70v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 997371,
+          "sha256": "e8843ed6d40726fc22b8975143781b268f6e57e877b62cb7d4d8583fc17aaae4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0144/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 145,
+          "file": "p145.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p145.jpg",
+          "iiif_label": "71r [145]",
+          "folio_or_page": "71r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1061859,
+          "sha256": "6fe88c6e91a16981062cda59bd6bfe51d1811bd48637e21a4a676bbc3a21da00",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0145/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 146,
+          "file": "p146.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p146.jpg",
+          "iiif_label": "71v [146]",
+          "folio_or_page": "71v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1045588,
+          "sha256": "cbdf8ade983c0069b241bff119025eec1c2e86c05ab7e46d6680732f061826fe",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0146/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 147,
+          "file": "p147.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p147.jpg",
+          "iiif_label": "72r [147]",
+          "folio_or_page": "72r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1059748,
+          "sha256": "de881cb805a3b8d4715184ae2570d09d7d6ad7acaf852249e9eafc4223a37fc9",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0147/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 148,
+          "file": "p148.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p148.jpg",
+          "iiif_label": "72v [148]",
+          "folio_or_page": "72v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1049402,
+          "sha256": "003740bef6e7e159c21a6d5626156191769f701970cb11c7157b272622b17241",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0148/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 149,
+          "file": "p149.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p149.jpg",
+          "iiif_label": "73r [149]",
+          "folio_or_page": "73r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1044813,
+          "sha256": "b8c81cce5789f61141ea347cdd81e2d1fd9ff5b54400393c2de07b7d7b4aef1c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0149/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 150,
+          "file": "p150.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p150.jpg",
+          "iiif_label": "73v [150]",
+          "folio_or_page": "73v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 961299,
+          "sha256": "f185b6629f3d742c6abae4a3d6eae3f06e85a150ec04e0a9f43eac941853f4e9",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0150/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 151,
+          "file": "p151.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p151.jpg",
+          "iiif_label": "74r [151]",
+          "folio_or_page": "74r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1000827,
+          "sha256": "a9dc92844c5a5bd410427a804001e5abb28095b5ed512ddbc919c1830f2fe5bd",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0151/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 152,
+          "file": "p152.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p152.jpg",
+          "iiif_label": "74v [152]",
+          "folio_or_page": "74v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1041989,
+          "sha256": "269aed08e2b8c605ddcf94cbe299fedbf86031b309c0b34087a6b6a9b83a64e8",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0152/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 153,
+          "file": "p153.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p153.jpg",
+          "iiif_label": "75r [153]",
+          "folio_or_page": "75r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1049092,
+          "sha256": "95b7267c642d5d00e199a66737be13de083ec3a373c3fe6d0c87c93dab5c9c26",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0153/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 154,
+          "file": "p154.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p154.jpg",
+          "iiif_label": "75v [154]",
+          "folio_or_page": "75v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1057837,
+          "sha256": "bee924c2fda816f6cc6484031efae7c6fadce5e454d157e891b7e35830e97052",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0154/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 155,
+          "file": "p155.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p155.jpg",
+          "iiif_label": "76r [155]",
+          "folio_or_page": "76r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1048198,
+          "sha256": "375a17dbfe64b577330e05399691c72a6beeba342b3cd1b420df947029b167f1",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0155/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 156,
+          "file": "p156.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p156.jpg",
+          "iiif_label": "76v [156]",
+          "folio_or_page": "76v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1041456,
+          "sha256": "b4480ba130abf062e25a26052543e4d7188b7998bdab7094a3b62ac5811eb610",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0156/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 157,
+          "file": "p157.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p157.jpg",
+          "iiif_label": "77r [157]",
+          "folio_or_page": "77r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1029844,
+          "sha256": "91a64f3248cd5ba20269ce72ddf4ab7cff54dafa001a4a25260408080e8e8a39",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0157/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 158,
+          "file": "p158.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p158.jpg",
+          "iiif_label": "77v [158]",
+          "folio_or_page": "77v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1033406,
+          "sha256": "3fa3e1293f00f467afe637296db834b001d4b1074a455fc641f20cd5ff41ca33",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0158/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 159,
+          "file": "p159.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p159.jpg",
+          "iiif_label": "78r [159]",
+          "folio_or_page": "78r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1029127,
+          "sha256": "4fe4fe55a7814e628a48bb0d1c7c78c7d5b2fd023890a22fe714e2516d785e13",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0159/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 160,
+          "file": "p160.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p160.jpg",
+          "iiif_label": "78v [160]",
+          "folio_or_page": "78v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1031409,
+          "sha256": "1b5fc0812c213f7ea81fe1970da16c1e29f36450d4faee0af03e1337bb5dc1b3",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0160/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 161,
+          "file": "p161.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p161.jpg",
+          "iiif_label": "79r [161]",
+          "folio_or_page": "79r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1068659,
+          "sha256": "177669ff705a6c5ebad02200323730d2dfa62be0aaae286e61ffe9ffe6aff93d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0161/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 162,
+          "file": "p162.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p162.jpg",
+          "iiif_label": "79v [162]",
+          "folio_or_page": "79v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1048446,
+          "sha256": "9596dbaa41c1a16ee0e5b35f1085697559a2e5e2b04f7702e8b54b95cf4c836c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0162/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 163,
+          "file": "p163.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p163.jpg",
+          "iiif_label": "80r [163]",
+          "folio_or_page": "80r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1048929,
+          "sha256": "c6b0e96ec1c8ef4344f84da6cb33df36281e5f464e73738641926fe1cc65ab60",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0163/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 164,
+          "file": "p164.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p164.jpg",
+          "iiif_label": "80v [164]",
+          "folio_or_page": "80v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1058692,
+          "sha256": "762fda1546ae7ca9ee1913d7705e05770cea03e23cf93f3252c24f202705e893",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0164/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 165,
+          "file": "p165.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p165.jpg",
+          "iiif_label": "81r [165]",
+          "folio_or_page": "81r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1062834,
+          "sha256": "ef7718d9922f61e5e81970e488263df21e9598ea750a88554f19c6462209a4df",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0165/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 166,
+          "file": "p166.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p166.jpg",
+          "iiif_label": "81v [166]",
+          "folio_or_page": "81v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1092091,
+          "sha256": "1aaa820b1e76a02f71c3e5f257ad685ff9fd8e2fa1e6299de37c5371f4bf108c",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0166/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 167,
+          "file": "p167.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p167.jpg",
+          "iiif_label": "82r [167]",
+          "folio_or_page": "82r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1062252,
+          "sha256": "8826ba90ea1a4e3f252a8824667438212b020ec0ad4bed574d935881031b15cd",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0167/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 168,
+          "file": "p168.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p168.jpg",
+          "iiif_label": "82v [168]",
+          "folio_or_page": "82v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 1036836,
+          "sha256": "a23f575dc45ec1906d7052c977a560ba5eaf09ada8e308a2dd6a5d0a9f51de31",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0168/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 169,
+          "file": "p169.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p169.jpg",
+          "iiif_label": "83r [169]",
+          "folio_or_page": "83r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 988487,
+          "sha256": "4979abfa4f8d32914f10f9a436920daa597521445b1e7c2ffc20aa7835c0cb8d",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0169/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 170,
+          "file": "p170.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p170.jpg",
+          "iiif_label": "83v [170]",
+          "folio_or_page": "83v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 825459,
+          "sha256": "637014f80347a49a72d698012e87b67fcdc69aabd2cb6e82b5f9b280a42343ba",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0170/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 171,
+          "file": "p171.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p171.jpg",
+          "iiif_label": "84r [171]",
+          "folio_or_page": "84r",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 959660,
+          "sha256": "3dff916e6a867d72f0bafacf49b8932a481297bc147731b612c1dfc5fe16d3e4",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0171/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 172,
+          "file": "p172.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p172.jpg",
+          "iiif_label": "84v [172]",
+          "folio_or_page": "84v",
+          "section": "music",
+          "structures": [
+            "Schranck N° III. [S - Z und Anonyma]"
+          ],
+          "bytes": 932465,
+          "sha256": "90e8e59ea283a849f454e782e0c50bbc106816323978173cee5c06d981a62569",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0172/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 173,
+          "file": "p173.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p173.jpg",
+          "iiif_label": "85r [173]",
+          "folio_or_page": "85r",
+          "section": "music",
+          "structures": [],
+          "bytes": 715264,
+          "sha256": "b38add7f58f1cc6cbff0b14f5b069bdc430b8e217b9c0d29f7e8a36b6084cce2",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0173/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 174,
+          "file": "p174.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p174.jpg",
+          "iiif_label": "85v [174]",
+          "folio_or_page": "85v",
+          "section": "music",
+          "structures": [],
+          "bytes": 685820,
+          "sha256": "2a343919372bd7be230b86c75720546454f916f6769f1453611bb8ac162d65fb",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0174/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 175,
+          "file": "p175.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p175.jpg",
+          "iiif_label": "86r [175]",
+          "folio_or_page": "86r",
+          "section": "music",
+          "structures": [],
+          "bytes": 705229,
+          "sha256": "74d0841b373857a57d262c8405a81202b3f49050097128756eb379d4cd7066b8",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0175/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 176,
+          "file": "p176.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p176.jpg",
+          "iiif_label": "86v [176]",
+          "folio_or_page": "86v",
+          "section": "music",
+          "structures": [],
+          "bytes": 678940,
+          "sha256": "2ad2249de3fadb3ae27f2f71aad7c09ceef97a6d70fd2f98d23461b957f12325",
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0176/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 177,
+          "file": "p177.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p177.jpg",
+          "iiif_label": "-  [177]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Vorsatz"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0177/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 178,
+          "file": "p178.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p178.jpg",
+          "iiif_label": "-  [178]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Vorsatz"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0178/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 179,
+          "file": "p179.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p179.jpg",
+          "iiif_label": "-  [179]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Spiegel"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0179/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 180,
+          "file": "p180.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p180.jpg",
+          "iiif_label": "-  [180]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Rückdeckel"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0180/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 181,
+          "file": "p181.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p181.jpg",
+          "iiif_label": "-  [181]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Buchrücken"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0181/full/full/0/default.jpg"
+        },
+        {
+          "canvas_index": 182,
+          "file": "p182.jpg",
+          "scan_path": "data/dresden_church/scans/sbb_1765/p182.jpg",
+          "iiif_label": "-  [182]",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Farbinformation"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://content.staatsbibliothek-berlin.de/dc/828245908-0182/full/full/0/default.jpg"
+        }
+      ]
+    },
+    "slub_1780": {
+      "slug": "slub_1780",
+      "title": "Catalogo della Musica di Chiesa ... Armaro IIIzo (S-Z + Autori senza Nome, ca. 1780-84)",
+      "repository": "SLUB Dresden (D-Dl)",
+      "shelfmark": "Bibl.Arch.III.Hb,Vol.788,3",
+      "identifier": "id425373169",
+      "year": "1780-1784",
+      "license": "Public Domain Mark 1.0",
+      "manifest_url": "https://iiif.slub-dresden.de/iiif/2/425373169/manifest.json",
+      "purl": "http://digital.slub-dresden.de/id425373169",
+      "music_canvas_start": 6,
+      "music_canvas_end": 100,
+      "manifest_path": "data/dresden_church/slub_1780/manifest.json",
+      "manifest_label": "Catalogo della Musica di Chiesa - Bibl.Arch.III.Hb,Vol.788,3",
+      "canvas_count": 114,
+      "music_page_count": 95,
+      "downloaded_count": 95,
+      "total_bytes": 68718033,
+      "pages": [
+        {
+          "canvas_index": 1,
+          "file": "p001.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p001.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Einband"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000001.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 2,
+          "file": "p002.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p002.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Einband"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000002.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 3,
+          "file": "p003.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p003.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000003.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 4,
+          "file": "p004.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p004.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000004.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 5,
+          "file": "p005.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p005.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "front_matter",
+          "structures": [
+            "Titelblatt"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000005.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 6,
+          "file": "p006.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p006.jpg",
+          "iiif_label": "Seite 4",
+          "folio_or_page": "4",
+          "section": "music",
+          "structures": [],
+          "bytes": 684827,
+          "sha256": "75912b08d161101532d31047bc698eefbd45dd48edfda396885e3f4f3de940c5",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000006.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 7,
+          "file": "p007.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p007.jpg",
+          "iiif_label": "Seite 5",
+          "folio_or_page": "5",
+          "section": "music",
+          "structures": [],
+          "bytes": 638862,
+          "sha256": "ad5384c588ebe68845546cae5e585fdb576abd82477ca218ec7450c24256446d",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000007.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 8,
+          "file": "p008.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p008.jpg",
+          "iiif_label": "Seite 6",
+          "folio_or_page": "6",
+          "section": "music",
+          "structures": [],
+          "bytes": 635112,
+          "sha256": "efb782478fda85a4ac982707a353db1d7fc0f717bbfd985ac0c920fff5d9b8b6",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000008.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 9,
+          "file": "p009.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p009.jpg",
+          "iiif_label": "Seite 7",
+          "folio_or_page": "7",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 691340,
+          "sha256": "106f4f06515a4cfa93e43fdb1e011406fccfde170c9b892ec7578dbe7355ab42",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000009.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 10,
+          "file": "p010.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p010.jpg",
+          "iiif_label": "Seite 8",
+          "folio_or_page": "8",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 663201,
+          "sha256": "6975d806c8be983ab0e271f2715d81181e94f930562f37fe6ca613d135f3943a",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000010.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 11,
+          "file": "p011.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p011.jpg",
+          "iiif_label": "Seite 9",
+          "folio_or_page": "9",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 730266,
+          "sha256": "f4ebed8cd1a749b1b257bf1d2b310d19c0339f96e362d572eb35da5e88fcb6ed",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000011.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 12,
+          "file": "p012.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p012.jpg",
+          "iiif_label": "Seite 10",
+          "folio_or_page": "10",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 736399,
+          "sha256": "c87800c407dac02b95bf344fef444f3fe34d3c70be67aa4a5df9e475626c25e2",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000012.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 13,
+          "file": "p013.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p013.jpg",
+          "iiif_label": "Seite 11",
+          "folio_or_page": "11",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 656730,
+          "sha256": "8dc8ab3f447d8dfbe84bd6f0f8f4908871cbeb41c536f42095f3ed1b4dee0460",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000013.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 14,
+          "file": "p014.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p014.jpg",
+          "iiif_label": "Seite 12",
+          "folio_or_page": "12",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 687613,
+          "sha256": "d35242144468cb9c0cbe04002389e8ce088620ec781407f1a518e976db31a4ee",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000014.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 15,
+          "file": "p015.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p015.jpg",
+          "iiif_label": "Seite 13",
+          "folio_or_page": "13",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 682553,
+          "sha256": "5e20b60b912696bb580c28d4437a0dcc139e4dac4fbc82107a82165b9d4d35a0",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000015.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 16,
+          "file": "p016.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p016.jpg",
+          "iiif_label": "Seite 14",
+          "folio_or_page": "14",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 747627,
+          "sha256": "1c7fe6edaf085f79012f5d80496bfb7e6bd0e7382f3c8598a73e253ac0004e88",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000016.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 17,
+          "file": "p017.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p017.jpg",
+          "iiif_label": "Seite 15",
+          "folio_or_page": "15",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 768428,
+          "sha256": "52a3c5b44807d1f4fa28e1c942cd30c2e2fef83c0f1d3c40f1ec6dfe992c9f2f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000017.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 18,
+          "file": "p018.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p018.jpg",
+          "iiif_label": "Seite 16",
+          "folio_or_page": "16",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 793701,
+          "sha256": "de4cf4453027544bcfa26f7a9f2847085e1e998f7396afe893d87b960c02b709",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000018.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 19,
+          "file": "p019.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p019.jpg",
+          "iiif_label": "Seite 17",
+          "folio_or_page": "17",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 800794,
+          "sha256": "9b9f2118b8e67a0b0f27b776f3e3d380cd1cd5f862ad68fe807eab8324a36f70",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000019.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 20,
+          "file": "p020.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p020.jpg",
+          "iiif_label": "Seite 18",
+          "folio_or_page": "18",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 6"
+          ],
+          "bytes": 661314,
+          "sha256": "3a8d150542f96a05a3814540f0ac785734e0c8f417ecd31ae7f0d2c5e41c60da",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000020.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 21,
+          "file": "p021.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p021.jpg",
+          "iiif_label": "Seite 19",
+          "folio_or_page": "19",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 7"
+          ],
+          "bytes": 756221,
+          "sha256": "488ef3bd85b7ec043451aa74b478a89c62a7896c29841e3cbe35c6a55cd5560b",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000021.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 22,
+          "file": "p022.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p022.jpg",
+          "iiif_label": "Seite 20",
+          "folio_or_page": "20",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 7"
+          ],
+          "bytes": 710240,
+          "sha256": "4fc4ad8bc21e0f842ea9d67e94224e65e2ff2a9d00e61aec78dba596aef453dc",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000022.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 23,
+          "file": "p023.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p023.jpg",
+          "iiif_label": "Seite 21",
+          "folio_or_page": "21",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 7"
+          ],
+          "bytes": 746978,
+          "sha256": "994aa42f8620f5a895b51db6fc6db2008a69dccbdbef2b36cbea20fd2dc7ad20",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000023.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 24,
+          "file": "p024.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p024.jpg",
+          "iiif_label": "Seite 22",
+          "folio_or_page": "22",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 7"
+          ],
+          "bytes": 727561,
+          "sha256": "90d9a41a6724c0ed63b10f6492f0419c253c193d5722f67a70e43cc4de8e1e1f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000024.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 25,
+          "file": "p025.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p025.jpg",
+          "iiif_label": "Seite 23",
+          "folio_or_page": "23",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 8"
+          ],
+          "bytes": 750280,
+          "sha256": "ea0a1e8cab06e93c932c9b68e8f657a68b1aa8a1e53fce1e5f0b606e1b053a73",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000025.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 26,
+          "file": "p026.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p026.jpg",
+          "iiif_label": "Seite 24",
+          "folio_or_page": "24",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 8"
+          ],
+          "bytes": 725474,
+          "sha256": "c5e0ef79e2bf37b9802432bdfb34820c446bccdd8aef7302dfbecb7ee24afb99",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000026.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 27,
+          "file": "p027.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p027.jpg",
+          "iiif_label": "Seite 25",
+          "folio_or_page": "25",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 8"
+          ],
+          "bytes": 766302,
+          "sha256": "96e1b60b274098147dd597b91fa679ebacaf3bea47a05a2297e4efb519724237",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000027.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 28,
+          "file": "p028.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p028.jpg",
+          "iiif_label": "Seite 26",
+          "folio_or_page": "26",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 8"
+          ],
+          "bytes": 694838,
+          "sha256": "29581756fe322d5930a8df77f69a173f3d4ca9e426da26bf28895412babfabb6",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000028.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 29,
+          "file": "p029.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p029.jpg",
+          "iiif_label": "Seite 27",
+          "folio_or_page": "27",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 8"
+          ],
+          "bytes": 738868,
+          "sha256": "4e0d3d137396edf86b3b747e928ef23df7252c7b3b883dc94805414bae144dc1",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000029.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 30,
+          "file": "p030.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p030.jpg",
+          "iiif_label": "Seite 28",
+          "folio_or_page": "28",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 9"
+          ],
+          "bytes": 717052,
+          "sha256": "5dd6e3698fa1e3c24a42b0384f818d0909742c95f32630bc71b464ba7940e9bb",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000030.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 31,
+          "file": "p031.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p031.jpg",
+          "iiif_label": "Seite 29",
+          "folio_or_page": "29",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 9"
+          ],
+          "bytes": 716440,
+          "sha256": "a10752c212e51817bbb34381affb3ca92ed940f50a968ca07d6ee82c2d8c5280",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000031.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 32,
+          "file": "p032.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p032.jpg",
+          "iiif_label": "Seite 30",
+          "folio_or_page": "30",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 9"
+          ],
+          "bytes": 719074,
+          "sha256": "1776af84ed73d347e5506e9fff66ef43f71f83e9dbbd0f7aa5fb007b5061f17f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000032.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 33,
+          "file": "p033.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p033.jpg",
+          "iiif_label": "Seite 31",
+          "folio_or_page": "31",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 9"
+          ],
+          "bytes": 700021,
+          "sha256": "78c455ab13cdffad81ef101b15003012cd54078d220e4d4dabafdf43b479ac26",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000033.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 34,
+          "file": "p034.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p034.jpg",
+          "iiif_label": "Seite 32",
+          "folio_or_page": "32",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 10"
+          ],
+          "bytes": 736588,
+          "sha256": "d6558cc045e9a76ab3a1769cd55574c121fc5b4c7f9e87bb0730f2db7a97a1c3",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000034.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 35,
+          "file": "p035.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p035.jpg",
+          "iiif_label": "Seite 33",
+          "folio_or_page": "33",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 10"
+          ],
+          "bytes": 714382,
+          "sha256": "4f06cab6132926403b3253faba5677d2b69ef8be4d4b10a8c32e470a5d24e55e",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000035.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 36,
+          "file": "p036.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p036.jpg",
+          "iiif_label": "Seite 34",
+          "folio_or_page": "34",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 10"
+          ],
+          "bytes": 743401,
+          "sha256": "0cc8f257aad2f5682200aee2b6369a4f1f27ab6e5107cbb70e21590d2fa9f3b8",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000036.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 37,
+          "file": "p037.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p037.jpg",
+          "iiif_label": "Seite 35",
+          "folio_or_page": "35",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 11"
+          ],
+          "bytes": 689656,
+          "sha256": "5e6949d5fd6cd98d2f8bc4f6dbdc92030966412fbdf5896e9b2b8290b5ed749f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000037.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 38,
+          "file": "p038.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p038.jpg",
+          "iiif_label": "Seite 36",
+          "folio_or_page": "36",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 11"
+          ],
+          "bytes": 733094,
+          "sha256": "b8bdd9db70114bb0171e3aa5af3ebc3af7fb9bd3908f418879904c53394e1f16",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000038.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 39,
+          "file": "p039.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p039.jpg",
+          "iiif_label": "Seite 37",
+          "folio_or_page": "37",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 11"
+          ],
+          "bytes": 672687,
+          "sha256": "9287c87b238358e3847d92b195bb7641e60cbd0a63ab9868da00160205caa411",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000039.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 40,
+          "file": "p040.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p040.jpg",
+          "iiif_label": "Seite 38",
+          "folio_or_page": "38",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 718376,
+          "sha256": "3ea8233aa7ba10e357be7917ce9c54725b46a4bcc13383a8d9b53dbc5cf98630",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000040.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 41,
+          "file": "p041.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p041.jpg",
+          "iiif_label": "Seite 39",
+          "folio_or_page": "39",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 723217,
+          "sha256": "f00ce7d9d464f9f1f3fee880218fedbde560d166fcd59dc1dbb86015754e3689",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000041.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 42,
+          "file": "p042.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p042.jpg",
+          "iiif_label": "Seite 40",
+          "folio_or_page": "40",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 690994,
+          "sha256": "59438052e762b7141dbd2556ab08509edceb0de99ce24411858a00fa6e9590b7",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000042.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 43,
+          "file": "p043.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p043.jpg",
+          "iiif_label": "Seite 41",
+          "folio_or_page": "41",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 689156,
+          "sha256": "ec838e1572b0bd06a291cdf19f54461f6d1b4a9211fd8fb5a793a3c871b149ae",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000043.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 44,
+          "file": "p044.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p044.jpg",
+          "iiif_label": "Seite 42",
+          "folio_or_page": "42",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 691211,
+          "sha256": "4bd20456bc23e4a171ceea2dece25bd1342d972d49b87d9f543d1ef5aa6dbe3f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000044.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 45,
+          "file": "p045.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p045.jpg",
+          "iiif_label": "Seite 43",
+          "folio_or_page": "43",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 12"
+          ],
+          "bytes": 739277,
+          "sha256": "c7885438bc3f4de91e85b918f76d024d9b30780ef451fc66d3def7aa4e40adb4",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000045.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 46,
+          "file": "p046.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p046.jpg",
+          "iiif_label": "Seite 44",
+          "folio_or_page": "44",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 13"
+          ],
+          "bytes": 702999,
+          "sha256": "d7b3376822eb7ba1d64acb7d34e15c7a01dd03c24a05e166e63b0d3df843334f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000046.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 47,
+          "file": "p047.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p047.jpg",
+          "iiif_label": "Seite 45",
+          "folio_or_page": "45",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 13"
+          ],
+          "bytes": 715697,
+          "sha256": "f72af73a1e212883b2599b55df5c373051e51d3e8979d068568b99c64b213c63",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000047.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 48,
+          "file": "p048.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p048.jpg",
+          "iiif_label": "Seite 46",
+          "folio_or_page": "46",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 13"
+          ],
+          "bytes": 714589,
+          "sha256": "85124fcd45b9fd0fd02426756ec1b6efcc1c90dd5686c597ae2668551cd45f79",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000048.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 49,
+          "file": "p049.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p049.jpg",
+          "iiif_label": "Seite 47",
+          "folio_or_page": "47",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 13"
+          ],
+          "bytes": 762687,
+          "sha256": "e1039b7fdf4e4229c1cd642c4a5561748e172e864daf87b3d26ae9556f4cd67c",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000049.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 50,
+          "file": "p050.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p050.jpg",
+          "iiif_label": "Seite 48",
+          "folio_or_page": "48",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 13"
+          ],
+          "bytes": 734443,
+          "sha256": "a11adf3c6362f1b7fed093c6f9071e6ea7b56c6390c45beadbe7d59bf88de4aa",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000050.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 51,
+          "file": "p051.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p051.jpg",
+          "iiif_label": "Seite 49",
+          "folio_or_page": "49",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 14"
+          ],
+          "bytes": 728597,
+          "sha256": "63b416ccf94c00beddc16df343532eff77fa735e204664166ca4deea622baa0a",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000051.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 52,
+          "file": "p052.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p052.jpg",
+          "iiif_label": "Seite 50",
+          "folio_or_page": "50",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 14"
+          ],
+          "bytes": 727831,
+          "sha256": "d8f283e52c51dc3083bfca8a9c79ae9ded2560d4769d89dd97a41ed1084411fc",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000052.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 53,
+          "file": "p053.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p053.jpg",
+          "iiif_label": "Seite 51",
+          "folio_or_page": "51",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 14"
+          ],
+          "bytes": 717086,
+          "sha256": "ac7ed6c84ae081561dccc7e9d5e6acdedc80413696558b2e35f7ece2e9040f47",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000053.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 54,
+          "file": "p054.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p054.jpg",
+          "iiif_label": "Seite 52",
+          "folio_or_page": "52",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 15"
+          ],
+          "bytes": 777846,
+          "sha256": "5e8c9c62047be3e0a25dd4de0b47cdbda87428b8c05e009a7fb78ef9fce55432",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000054.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 55,
+          "file": "p055.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p055.jpg",
+          "iiif_label": "Seite 53",
+          "folio_or_page": "53",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 15"
+          ],
+          "bytes": 695250,
+          "sha256": "cf320e33b9a73936f5655ec2f73ca18aecfa9d302b57e4024344c44f2b6d72c3",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000055.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 56,
+          "file": "p056.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p056.jpg",
+          "iiif_label": "Seite 54",
+          "folio_or_page": "54",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 16"
+          ],
+          "bytes": 745864,
+          "sha256": "55fb7b3d451567991e35753b91c6e994b4d4a6498a3f31c1e95de8e6b53ab017",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000056.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 57,
+          "file": "p057.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p057.jpg",
+          "iiif_label": "Seite 55",
+          "folio_or_page": "55",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 16"
+          ],
+          "bytes": 690616,
+          "sha256": "91c336c8fc26ba532ac0c1e97ac6e3780f0f04a27bd7e62bbd2c37311a504401",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000057.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 58,
+          "file": "p058.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p058.jpg",
+          "iiif_label": "Seite 56",
+          "folio_or_page": "56",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 16"
+          ],
+          "bytes": 755477,
+          "sha256": "e7bc0492f03e83407429a77f30a98fae7f729ca0cdf690d815afc985e95f17f2",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000058.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 59,
+          "file": "p059.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p059.jpg",
+          "iiif_label": "Seite 57",
+          "folio_or_page": "57",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 16"
+          ],
+          "bytes": 737335,
+          "sha256": "8c64a27f863c59602478f9d6755af4014be995a6d2bc7eabc54ab74703dc4e95",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000059.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 60,
+          "file": "p060.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p060.jpg",
+          "iiif_label": "Seite 58",
+          "folio_or_page": "58",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 16"
+          ],
+          "bytes": 737432,
+          "sha256": "fbc3d315ba243c776f7dc8410497b8edf7992a72beb4a4a0a77df2da7340ce8a",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000060.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 61,
+          "file": "p061.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p061.jpg",
+          "iiif_label": "Seite 59",
+          "folio_or_page": "59",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 17"
+          ],
+          "bytes": 768513,
+          "sha256": "f2aeac58f898ed0ef96ff725549092dca8f80d08bb30591d66f8a8530bed4818",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000061.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 62,
+          "file": "p062.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p062.jpg",
+          "iiif_label": "Seite 60",
+          "folio_or_page": "60",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 17",
+            "Fach 18"
+          ],
+          "bytes": 799770,
+          "sha256": "c99a3a21b5be342a5b5a85fe1b4e04d4d86e0f3bd7cdc94fffe67e2d6c1544fa",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000062.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 63,
+          "file": "p063.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p063.jpg",
+          "iiif_label": "Seite 61",
+          "folio_or_page": "61",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 19"
+          ],
+          "bytes": 788518,
+          "sha256": "77542ad331c5cb03bb922cf99b608acc6d8ec0a800bb1516949cfbcd4ceb1c5c",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000063.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 64,
+          "file": "p064.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p064.jpg",
+          "iiif_label": "Seite 62",
+          "folio_or_page": "62",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 19"
+          ],
+          "bytes": 720344,
+          "sha256": "ef81843830d50e341cc9669b9e2a92a5c3f17acc907d2e309ff2a69465bea4d4",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000064.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 65,
+          "file": "p065.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p065.jpg",
+          "iiif_label": "Seite 63",
+          "folio_or_page": "63",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 19"
+          ],
+          "bytes": 734756,
+          "sha256": "4799a21da6308bd8de4538ad286d8d7ca4412ae26bd71bf6b4511bc9268a1fd8",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000065.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 66,
+          "file": "p066.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p066.jpg",
+          "iiif_label": "Seite 64",
+          "folio_or_page": "64",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 19"
+          ],
+          "bytes": 708065,
+          "sha256": "6430645d359d0fc4ac8a925a3215257c29ec5a82bec4e013150fb5ca6da19b52",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000066.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 67,
+          "file": "p067.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p067.jpg",
+          "iiif_label": "Seite 65",
+          "folio_or_page": "65",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 20"
+          ],
+          "bytes": 737957,
+          "sha256": "9cc56bd965584c424a9bbea7b60e68a5ad9a576b91eb83c0154b843eddd15233",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000067.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 68,
+          "file": "p068.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p068.jpg",
+          "iiif_label": "Seite 66",
+          "folio_or_page": "66",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 20"
+          ],
+          "bytes": 695509,
+          "sha256": "68f411cd3d6a6bfe6dd652c70ea5ecb24da397519f9794f94ba9c3877babb329",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000068.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 69,
+          "file": "p069.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p069.jpg",
+          "iiif_label": "Seite 67",
+          "folio_or_page": "67",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 21"
+          ],
+          "bytes": 775973,
+          "sha256": "e7d1ac3111dc44c68591bbd709bf516caeccdf078c097fbd57959b9c71a2a150",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000069.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 70,
+          "file": "p070.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p070.jpg",
+          "iiif_label": "Seite 68",
+          "folio_or_page": "68",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 21"
+          ],
+          "bytes": 730868,
+          "sha256": "9c3927b4f2f88d6f98fac03f4826b7eb6c7c9cba9d047bccec312f2e15c92d19",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000070.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 71,
+          "file": "p071.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p071.jpg",
+          "iiif_label": "Seite 69",
+          "folio_or_page": "69",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 21"
+          ],
+          "bytes": 785585,
+          "sha256": "390a6343289f545b8fec9e8e2ec928aa4e4e977706c0ec12a793c754e4b2b2a3",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000071.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 72,
+          "file": "p072.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p072.jpg",
+          "iiif_label": "Seite 70",
+          "folio_or_page": "70",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 21",
+            "Fach 22"
+          ],
+          "bytes": 758017,
+          "sha256": "f86495906033c7e9c031dc63b0adff7d710a5e400466f9869f953a101c9be582",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000072.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 73,
+          "file": "p073.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p073.jpg",
+          "iiif_label": "Seite 71",
+          "folio_or_page": "71",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z",
+            "Fach 22",
+            "Fach 23"
+          ],
+          "bytes": 727937,
+          "sha256": "e5230d9ae1ac001d161e764fec4757518dd9758e5f6dff4c823c235985b5f61c",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000073.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 74,
+          "file": "p074.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p074.jpg",
+          "iiif_label": "Seite 72",
+          "folio_or_page": "72",
+          "section": "music",
+          "structures": [
+            "Amaro III, Lit S-Z"
+          ],
+          "bytes": 654335,
+          "sha256": "eac0242b9dc33b5398ec313b1a534fac60caf7587a2bb9ed50525f324a27f05f",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000074.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 75,
+          "file": "p075.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p075.jpg",
+          "iiif_label": "Seite 73",
+          "folio_or_page": "73",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 740879,
+          "sha256": "0d182e38cecae6b8aed057cddf5cba3d0eb9240d2ad7a3c6c7c6649bb4d40a23",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000075.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 76,
+          "file": "p076.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p076.jpg",
+          "iiif_label": "Seite 74",
+          "folio_or_page": "74",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 727596,
+          "sha256": "387b09063f4d875516ef4e1a09c81d6ed225d110b8b7119635f3a308ae26267b",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000076.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 77,
+          "file": "p077.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p077.jpg",
+          "iiif_label": "Seite 75",
+          "folio_or_page": "75",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 689650,
+          "sha256": "2e627f16bda5f5b1b6fc0562c186b509c7147a40d256e07804e2a444e722c605",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000077.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 78,
+          "file": "p078.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p078.jpg",
+          "iiif_label": "Seite 76",
+          "folio_or_page": "76",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 727597,
+          "sha256": "0b4d5a5e1e6acd081c5edc36651373285016f3c6b0f4e9b777533859967dbd8b",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000078.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 79,
+          "file": "p079.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p079.jpg",
+          "iiif_label": "Seite 77",
+          "folio_or_page": "77",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 666851,
+          "sha256": "4dcac7194d861cbb2632f315688d6af7ec318c68c28d6e0a01cd0a82e330c115",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000079.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 80,
+          "file": "p080.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p080.jpg",
+          "iiif_label": "Seite 78",
+          "folio_or_page": "78",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 699335,
+          "sha256": "74e1134f6b94ecf316b1dd28f6990d7d98ee59f06343c6ca02df956ecfddddb1",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000080.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 81,
+          "file": "p081.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p081.jpg",
+          "iiif_label": "Seite 79",
+          "folio_or_page": "79",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 657006,
+          "sha256": "d842598c68d55146948fbd5aa3632d097ed08b6ce37be94077a11be2634ca0e0",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000081.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 82,
+          "file": "p082.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p082.jpg",
+          "iiif_label": "Seite 80",
+          "folio_or_page": "80",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 674173,
+          "sha256": "68a6153b241256ef5d2c27520328666cba1e21e91f25423f6ec16dade569b493",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000082.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 83,
+          "file": "p083.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p083.jpg",
+          "iiif_label": "Seite 81",
+          "folio_or_page": "81",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 668450,
+          "sha256": "4ea0b0d7c8dbc493385ec17e445de563c0db9e44507bab32bea13dc233f61275",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000083.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 84,
+          "file": "p084.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p084.jpg",
+          "iiif_label": "Seite 82",
+          "folio_or_page": "82",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24"
+          ],
+          "bytes": 693264,
+          "sha256": "52e66f1393d19d323b5630a66003b2dfd44ec9a7c76d7b5762fe49b74a6b1edb",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000084.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 85,
+          "file": "p085.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p085.jpg",
+          "iiif_label": "Seite 83",
+          "folio_or_page": "83",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 24",
+            "Fach 25"
+          ],
+          "bytes": 766428,
+          "sha256": "5213faf0c2b0f819ad863ec45b553149cb0af1ad646ffc723dc7f7a1800dbd80",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000085.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 86,
+          "file": "p086.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p086.jpg",
+          "iiif_label": "Seite 84",
+          "folio_or_page": "84",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 25"
+          ],
+          "bytes": 704523,
+          "sha256": "52876daa0562f7e4dd013f12ce4230d36973b23b41cb82001a94ba7b967e8882",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000086.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 87,
+          "file": "p087.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p087.jpg",
+          "iiif_label": "Seite 85",
+          "folio_or_page": "85",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 25"
+          ],
+          "bytes": 749261,
+          "sha256": "a95939f1f39a77af40b9ed8aab5ebbce82758dd65e5d516abe62266ec93d80ca",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000087.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 88,
+          "file": "p088.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p088.jpg",
+          "iiif_label": "Seite 86",
+          "folio_or_page": "86",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 25"
+          ],
+          "bytes": 711403,
+          "sha256": "65db6d3c1da78eadbc2307ac6be39736c48870eb9938fdde4684706fbf74244d",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000088.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 89,
+          "file": "p089.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p089.jpg",
+          "iiif_label": "Seite 87",
+          "folio_or_page": "87",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 25",
+            "Fach 26"
+          ],
+          "bytes": 748436,
+          "sha256": "3ff5f8dd698c8d9d102da9cfe52abd908d82d48a11087db00caabb94e14a27a0",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000089.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 90,
+          "file": "p090.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p090.jpg",
+          "iiif_label": "Seite 88",
+          "folio_or_page": "88",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 26"
+          ],
+          "bytes": 688597,
+          "sha256": "ebc474fbbdfb6b84b03dc3baf760a1683dfcdb8a1acfdeedbd104c73b71f3908",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000090.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 91,
+          "file": "p091.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p091.jpg",
+          "iiif_label": "Seite 89",
+          "folio_or_page": "89",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 26"
+          ],
+          "bytes": 771331,
+          "sha256": "77d4383377489ec83c60e79e3c701e10b3ea989e4500c3a99146a256fe6a9658",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000091.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 92,
+          "file": "p092.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p092.jpg",
+          "iiif_label": "Seite 90",
+          "folio_or_page": "90",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 26"
+          ],
+          "bytes": 687019,
+          "sha256": "110da875354a501dcde050b383f6116ad2c90d60d3f266cd699b8550b9da8233",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000092.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 93,
+          "file": "p093.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p093.jpg",
+          "iiif_label": "Seite 91",
+          "folio_or_page": "91",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 26"
+          ],
+          "bytes": 752824,
+          "sha256": "28f490ef06cd8760fbcdff97f48dfcd6940939acc97e2f324ccfaa0e43b0f140",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000093.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 94,
+          "file": "p094.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p094.jpg",
+          "iiif_label": "Seite 92",
+          "folio_or_page": "92",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 26",
+            "Fach 27"
+          ],
+          "bytes": 707760,
+          "sha256": "e4489e07c768d8b8962d58580d3524e4b1a4f37840a19805314f22333155b00d",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000094.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 95,
+          "file": "p095.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p095.jpg",
+          "iiif_label": "Seite 93",
+          "folio_or_page": "93",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 27"
+          ],
+          "bytes": 721370,
+          "sha256": "c2164ee35dbb237ad711500c3782454ab41de7d22a7971e6f31e680ddc156cd0",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000095.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 96,
+          "file": "p096.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p096.jpg",
+          "iiif_label": "Seite 94",
+          "folio_or_page": "94",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 27"
+          ],
+          "bytes": 777645,
+          "sha256": "d41c0c3be8112c53e00c0159a3fe3ad01b48b10a36e618a7058d2c74221e5be8",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000096.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 97,
+          "file": "p097.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p097.jpg",
+          "iiif_label": "Seite 95",
+          "folio_or_page": "95",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 27"
+          ],
+          "bytes": 776243,
+          "sha256": "96db084d2f56dd8c13affb50d2225a84c6993035c0d86737017d4e6bd01479eb",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000097.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 98,
+          "file": "p098.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p098.jpg",
+          "iiif_label": "Seite 96",
+          "folio_or_page": "96",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 27",
+            "Fach 28"
+          ],
+          "bytes": 804683,
+          "sha256": "01d5672829629a8aac47051db4abebd99b9785cd8db677f41fca78efc6e6d636",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000098.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 99,
+          "file": "p099.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p099.jpg",
+          "iiif_label": "Seite 97",
+          "folio_or_page": "97",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 28",
+            "Fach 29"
+          ],
+          "bytes": 767215,
+          "sha256": "fd92bf10f9dc30d461c65a19c354755dfdcbabf48558e8f532fe11c212128e06",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000099.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 100,
+          "file": "p100.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p100.jpg",
+          "iiif_label": "Seite 98",
+          "folio_or_page": "98",
+          "section": "music",
+          "structures": [
+            "Musica senza Nome dell'Autore",
+            "Fach 29"
+          ],
+          "bytes": 718443,
+          "sha256": "257ff15e53ed102b69229fe04f37742f9bbafc291e9e3d24db3727480e3c6941",
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000100.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 101,
+          "file": "p101.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p101.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000101.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 102,
+          "file": "p102.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p102.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000102.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 103,
+          "file": "p103.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p103.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000103.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 104,
+          "file": "p104.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p104.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000104.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 105,
+          "file": "p105.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p105.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000105.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 106,
+          "file": "p106.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p106.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000106.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 107,
+          "file": "p107.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p107.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Beilage: Dem Ceremonario Herrn Antonio Stephan"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000107.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 108,
+          "file": "p108.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p108.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Beilage: Dem Ceremonario Herrn Antonio Stephan"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000108.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 109,
+          "file": "p109.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p109.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Einband"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000109.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 110,
+          "file": "p110.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p110.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Einband"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000110.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 111,
+          "file": "p111.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p111.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "Buchrücken"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000111.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 112,
+          "file": "p112.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p112.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "W-Dl-419 Wappen Kursachsen zwischen Zweigen / \"ICS\""
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000112.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 113,
+          "file": "p113.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p113.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "W-Dl-911 Wappen Schönburg"
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000113.tif.original.jpg/full/1900,/0/default.jpg"
+        },
+        {
+          "canvas_index": 114,
+          "file": "p114.jpg",
+          "scan_path": "data/dresden_church/scans/slub_1780/p114.jpg",
+          "iiif_label": "Seite  -",
+          "folio_or_page": null,
+          "section": "back_matter",
+          "structures": [
+            "W-Dl-419 Wappen Kursachsen zwischen Zweigen / \"ICS\""
+          ],
+          "bytes": null,
+          "sha256": null,
+          "source_url": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2FCatadeMud_425373169%2FCatadeMud_425373169_tif%2Fjpegs%2F00000114.tif.original.jpg/full/1900,/0/default.jpg"
+        }
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Between 1762 and 1787, Leipzig music dealer Johann Gottlob Immanuel Breitkopf published 22 illustrated catalogues printing the opening bars of roughly 15,000 works—thousands of which later vanished. Meanwhile, **[RISM](https://rism.info/)** (the world's open inventory of historical sheet music) contains 2.15 million musical openings, including hundreds of thousands of manuscripts whose composer is listed only as *Anonymus*.
 
-I extracted all 22 Breitkopf volumes (**11,868** symbolic openings; see [`catalogs/breitkopf/`](catalogs/breitkopf/README.md)), matched them locally against the December 1, 2026 RISM open MARCXML snapshot, and audited **every single showcase case below across four independent AI model families** (Gemini Neon, Gemini Carbon, Claude Opus 5.6, and GPT-6.3 Astra) plus direct primary-manuscript facsimile checks (see [`docs/pipeline.md`](docs/pipeline.md)). Below are the **15 curated showcase cases**, grouped honestly into **7 preliminary rediscovery leads**, **2 landmark misattribution / lost-title identifications**, **5 strongly supported anonymous attributions of known works (pending specialist review)**, and **1 probable 1767 Breitkopf catalogue misattribution**.
+I extracted **15,145** symbolic openings across four 18th-century European thematic catalogues (**Breitkopf 1762–1787** [`11,868`], **Ringmacher 1773** [`627`], **Lukas Sarasin, Basel** [`1,352`], and **Dresden Catholic Court Church 1765 & ca. 1780–84** [`1,298`]), matched them locally against the December 1, 2026 RISM open MARCXML snapshot, and audited **every single showcase case below across four independent AI model families** (Gemini Neon, Gemini Carbon, Claude Opus 5.6, and GPT-6.3 Astra) plus direct primary-manuscript facsimile checks (see [`docs/pipeline.md`](docs/pipeline.md)). Below are the **18 curated showcase cases**, grouped honestly into **9 preliminary rediscovery leads**, **2 landmark misattribution / lost-title identifications**, **6 strongly supported anonymous attributions of known works (pending specialist review)**, and **1 probable 1767 Breitkopf catalogue misattribution**.
 
 ## Summary at a Glance
 
@@ -15,18 +15,21 @@ I extracted all 22 Breitkopf volumes (**11,868** symbolic openings; see [`catalo
 | 5 | [Carl Höckh](#5-carl-hoeckh--violin-sonata-v-in-a-major) | Violin Sonata V in A major (Andante – Allegro – Polonaise – Menuet w/ 3 Var.) | [`D-B Mus.ms.anon. 1578`](https://rism.online/sources/1001191190) | Preliminary Rediscovery Lead (Digitized Full MS) |
 | 6 | [Ignazio Fiorillo](#6-ignazio-fiorillo--sinfonia-i-in-g-major) | Sinfonia I in G major (for 4-part strings) | [`N-T XM 120`](https://rism.online/sources/170000065) | Preliminary Rediscovery Lead |
 | 7 | [Franz Querfurth](#7-franz-querfurth--double-symphony-recovery-g-and-c) | Double Symphony Recovery: Sinfonia IV in G major & Sinfonia I in C major | [`D-Z Mu 847 (Sinf. IV) & D-Z Mu 850 (Sinf. I)`](https://rism.online/sources/220032361) | Preliminary Rediscovery Lead (Double Recovery) |
-| 8 | ['Mozart' → Anton Stamitz](#8-mozart-kv-deest--stamitz-symphonie-concertante) | Symphonie Concertante in F major (DTB F 10 / RISM A/I S 4350) | [`PL-CZ II-172`](https://rism.online/sources/300000865) | Solved Misattribution ('Mozart' KV deest → Anton/Carl Stamitz) |
-| 9 | [Georg Philipp Telemann](#9-georg-philipp-telemann--der-weibliche-magister) | Comic Cantata 'Der weibliche Magister' (TVWV deest — Opening Aria) | [`D-Gs 2° Bibl. Uff. 562-563 Rara`](https://rism.online/sources/453001545) | Bidirectional Discovery (Lost TVWV deest Title Recovered) |
-| 10 | [Angelo Maria Scaccia](#10-angelo-maria-scaccia--violin-concerto-op-1-no-1) | Violin Concerto in B-flat major, Op. 1 No. 1 (Dresden Schrank II, PS-66) | [`D-Dl Mus.2-O-1,19`](https://rism.online/sources/212003595) | Strongly Supported Attribution (Op. 1 No. 1, Schrank II PS-66) |
-| 11 | [Josef Antonín Štěpán](#11-josef-antonin-stepan--keyboard-concerto-in-d-major) | Keyboard Concerto in D major (PicŠ Š.117) | [`A-SEI V 1235`](https://rism.online/sources/600026020) | Strongly Supported Attribution (Restores Lost Parts) |
-| 12 | [Georg Christoph Wagenseil](#12-georg-christoph-wagenseil--aria-quanto-fido-ladorai) | Aria 'Quanto fido l'adorai' in A major (Andantino) | [`B-Bc 5328`](https://rism.online/sources/706000199) | Strongly Supported Attribution (Sole RISM Witness) |
-| 13 | [Agostino Accorimboni](#13-agostino-accorimboni--das-herbstabentheur-aria-2) | Aria 'Mit der Liebesgöttin Blicken' from Das Herbstabentheur (Il finto cavaliere) | [`D-B Mus.ms. 30076 (pp. 27–33)`](https://rism.online/sources/455026364) | Strongly Supported Attribution |
-| 14 | [Anton Ferdinand Titz](#14-anton-ferdinand-titz--trois-duos-no-3-in-c-major) | Trois duos pour deux violons, No. 3 in C major (Allegro) | [`D-MT Mus.ms. 4426`](https://rism.online/sources/454009784) | Strongly Supported Attribution (3-for-3 Set) |
-| 15 | ['Seiffert' → Carl Höckh](#15-seiffert--probable-carl-hockh-audit-counter-example) | Violin Solo / Sonata in A major (Adagio) | [`B-Bc 26382/III`](https://rism.online/sources/702002640) | Probable 1767 Breitkopf Misattribution |
+| 8 | [Christian Friedrich Schale](#8-christian-friedrich-schale--cembalo-flauto-sonatas) | Double Recovery: Sonatas II (D major) & I (F major) for Harpsichord & Flute | [`D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)`](https://rism.online/sources/469438800) | Preliminary Rediscovery Lead (Double Recovery · Ringmacher 1773) |
+| 9 | [Andrea Bernasconi](#9-andrea-bernasconi--overture-11-in-d-major) | Overture / Sinfonia in D major (Allegro) | [`S-Skma Alströmer saml. 172:7`](https://rism.online/sources/190011124) | Preliminary Rediscovery Lead (Lukas Sarasin, Basel) |
+| 10 | ['Mozart' → Anton Stamitz](#8-mozart-kv-deest--stamitz-symphonie-concertante) | Symphonie Concertante in F major (DTB F 10 / RISM A/I S 4350) | [`PL-CZ II-172`](https://rism.online/sources/300000865) | Solved Misattribution ('Mozart' KV deest → Anton/Carl Stamitz) |
+| 11 | [Georg Philipp Telemann](#9-georg-philipp-telemann--der-weibliche-magister) | Comic Cantata 'Der weibliche Magister' (TVWV deest — Opening Aria) | [`D-Gs 2° Bibl. Uff. 562-563 Rara`](https://rism.online/sources/453001545) | Bidirectional Discovery (Lost TVWV deest Title Recovered) |
+| 12 | [Angelo Maria Scaccia](#10-angelo-maria-scaccia--violin-concerto-op-1-no-1) | Violin Concerto in B-flat major, Op. 1 No. 1 (Dresden Schrank II, PS-66) | [`D-Dl Mus.2-O-1,19`](https://rism.online/sources/212003595) | Strongly Supported Attribution (Op. 1 No. 1, Schrank II PS-66) |
+| 13 | [F.-A. Danican Philidor](#12-philidor--venez-sous-ces-bosquets-charmants) | Ariette 'Venez, venez sous ces bosquets charmants' (La paix du bocage, RISM A/I P 1948) | [`D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus`](https://rism.online/sources/450115204) | Strongly Supported Attribution (2 Anonymous MSS · Sarasin) |
+| 14 | [Josef Antonín Štěpán](#11-josef-antonin-stepan--keyboard-concerto-in-d-major) | Keyboard Concerto in D major (PicŠ Š.117) | [`A-SEI V 1235`](https://rism.online/sources/600026020) | Strongly Supported Attribution (Restores Lost Parts) |
+| 15 | [Georg Christoph Wagenseil](#12-georg-christoph-wagenseil--aria-quanto-fido-ladorai) | Aria 'Quanto fido l'adorai' in A major (Andantino) | [`B-Bc 5328`](https://rism.online/sources/706000199) | Strongly Supported Attribution (Sole RISM Witness) |
+| 16 | [Agostino Accorimboni](#13-agostino-accorimboni--das-herbstabentheur-aria-2) | Aria 'Mit der Liebesgöttin Blicken' from Das Herbstabentheur (Il finto cavaliere) | [`D-B Mus.ms. 30076 (pp. 27–33)`](https://rism.online/sources/455026364) | Strongly Supported Attribution |
+| 17 | [Anton Ferdinand Titz](#14-anton-ferdinand-titz--trois-duos-no-3-in-c-major) | Trois duos pour deux violons, No. 3 in C major (Allegro) | [`D-MT Mus.ms. 4426`](https://rism.online/sources/454009784) | Strongly Supported Attribution (3-for-3 Set) |
+| 18 | ['Seiffert' → Carl Höckh](#15-seiffert--probable-carl-hockh-audit-counter-example) | Violin Solo / Sonata in A major (Adagio) | [`B-Bc 26382/III`](https://rism.online/sources/702002640) | Probable 1767 Breitkopf Misattribution |
 
 ---
 
-## Part I — Flagship Preliminary Rediscovery Leads (7)
+## Part I — Flagship Preliminary Rediscovery Leads (9)
 
 No named concordances for these works were found in the RISM snapshot searched (December 1, 2026 export; 1.66 million records). Two (**#1 Agnesi** and **#5 Höckh**) have open-access online facsimiles already visually verified note-for-note against Breitkopf. Each entry lists both the musical/provenance evidence and the exact offline library book or undigitized archive scan still needed for final confirmation.
 
@@ -215,6 +218,56 @@ No named concordances for these works were found in the RISM snapshot searched (
 > **Verification Status & Why Offline Checks Remain:** Neither Zwickau manuscript is digitized online. Ordering scans of `D-Z Mu 847` and `D-Z Mu 850` from Ratsschulbibliothek Zwickau (to compare paper, watermarks, and copyist hands) and checking Jan LaRue's printed symphony catalogue (`Q300`) plus the Querfurth/Kunze overlap on `D-RH Ms 888` are needed before finalizing authorship.
 
 ---
+<a id="8-christian-friedrich-schale--cembalo-flauto-sonatas"></a>
+
+### 8. Christian Friedrich Schale (1713–1800) — Double Recovery: Sonatas II (D major) & I (F major) for Harpsichord & Flute
+
+**Status:** `Preliminary Rediscovery Lead · Double Recovery across 3 Berlin Sing-Akademie MSS (Ringmacher 1773)` · **Breitkopf JSONL ID:** `ringmacher_1773:p015_r06`
+
+| Breitkopf Printed Excerpt (Ringmacher (Berlin, 1773), p. 11) | Matched RISM *Anonymus* Incipit (`D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)`) |
+| :---: | :---: |
+| ![Breitkopf excerpt](findings/breitkopf/excerpts/ringmacher_1773__p015_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/ringmacher_1773__p015_r06.png) |
+| *Heading:* Ringmacher (1773), p. 11 — II. Schale (D major) & I. Schale (F major), Cembalo e Flauto ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10599934?page=15)) | *Part:* `cemb` · Clef `C-1` · Key `xFC` · Meter `c/` ([RISM Record ↗](https://rism.online/sources/469438800)) |
+
+- **Holding Archive:** Sing-Akademie zu Berlin, Notenarchiv — `D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)` ([`sources/469438800`](https://rism.online/sources/469438800))
+- **Source Date:** ca. 1750–1800 (3 anonymous Berlin Sing-Akademie copies)
+- **Scoring & Key:** D major (II) & F major (I) · cemb part surviving; RISM cataloguer independently noted missing upper melodic voice (now identified as Flauto)
+- **Breitkopf PAEC:** `4''AA+{8A'''D''AG}/2F4ED/`
+
+#### Why I Believe This Is a Match
+
+- **Notes match verbatim across TWO sonatas and THREE Berlin manuscripts:** Ringmacher's 1773 Berlin catalogue prints `II. Schale.` (D major) right below `I. Schale.` (F major) under *Trii a Cembalo* (`Cembalo, Flauto`). Both match verbatim across three anonymous Sing-Akademie zu Berlin manuscripts: `II. Schale.` matches **both** `D-Bsa SA 4388` ([469438800](https://rism.online/sources/469438800)) and `D-Bsa SA 4425 (4)` ([469442504](https://rism.online/sources/469442504)), while sibling `I. Schale.` (`p015_r05`) matches **`D-Bsa SA 4425 (3)`** ([469442503](https://rism.online/sources/469442503)) sitting immediately before `SA 4425 (4)` in the exact same bundle!
+- **Solves a RISM cataloguer's own mystery:** On `D-Bsa SA 4388`, the RISM cataloguer independently wrote: *"Möglicherweise handelt es sich um keine reine Cembalosonate, sondern um ein Werk für eine (nicht erhaltene) Oberstimme und Cembalo"* ('Possibly not a pure harpsichord sonata, but a work for a lost upper voice and harpsichord'). Ringmacher 1773 identifies that missing upper voice as **Flauto** (flute).
+- **No named concordances in RISM snapshot (4/4 unanimous audit):** All four independent audit models confirmed all three `D-Bsa` records remain `Anonymus` on live `rism.online` (updated Dec 2026), with zero named copies of this pair surviving in RISM. Sing-Akademie zu Berlin already holds 13 named works by Berlin court musician Christian Friedrich Schale.
+
+> **Verification Status & Why Offline Checks Remain:** Only the harpsichord (`cemb`) parts survive in `D-Bsa SA 4388` and `SA 4425 (3)–(4)` (the flute parts are lost). Check Berlin Sing-Akademie / Zelter archival inventories and Schale worklists offline to confirm no named flute part survives separately.
+
+---
+<a id="9-andrea-bernasconi--overture-11-in-d-major"></a>
+
+### 9. Andrea Bernasconi (ca. 1706–1784) — Overture / Sinfonia in D major (Allegro)
+
+**Status:** `Preliminary Rediscovery Lead · 22/22 Unique Match (Lukas Sarasin Catalogue, Basel)` · **Breitkopf JSONL ID:** `sarasin:p005_r04`
+
+| Breitkopf Printed Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 1) | Matched RISM *Anonymus* Incipit (`S-Skma Alströmer saml. 172:7`) |
+| :---: | :---: |
+| ![Breitkopf excerpt](findings/breitkopf/excerpts/sarasin__p005_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p005_r04.png) |
+| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802), p. 1 — Overture 11. à 6. Allegro (Bernasconi) ([MDZ Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `vl 1` · Clef `G-2` · Key `xFC` · Meter `c` ([RISM Record ↗](https://rism.online/sources/190011124)) |
+
+- **Holding Archive:** Musik- och teaterbiblioteket, Stockholm — `S-Skma Alströmer saml. 172:7` ([`sources/190011124`](https://rism.online/sources/190011124))
+- **Source Date:** 1750–1799 (Alströmer Collection)
+- **Scoring & Key:** D major · vl (2), vla, b (Sarasin lists 2 vl, 2 cor, vla, b; routine horn omission in chamber copies)
+- **Breitkopf PAEC:** `4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/`
+
+#### Why I Believe This Is a Match
+
+- **Notes match 22 for 22 verbatim (unique in 2.15M RISM incipits):** Every single pitch, octave drop (`F#5 → D4`), dotted rhythm, and ascending D-major scale across both opening bars (`22/22` notes, `21/21` intervals, `IDF = 127.17`) matches identically between Lukas Sarasin's handwritten Basel thematic catalogue (`p. 1`, crossed out so the Basel copy itself is lost) and anonymous Stockholm `S-Skma Alströmer saml. 172:7`.
+- **Zero competing attributions across all 4 audit models:** All four independent audit models confirmed `sources/190011124` is still `Anonymus` on live `rism.online`, is the sole match to this 22-note opening across all 2.15M RISM incipits, and has zero competing composer claims in RISM.
+- **No incipited named Bernasconi copy in RISM:** None of the ~20 incipited Bernasconi D-major symphonies or opera overtures in RISM match this opening. Andrea Bernasconi served as court *Kapellmeister* in Munich and was widely celebrated across 18th-century Europe.
+
+> **Verification Status & Why Offline Checks Remain:** Check the un-incipited named Bernasconi D-major symphony in Sweden (`S-Uu Instr. mus. i hs. 13:11`, [sources/190006708](https://rism.online/sources/190006708), 4 strings, 1751–1778) and un-incipited `I-Vc` Venice D-major symphonies, plus Jan LaRue's printed symphony catalogue, to see whether a named copy already survives un-incipited.
+
+---
 
 ## Part II — Landmark Misattribution Corrections & Lost-Title Identifications (2)
 
@@ -222,7 +275,7 @@ Beyond anonymous manuscripts, cross-matching Breitkopf against all 2.15 million 
 
 <a id="8-mozart-kv-deest--stamitz-symphonie-concertante"></a>
 
-### 8. RISM: 'Mozart' (KV deest) → Anton Stamitz (Breitkopf: 'Carlo STAMITZ') — Symphonie Concertante in F major (DTB F 10 / RISM A/I S 4350)
+### 10. RISM: 'Mozart' (KV deest) → Anton Stamitz (Breitkopf: 'Carlo STAMITZ') — Symphonie Concertante in F major (DTB F 10 / RISM A/I S 4350)
 
 **Status:** `Solved Misattribution · De-Attributes 'Mozart' KV deest Manuscript (Kaiser → Anton Stamitz)` · **Breitkopf JSONL ID:** `supp14_1781:p005_left_r_r08`
 
@@ -248,7 +301,7 @@ Beyond anonymous manuscripts, cross-matching Breitkopf against all 2.15 million 
 ---
 <a id="9-georg-philipp-telemann--der-weibliche-magister"></a>
 
-### 9. Georg Philipp Telemann (1681–1767) — Comic Cantata 'Der weibliche Magister' (TVWV deest — Opening Aria)
+### 11. Georg Philipp Telemann (1681–1767) — Comic Cantata 'Der weibliche Magister' (TVWV deest — Opening Aria)
 
 **Status:** `Bidirectional Discovery · 4/4 Unanimous Audit (Aria Level)` · **Breitkopf JSONL ID:** `part6_1765_voci:p036_single_f_r05`
 
@@ -274,13 +327,13 @@ Beyond anonymous manuscripts, cross-matching Breitkopf against all 2.15 million 
 
 ---
 
-## Part III — Strongly Supported Anonymous Attributions of Known Works (5)
+## Part III — Strongly Supported Anonymous Attributions of Known Works (6)
 
 Pending specialist review: these works survive under the composer's name elsewhere, **but** the matched RISM manuscript is still catalogued as `Anonymus` in the snapshot searched—including Dresden Schrank II `PS-66` (**#10 Scaccia *Op. 1 No. 1***), a copy (**#11 Štěpán**) that restores missing orchestral parts to an incomplete score, and one (**#12 Wagenseil**) that is the sole RISM-indexed musical witness.
 
 <a id="10-angelo-maria-scaccia--violin-concerto-op-1-no-1"></a>
 
-### 10. Angelo Maria Scaccia (c. 1690–1761) — Violin Concerto in B-flat major, Op. 1 No. 1 (Dresden Schrank II, PS-66)
+### 12. Angelo Maria Scaccia (c. 1690–1761) — Violin Concerto in B-flat major, Op. 1 No. 1 (Dresden Schrank II, PS-66)
 
 **Status:** `Strongly Supported Attribution · Known Work (Op. 1 No. 1) Solves Dresden PS-66` · **Breitkopf JSONL ID:** `part2_1762_violino:p037_single_l_r05`
 
@@ -304,9 +357,34 @@ Pending specialist review: these works survive under the composer's name elsewhe
 > **Verification Status & Why Offline Checks Remain:** Check Pozzi (1995, p. 220), McVeigh & Hirshberg (`VeiI`), and SLUB's Hofmusik Schrank II custodians to confirm whether `PS-66` was previously linked to Scaccia Op. 1 No. 1 in print, and collate the solo/oboe parts against `F-Pn` and Uppsala to document Pisendel's Dresden performance adaptation.
 
 ---
+<a id="12-philidor--venez-sous-ces-bosquets-charmants"></a>
+
+### 13. François-André Danican Philidor (1726–1795) — Ariette 'Venez, venez sous ces bosquets charmants' (La paix du bocage, RISM A/I P 1948)
+
+**Status:** `Strongly Supported Attribution · Attributes 2 Anonymous MSS (Lukas Sarasin Catalogue)` · **Breitkopf JSONL ID:** `sarasin:p342_r01`
+
+| Breitkopf Printed Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 338) | Matched RISM *Anonymus* Incipit (`D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus`) |
+| :---: | :---: |
+| ![Breitkopf excerpt](findings/breitkopf/excerpts/sarasin__p342_r01.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p342_r01.png) |
+| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802) — Arie 792. à 4. Discante, Allegretto (Philidor) ([MDZ Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `S` · Clef `G-2` · Key `xF` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/450115204)) |
+
+- **Holding Archive:** Staatsbibliothek zu Berlin & KBR Royal Library of Belgium, Brussels — `D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus` ([`sources/450115204`](https://rism.online/sources/450115204))
+- **Source Date:** 18th century (2 anonymous European manuscript copies)
+- **Scoring & Key:** G major · S, vl, b (G major, 2/4, Allegretto)
+- **Vocal Text:** *"Venez sous ces bosquets charmants"*
+- **Breitkopf PAEC:** `8''D/4D{6C'B''GE}/4D{6C'B''GE}/{8D6C'B}{8''C6'BA}/`
+
+#### Why I Believe This Is a Match
+
+- **Exact melody, French lyrics, key, meter & tempo across TWO anonymous MSS:** Lukas Sarasin's Basel catalogue attributes *'Vennes Vennes sous ces Bosquets Charmant'* in G major (`2/4`, *Allegretto*) to **Philidor** (the celebrated French opera composer and 18th-century chess champion). It matches **two** still-anonymous RISM manuscripts verbatim: Berlin `D-B Mus.ms. 30393 (52)` ([450115204](https://rism.online/sources/450115204)) and Brussels `B-Br Ms II 3817 Mus` ([700009120](https://rism.online/sources/700009120)).
+- **Confirmed against Philidor's Parisian print & Berlin anthology context:** All four audit models independently confirmed the attribution and traced the work to Philidor & Trial's un-incipited Parisian print series *[24] Ariettes périodiques*, No. XIV (*La paix du bocage*, Paris: La Chevardière, ca. 1766–68, **`RISM A/I P 1948`**, `sources/990049435`). Even better, `D-B Mus.ms. 30393 (63)` in the very same Berlin anthology is already an explicitly named Philidor ariette!
+
+> **Verification Status & Why Offline Checks Remain:** Both `D-B Mus.ms. 30393 (52)` and `B-Br Ms II 3817 Mus` are ready for specialist review and RISM attribution updates linking them to Philidor's *Ariettes périodiques* No. XIV (`RISM A/I P 1948`).
+
+---
 <a id="11-josef-antonin-stepan--keyboard-concerto-in-d-major"></a>
 
-### 11. Josef Antonín Štěpán / Steffan (1726–1797) — Keyboard Concerto in D major (PicŠ Š.117)
+### 14. Josef Antonín Štěpán / Steffan (1726–1797) — Keyboard Concerto in D major (PicŠ Š.117)
 
 **Status:** `Strongly Supported Attribution · Restores Lost Orchestral Parts (Pending Specialist Review)` · **Breitkopf JSONL ID:** `supp02_1767:p037_right_l_r06`
 
@@ -332,7 +410,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 ---
 <a id="12-georg-christoph-wagenseil--aria-quanto-fido-ladorai"></a>
 
-### 12. Georg Christoph Wagenseil (1715–1777) — Aria 'Quanto fido l'adorai' in A major (Andantino)
+### 15. Georg Christoph Wagenseil (1715–1777) — Aria 'Quanto fido l'adorai' in A major (Andantino)
 
 **Status:** `Strongly Supported Attribution · Sole RISM-Indexed Musical Witness (Pending Specialist Review)` · **Breitkopf JSONL ID:** `part6_1765_voci:p013_single_r_r04`
 
@@ -359,7 +437,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 ---
 <a id="13-agostino-accorimboni--das-herbstabentheur-aria-2"></a>
 
-### 13. Agostino Accorimboni (1739–1818) — Aria 'Mit der Liebesgöttin Blicken' from Das Herbstabentheur (Il finto cavaliere)
+### 16. Agostino Accorimboni (1739–1818) — Aria 'Mit der Liebesgöttin Blicken' from Das Herbstabentheur (Il finto cavaliere)
 
 **Status:** `Strongly Supported Attribution (Pending Specialist Review)` · **Breitkopf JSONL ID:** `supp16_1785_87:p041_left_l_r06`
 
@@ -386,7 +464,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 ---
 <a id="14-anton-ferdinand-titz--trois-duos-no-3-in-c-major"></a>
 
-### 14. Anton Ferdinand Titz (1742–1810) — Trois duos pour deux violons, No. 3 in C major (Allegro)
+### 17. Anton Ferdinand Titz (1742–1810) — Trois duos pour deux violons, No. 3 in C major (Allegro)
 
 **Status:** `Strongly Supported Attribution · 3-for-3 Set Match (Pending Specialist Review)` · **Breitkopf JSONL ID:** `supp15_1782_84:p015_right_r_r04`
 
@@ -417,7 +495,7 @@ A real note-for-note concordance where our multi-model audit identified a 260-ye
 
 <a id="15-seiffert--probable-carl-hockh-audit-counter-example"></a>
 
-### 15. Breitkopf: 'Seiffert' → Probable Author: Carl Höckh (1707–1773) — Violin Solo / Sonata in A major (Adagio)
+### 18. Breitkopf: 'Seiffert' → Probable Author: Carl Höckh (1707–1773) — Violin Solo / Sonata in A major (Adagio)
 
 **Status:** `Probable 1767 Breitkopf Misattribution · Audit Finding` · **Breitkopf JSONL ID:** `supp02_1767:p015_left_l_r05`
 
