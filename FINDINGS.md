@@ -41,7 +41,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Supplement II (1767), p. 26) | Matched RISM *Anonymus* Incipit (`CZ-Pu 59 R 3876 (ff. 19v–20v)`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp02_1767__p027_left_r_r01.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p027_left_r_r01.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp02_1767__p027_left_r_r01.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p027_left_r_r01.png) |
 | *Heading:* II. Sonate per il Cembalo Solo di AGNESI — No. II ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034621?page=27)) | *Part:* `org` · Clef `C-1` · Key `xF` · Meter `c` ([RISM Record ↗](https://rism.online/sources/550501143)) |
 
 > **Modern Performing Edition (48 measures, 3-model audited):** [**Modern Piano PDF (3 pp.)**](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.pdf) · [**MIDI File (.mid)**](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.mid) · [**MusicXML 3.1**](findings/breitkopf/agnesi_sonata_g/agnesi_sonata_g_major.musicxml) · [**Editorial Notes**](findings/breitkopf/agnesi_sonata_g/README.md)
@@ -69,7 +69,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Part III (1763), p. 27) | Matched RISM *Anonymus* Incipit (`D-RUl SH 598 (olim Un 13)`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/part3_1763_flauto__p029_single_r_r07.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part3_1763_flauto__p029_single_r_r07.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/part3_1763_flauto__p029_single_r_r07.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part3_1763_flauto__p029_single_r_r07.png) |
 | *Heading:* III. Conc. di FASCH — III. a Ob. Conc. 1 Fl. Viol. Viola, Bassono oblig. Violonc. (Musique de Table.) ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624205?page=29)) | *Part:* `vl 2` · Clef `G-2` · Key `xF` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/280002269)) |
 
 - **Holding Archive:** Landesarchiv Thüringen – Staatsarchiv Rudolstadt — `D-RUl SH 598 (olim Un 13)` ([`sources/280002269`](https://rism.online/sources/280002269))
@@ -95,7 +95,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Supplement XII (1778), p. 28) | Matched RISM *Anonymus* Incipit (`D-SWl Mus.346`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp12_1778__p041_left_l_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp12_1778__p041_left_l_r04.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp12_1778__p041_left_l_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp12_1778__p041_left_l_r04.png) |
 | *Heading:* II. Concerti da STAMITZ — I. a Fag. conc. 2 C. 2 Fl. 2 Viol. V. e B. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034631?page=41)) | *Part:* `vl 1` · Clef `G-2` · Key `bB` · Meter `c/` ([RISM Record ↗](https://rism.online/sources/240007373)) |
 
 - **Holding Archive:** Landesbibliothek Mecklenburg-Vorpommern, Schwerin — `D-SWl Mus.346` ([`sources/240007373`](https://rism.online/sources/240007373))
@@ -121,7 +121,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Supplement I (1766), p. 34) | Matched RISM *Anonymus* Incipit (`A-M VI 1231`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp01_1766__p034_single_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp01_1766__p034_single_r_r04.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp01_1766__p034_single_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp01_1766__p034_single_r_r04.png) |
 | *Heading:* I. Conc. del Sigr. ENDERLE. (Violino conc. 2 Violini, Viola, Basso) ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624209?page=34)) | *Part:* `vl` · Clef `G-2` · Key `xFCG` · Meter `c` ([RISM Record ↗](https://rism.online/sources/600094150)) |
 
 - **Holding Archive:** Benediktinerstift Melk, Musikarchiv — `A-M VI 1231` ([`sources/600094150`](https://rism.online/sources/600094150))
@@ -147,7 +147,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Part II (1762), p. 8) | Matched RISM *Anonymus* Incipit (`D-B Mus.ms.anon. 1578`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/part2_1762_violino__p008_single_r_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part2_1762_violino__p008_single_r_r05.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/part2_1762_violino__p008_single_r_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part2_1762_violino__p008_single_r_r05.png) |
 | *Heading:* VI. Sonate a Violino Solo con Basso, di C. HOECKH (Racc. II) — V. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624204?page=8)) | *Part:* `vl` · Clef `G-2` · Key `xFCG` · Meter `6/8` ([RISM Record ↗](https://rism.online/sources/1001191190)) |
 
 - **Holding Archive:** Staatsbibliothek zu Berlin – Preußischer Kulturbesitz — `D-B Mus.ms.anon. 1578` ([`sources/1001191190`](https://rism.online/sources/1001191190))
@@ -174,7 +174,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Supplement II (1767), p. 3) | Matched RISM *Anonymus* Incipit (`N-T XM 120`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp02_1767__p003_right_l_r08.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p003_right_l_r08.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp02_1767__p003_right_l_r08.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p003_right_l_r08.png) |
 | *Heading:* II. Sinf. di FIORILLO. — I. a 2 Violin. V. B. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034621?page=3)) | *Part:* `vl 1` · Clef `G-2` · Key `xF` · Meter `c` ([RISM Record ↗](https://rism.online/sources/170000065)) |
 
 - **Holding Archive:** NTNU University Library (Gunnerus Library), Trondheim — `N-T XM 120` ([`sources/170000065`](https://rism.online/sources/170000065))
@@ -200,7 +200,7 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 | Breitkopf Printed Excerpt (Supplement I (1766), p. 17) | Matched RISM *Anonymus* Incipit (`D-Z Mu 847 (Sinf. IV) & D-Z Mu 850 (Sinf. I)`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp01_1766__p017_single_l_r09.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp01_1766__p017_single_l_r09.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp01_1766__p017_single_l_r09.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp01_1766__p017_single_l_r09.png) |
 | *Heading:* VII. Sinf. del Sigr. QUERFURTH — IV. (G major) & I. (C major), a 8 V. 2 C. 2 Ob. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624209?page=17)) | *Part:* `vl 1` · Clef `G-2` · Key `xF` · Meter `c` ([RISM Record ↗](https://rism.online/sources/220032361)) |
 
 - **Holding Archive:** Ratsschulbibliothek, Zwickau — `D-Z Mu 847 (Sinf. IV) & D-Z Mu 850 (Sinf. I)` ([`sources/220032361`](https://rism.online/sources/220032361))
@@ -222,17 +222,17 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 ### 8. Christian Friedrich Schale (1713–1800) — Double Recovery: Sonatas II (D major) & I (F major) for Harpsichord & Flute
 
-**Status:** `Preliminary Rediscovery Lead · Double Recovery across 3 Berlin Sing-Akademie MSS (Ringmacher 1773)` · **Breitkopf JSONL ID:** `ringmacher_1773:p015_r06`
+**Status:** `Preliminary Rediscovery Lead · Double Recovery across 3 Berlin Sing-Akademie MSS (Ringmacher 1773)` · **Ringmacher JSONL ID:** `ringmacher_1773:p015_r06`
 
-| Breitkopf Printed Excerpt (Ringmacher (Berlin, 1773), p. 11) | Matched RISM *Anonymus* Incipit (`D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)`) |
+| Ringmacher Printed Excerpt (Ringmacher (Berlin, 1773), p. 11) | Matched RISM *Anonymus* Incipit (`D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/ringmacher_1773__p015_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/ringmacher_1773__p015_r06.png) |
+| ![Ringmacher Printed Excerpt](findings/breitkopf/excerpts/ringmacher_1773__p015_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/ringmacher_1773__p015_r06.png) |
 | *Heading:* Ringmacher (1773), p. 11 — II. Schale (D major) & I. Schale (F major), Cembalo e Flauto ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10599934?page=15)) | *Part:* `cemb` · Clef `C-1` · Key `xFC` · Meter `c/` ([RISM Record ↗](https://rism.online/sources/469438800)) |
 
 - **Holding Archive:** Sing-Akademie zu Berlin, Notenarchiv — `D-Bsa SA 4388, SA 4425 (4) & SA 4425 (3)` ([`sources/469438800`](https://rism.online/sources/469438800))
 - **Source Date:** ca. 1750–1800 (3 anonymous Berlin Sing-Akademie copies)
 - **Scoring & Key:** D major (II) & F major (I) · cemb part surviving; RISM cataloguer independently noted missing upper melodic voice (now identified as Flauto)
-- **Breitkopf PAEC:** `4''AA+{8A'''D''AG}/2F4ED/`
+- **Ringmacher PAEC:** `4''AA+{8A'''D''AG}/2Gt4FE/`
 
 #### Why I Believe This Is a Match
 
@@ -247,17 +247,17 @@ No named concordances for these works were found in the RISM snapshot searched (
 
 ### 9. Andrea Bernasconi (ca. 1706–1784) — Overture / Sinfonia in D major (Allegro)
 
-**Status:** `Preliminary Rediscovery Lead · 22/22 Unique Match (Lukas Sarasin Catalogue, Basel)` · **Breitkopf JSONL ID:** `sarasin:p005_r04`
+**Status:** `Preliminary Rediscovery Lead · 22/22 Unique Match (Lukas Sarasin Catalogue, Basel)` · **Sarasin JSONL ID:** `sarasin:p005_r04`
 
-| Breitkopf Printed Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 1) | Matched RISM *Anonymus* Incipit (`S-Skma Alströmer saml. 172:7`) |
+| Sarasin Handwritten Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 1) | Matched RISM *Anonymus* Incipit (`S-Skma Alströmer saml. 172:7`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/sarasin__p005_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p005_r04.png) |
-| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802), p. 1 — Overture 11. à 6. Allegro (Bernasconi) ([MDZ Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `vl 1` · Clef `G-2` · Key `xFC` · Meter `c` ([RISM Record ↗](https://rism.online/sources/190011124)) |
+| ![Sarasin Handwritten Excerpt](findings/breitkopf/excerpts/sarasin__p005_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p005_r04.png) |
+| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802), p. 1 — Overture 11. à 6. Allegro (Bernasconi) ([e-manuscripta Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `vl 1` · Clef `G-2` · Key `xFC` · Meter `c` ([RISM Record ↗](https://rism.online/sources/190011124)) |
 
 - **Holding Archive:** Musik- och teaterbiblioteket, Stockholm — `S-Skma Alströmer saml. 172:7` ([`sources/190011124`](https://rism.online/sources/190011124))
 - **Source Date:** 1750–1799 (Alströmer Collection)
 - **Scoring & Key:** D major · vl (2), vla, b (Sarasin lists 2 vl, 2 cor, vla, b; routine horn omission in chamber copies)
-- **Breitkopf PAEC:** `4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/`
+- **Sarasin PAEC:** `4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/4'D^A^''F{8.''A6G}{6F'DEF}{6GAB''C}/`
 
 #### Why I Believe This Is a Match
 
@@ -281,7 +281,7 @@ Beyond anonymous manuscripts, cross-matching Breitkopf against all 2.15 million 
 
 | Breitkopf Printed Excerpt (Supplement XIV (1781), p. 4) | Matched RISM 'Mozart' (KV deest) Incipit (`PL-CZ II-172`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp14_1781__p005_left_r_r08.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp14_1781__p005_left_r_r08.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp14_1781__p005_left_r_r08.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp14_1781__p005_left_r_r08.png) |
 | *Heading:* IV. Sinf. da Carlo STAMITZ — IV. a Ob. pr. Fag. pr. 2 Ob. 2 Viol. 2 Viole e B. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034633?page=5)) | *Part:* `vl 1` · Clef `G-2` · Key `bB` · Meter `c/` ([RISM Record ↗](https://rism.online/sources/300000865)) |
 
 - **Holding Archive:** Archiwum Ojców Paulinów na Jasnej Górze, Częstochowa — `PL-CZ II-172` ([`sources/300000865`](https://rism.online/sources/300000865))
@@ -307,7 +307,7 @@ Beyond anonymous manuscripts, cross-matching Breitkopf against all 2.15 million 
 
 | Breitkopf Printed Excerpt (Part VI (1765), p. 36) | Matched RISM Contrafactum Incipit (TVWV deest) (`D-Gs 2° Bibl. Uff. 562-563 Rara`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/part6_1765_voci__p036_single_f_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part6_1765_voci__p036_single_f_r05.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/part6_1765_voci__p036_single_f_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part6_1765_voci__p036_single_f_r05.png) |
 | *Heading:* Deutsche scherzhaffte Cantaten. I. ANONYMI — 5. Der weibliche Magister ('Ach wer flösset meinen Lippen') ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624208?page=36)) | *Part:* `S` · Clef `C-1` · Key `xFCG` · Meter `c` ([RISM Record ↗](https://rism.online/sources/453001545)) |
 
 - **Holding Archive:** Niedersächsische Staats- und Universitätsbibliothek, Göttingen — `D-Gs 2° Bibl. Uff. 562-563 Rara` ([`sources/453001545`](https://rism.online/sources/453001545))
@@ -339,7 +339,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 | Breitkopf Printed Excerpt (Part II (1762), p. 37) | Matched RISM *Anonymus* Incipit (`D-Dl Mus.2-O-1,19`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/part2_1762_violino__p037_single_l_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part2_1762_violino__p037_single_l_r05.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/part2_1762_violino__p037_single_l_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part2_1762_violino__p037_single_l_r05.png) |
 | *Heading:* III. Concerti di SCACCIA — II. a Viol. Conc. 2 Viol. V. B. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624204?page=37)) | *Part:* `vl 1` · Clef `G-2` · Key `bB` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/212003595)) |
 
 - **Holding Archive:** Sächsische Landesbibliothek (SLUB), Dresden — Hofkapelle Schrank II — `D-Dl Mus.2-O-1,19` ([`sources/212003595`](https://rism.online/sources/212003595))
@@ -361,18 +361,18 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 ### 13. François-André Danican Philidor (1726–1795) — Ariette 'Venez, venez sous ces bosquets charmants' (La paix du bocage, RISM A/I P 1948)
 
-**Status:** `Strongly Supported Attribution · Attributes 2 Anonymous MSS (Lukas Sarasin Catalogue)` · **Breitkopf JSONL ID:** `sarasin:p342_r01`
+**Status:** `Strongly Supported Attribution · Attributes 2 Anonymous MSS (Lukas Sarasin Catalogue)` · **Sarasin JSONL ID:** `sarasin:p342_r01`
 
-| Breitkopf Printed Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 338) | Matched RISM *Anonymus* Incipit (`D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus`) |
+| Sarasin Handwritten Excerpt (Lukas Sarasin (Basel, ca. 1760–1802), p. 338) | Matched RISM *Anonymus* Incipit (`D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/sarasin__p342_r01.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p342_r01.png) |
-| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802) — Arie 792. à 4. Discante, Allegretto (Philidor) ([MDZ Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `vl` · Clef `G-2` · Key `xF` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/450115204)) |
+| ![Sarasin Handwritten Excerpt](findings/breitkopf/excerpts/sarasin__p342_r01.png) | ![RISM incipit](findings/breitkopf/rism_incipits/sarasin__p342_r01.png) |
+| *Heading:* Lukas Sarasin Catalogue (Basel, ca. 1760–1802) — Arie 792. à 4. Discante, Allegretto (Philidor) ([e-manuscripta Scan ↗](https://doi.org/10.7891/e-manuscripta-13836)) | *Part:* `vl` · Clef `G-2` · Key `xF` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/450115204)) |
 
 - **Holding Archive:** Staatsbibliothek zu Berlin & KBR Royal Library of Belgium, Brussels — `D-B Mus.ms. 30393 (52) & B-Br Ms II 3817 Mus` ([`sources/450115204`](https://rism.online/sources/450115204))
 - **Source Date:** 18th century (2 anonymous European manuscript copies)
 - **Scoring & Key:** G major · S, vl, b (G major, 2/4, Allegretto)
 - **Vocal Text:** *"Venez sous ces bosquets charmants"*
-- **Breitkopf PAEC:** `8''D/4D{6C'B''GE}/4D{6C'B''GE}/{8D6C'B}{8''C6'BA}/`
+- **Sarasin PAEC:** `8''D/4D{6C'B''GE}/4D{6C'B''GE}/{8D6C'B}{8''C6'BA}/`
 
 #### Why I Believe This Is a Match
 
@@ -390,7 +390,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 | Breitkopf Printed Excerpt (Supplement II (1767), p. 37) | Matched RISM *Anonymus* Incipit (`A-SEI V 1235`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp02_1767__p037_right_l_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p037_right_l_r06.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp02_1767__p037_right_l_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p037_right_l_r06.png) |
 | *Heading:* II. Conc. di STEFFANI — I. a Cemb. conc. 2 Viol. V. B. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034621?page=37)) | *Part:* `cemb` · Clef `G-2` · Key `xFC` · Meter `c/` ([RISM Record ↗](https://rism.online/sources/600026020)) |
 
 - **Holding Archive:** Benediktinerstift Seitenstetten, Musikarchiv — `A-SEI V 1235` ([`sources/600026020`](https://rism.online/sources/600026020))
@@ -416,7 +416,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 | Breitkopf Printed Excerpt (Part VI (1765), p. 13) | Matched RISM *Anonymus* Incipit (`B-Bc 5328`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/part6_1765_voci__p013_single_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part6_1765_voci__p013_single_r_r04.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/part6_1765_voci__p013_single_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/part6_1765_voci__p013_single_r_r04.png) |
 | *Heading:* WAGENSEIL. — I. Quanto fido l'adorai (Soprano, 2 Violini, Viola, Basso) ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb10624208?page=13)) | *Part:* `S` · Clef `C-1` · Key `xFCG` · Meter `2/4` ([RISM Record ↗](https://rism.online/sources/706000199)) |
 
 - **Holding Archive:** Bibliothèque du Conservatoire Royal, Brussels — `B-Bc 5328` ([`sources/706000199`](https://rism.online/sources/706000199))
@@ -443,7 +443,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 | Breitkopf Printed Excerpt (Supplement XVI (1785–1787), p. 40) | Matched RISM *Anonymus* Incipit (`D-B Mus.ms. 30076 (pp. 27–33)`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp16_1785_87__p041_left_l_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp16_1785_87__p041_left_l_r06.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp16_1785_87__p041_left_l_r06.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp16_1785_87__p041_left_l_r06.png) |
 | *Heading:* Opera. Das Herbstabentheur. Da Sign. AGOSTI. — 2. Aria ('Mit der Liebes Göt-') ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034635?page=41)) | *Part:* `cemb` · Clef `C-1` · Key `bBE` · Meter `c` ([RISM Record ↗](https://rism.online/sources/455026364)) |
 
 - **Holding Archive:** Staatsbibliothek zu Berlin – Preußischer Kulturbesitz — `D-B Mus.ms. 30076 (pp. 27–33)` ([`sources/455026364`](https://rism.online/sources/455026364))
@@ -470,7 +470,7 @@ Pending specialist review: these works survive under the composer's name elsewhe
 
 | Breitkopf Printed Excerpt (Supplement XV (1782–1784), p. 15) | Matched RISM *Anonymus* Incipit (`D-MT Mus.ms. 4426`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp15_1782_84__p015_right_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp15_1782_84__p015_right_r_r04.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp15_1782_84__p015_right_r_r04.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp15_1782_84__p015_right_r_r04.png) |
 | *Heading:* III. Duetti da Anton Ferdinand TITZ. Vienna. — III. (2 Violini) ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034634?page=15)) | *Part:* `vl 1` · Clef `G-2` · Key `natural` · Meter `c` ([RISM Record ↗](https://rism.online/sources/454009784)) |
 
 - **Holding Archive:** Kloster Metten, Musikbibliothek — `D-MT Mus.ms. 4426` ([`sources/454009784`](https://rism.online/sources/454009784))
@@ -501,7 +501,7 @@ A real note-for-note concordance where our multi-model audit identified a 260-ye
 
 | Breitkopf Printed Excerpt (Supplement II (1767), p. 14) | Matched RISM *Anonymus* Incipit (`B-Bc 26382/III`) |
 | :---: | :---: |
-| ![Breitkopf excerpt](findings/breitkopf/excerpts/supp02_1767__p015_left_l_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p015_left_l_r05.png) |
+| ![Breitkopf Printed Excerpt](findings/breitkopf/excerpts/supp02_1767__p015_left_l_r05.png) | ![RISM incipit](findings/breitkopf/rism_incipits/supp02_1767__p015_left_l_r05.png) |
 | *Heading:* II. Soli di SEIFFERT, a Violino con Basso — I. ([MDZ Scan ↗](https://www.digitale-sammlungen.de/en/view/bsb11034621?page=15)) | *Part:* `vl` · Clef `G-2` · Key `xFCG` · Meter `c` ([RISM Record ↗](https://rism.online/sources/702002640)) |
 
 - **Holding Archive:** Bibliothèque du Conservatoire Royal, Brussels — `B-Bc 26382/III` ([`sources/702002640`](https://rism.online/sources/702002640))
