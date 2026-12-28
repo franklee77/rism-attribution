@@ -256,11 +256,43 @@ _THEMATIC_CAT_RE = re.compile(
 )
 
 _VOCAL_STRONG_RE = re.compile(
-    r"\b(coro|cantat\w*|messa|mass|motett\w*|motet|aria|arie|soprano|alto\s+solo|tenore|basso\s+solo|"
-    r"kyrie|gloria|credo|sanctus|agnus|te\s+deum|magnificat|stabat|salve\s+regina|ave\s+maria|"
-    r"gaudeamus|christus|miserere|requiem|psalm\w*|antiphon\w*|hymn\w*|choral\w*|lied\w*|gesang|"
-    r"herr\s+gott|qui\s+sedes|oratorio|recitat\w*|duetto\s+voc|singst\w*|s\s*1|s\s*2)\b|"
+    r"\b(coro|cori|ch[oöœ]r(?:e|es|o|i|us|al\w*)?|cantat\w*|messa|messe|missa\w*|mass(?:es)?|"
+    r"motett\w*|motet\w*|aria|arie|soprano|soprani|sopr|discant[eo]|contralto|contr'alto|"
+    r"alto\s+solo|tenore|basso\s+solo|singst\w*|"
+    r"kyrie|gloria|credo|sanctus|agnus|te\s+deum|magnificat|stabat|"
+    r"salve\s+regina|regina\s+c[oöa]?eli|ave\s+maria|ave\s+regina|alma\s+redemptoris|sub\s+tuum|"
+    r"litani[aeæ]\w*|litany|vesper\w*|vespri|completor\w*|compieta|compline|offertor\w*|"
+    r"gradual\w*|introit\w*|respons\w*|lamentat\w*|passio\w*|dixit\s+dominus|laudate|"
+    r"beatus\s+vir|confitebor|nisi\s+dominus|laetatus|credidi|in\s+exitu|de\s+profundis|"
+    r"tantum\s+ergo|veni\s+sancte|pange\s+lingua|dies\s+irae|gaudeamus|christus|miserere|"
+    r"requiem|psalm\w*|salm[oi]|antiphon\w*|antifon\w*|hymn\w*|lied\w*|gesang|"
+    r"herr\s+gott|qui\s+sedes|oratori\w*|componimento\s+sacro|recitat\w*|duetto\s+voc|"
+    r"s\s*1|s\s*2)\b|"
     r"(?:^|[,\s])(s|a|t|v),\s*\d",
+    re.IGNORECASE,
+)
+
+# Case-sensitive RISM MARC 594/240 vocal part codes (uppercase S/A/T/B/V vs lowercase b=basso, vla=viola)
+_RISM_VOCAL_CODE_RE = re.compile(
+    r"(?:^|[,;\s|])(?:S|A|T|B|V)(?:\s+(?:solo|rip|coro)\b|\s*\(\d+\)|\s*,\s*(?:\d+|X\b|strings\b|orch\b|bc\b|vl\b|vla\b))"
+)
+
+_RISM_VROLE_VOCAL_RE = re.compile(
+    r"^(?:S|A|T|B|V|Mezzo-S|Bar|Coro)(?:\b|\s*\d)"
+)
+
+# Context-aware "voce/voci/voix": singers in vocal/sacred catalogs, NOT "Sinfonia a 4 Voci" (= parts) or "Sotto voce"
+_VOCE_TOKEN_RE = re.compile(r"(?<!sotto\s)\b(?:voce|voci|voix)\b(?!\s+rip\b)", re.IGNORECASE)
+_INSTR_WORK_GENRE_RE = re.compile(
+    r"\b(?:sinf\w*|symph\w*|concert(?:o|i|ino|one)|partit\w*|suit\w*|sonat\w*|sonatin\w*|"
+    r"quart\w*|quattr\w*|quintett\w*|sestett\w*|trio\w*|ouvert\w*|divertim\w*|cassat\w*|"
+    r"notturn\w*|intrad\w*|marci\w*|menuet\w*|polon\w*|sol[oi])\b",
+    re.IGNORECASE,
+)
+_VARIATION_SET_RE = re.compile(r"\b(?:variaz\w*|variations?|var)\b", re.IGNORECASE)
+_EXPLICIT_VOICE_RE = re.compile(
+    r"\b(?:coro|cori|soprano|soprani|sopr|discant[eo]|contralto|contr'alto|alto\s+solo|"
+    r"tenore|basso\s+solo|singst\w*|voci|voce|voix)\b",
     re.IGNORECASE,
 )
 
@@ -690,12 +722,24 @@ def _keysig_bonus(q_ks: str, t_ks: str) -> float:
 
 
 def _classify_scoring_family(scoring: str, voice_role: str = "", title: str = "", text_incipit: str = "") -> str:
-    """Map Breitkopf or RISM instrumentation strings into broad compatible families."""
+    """Map Breitkopf/catalog or RISM instrumentation strings into broad compatible families."""
     if text_incipit and len(text_incipit.strip()) >= 3:
         return "vocal"
-    txt = f" {scoring} {voice_role} {title} ".lower()
-    if _VOCAL_STRONG_RE.search(txt):
+    raw_meta = f" {scoring or ''} | {title or ''} "
+    raw_all = f" {scoring or ''} | {voice_role or ''} | {title or ''} "
+    if _RISM_VOCAL_CODE_RE.search(raw_meta):
         return "vocal"
+    if voice_role and _RISM_VROLE_VOCAL_RE.match(voice_role.strip()):
+        return "vocal"
+    if _VOCAL_STRONG_RE.search(raw_all):
+        # Do not classify instrumental "Aria con Variazioni" for keyboard/flute/violin as vocal
+        if not (_VARIATION_SET_RE.search(raw_meta) and not _EXPLICIT_VOICE_RE.search(raw_meta)):
+            return "vocal"
+    if _VOCE_TOKEN_RE.search(raw_meta) and not _INSTR_WORK_GENRE_RE.search(raw_meta):
+        return "vocal"
+    # Classify instrumental families from work-level scoring/title only (not incipit voice_role,
+    # since vocal/sacred ritornellos very often encode vl 1 on unscored/untitled RISM records)
+    txt = raw_meta.lower()
     if re.search(r"\b(harpa|harp|hp|arpe)\b", txt):
         return "harp"
     if re.search(r"\b(cemb\w*|clav\w*|klav\w*|pf|org|keyb\w*|hpcd|piano|fortepiano)\b", txt):
@@ -2385,6 +2429,7 @@ class RISMMatcher:
         text_incipit: str = "",
         strong_only: bool = False,
         breitkopf_year: int = 1780,
+        work_label: str = "",
     ) -> List[dict]:
         """Blindly search ALL 2.15M RISM incipits for a PAEC (+ optional vocal text) query."""
         parsed = parse_pae(pae, clef=clef, key_sig=key_sig, time_sig=time_sig)
@@ -2406,7 +2451,7 @@ class RISMMatcher:
         if short_vocal_mode and not text_cand_sims and len(q_chrom) < 3:
             return []
 
-        q_family = _classify_scoring_family(instrumentation, text_incipit=text_incipit)
+        q_family = _classify_scoring_family(instrumentation, title=work_label, text_incipit=text_incipit)
         if q_text_norm and q_family == "unknown":
             q_family = "vocal"
 
@@ -2650,9 +2695,10 @@ class RISMMatcher:
 
             k_bonus = _keysig_bonus(key_sig, row["key_sig"])
             m_bonus = _meter_bonus(time_sig, row["time_sig"])
-            t_family = _classify_scoring_family(row["scoring"], row["voice_role"], row["title"], r_text)
+            t_title_full = f"{row['title'] or ''} | {row['uniform_title'] or ''}".strip(" |")
+            t_family = _classify_scoring_family(row["scoring"], row["voice_role"], t_title_full, r_text)
             cross_genre = _is_cross_genre_vocal_mismatch(q_family, t_family)
-            s_bonus = _scoring_bonus(q_family, row["scoring"], row["voice_role"], row["title"], r_text)
+            s_bonus = _scoring_bonus(q_family, row["scoring"], row["voice_role"], t_title_full, r_text)
             v_pen = _voice_role_penalty(clef, instrumentation, row["voice_role"], row["clef"])
 
             chrono_ok, chrono_reason = check_chronological_plausibility(

@@ -197,3 +197,38 @@ def test_search_jsonl_catalog_batch(tmp_path: Path):
         assert results[0]["bucket"] == "ANONYMUS_CONCORDANCE_CANDIDATE"
     finally:
         matcher.close()
+
+
+def test_sacred_vocal_orchestral_not_cross_genre_vetoed():
+    from rism_attribution.match import _classify_scoring_family, _is_cross_genre_vocal_mismatch
+
+    q_mass = _classify_scoring_family(
+        "4 voci, VVni, Ob, Fl, Corni, Basso",
+        title="Kyrie e Gloria | Fach 3. Lage 4. Kyrie e Gloria, a 4. voci co' VVni Ob: Fl: Corni e Basso",
+    )
+    q_mot = _classify_scoring_family(
+        "1, 2, 3, 4, 5 parties, Symphonies, Basse Continue",
+        title="Motet | 24. Motets a. 1. 2. 3. 4. et 5. parties avec Symphonies",
+    )
+    assert q_mass == "vocal"
+    assert q_mot == "vocal"
+
+    t_basso = _classify_scoring_family("B, 1, vl, 2, vla, bc", "vl 1", "Regina Coeli Laetare")
+    t_asolo = _classify_scoring_family("A solo, 1, vl, 2, vla, bc", "vl 1", "Ave Regina Coelorum")
+    t_utitle = _classify_scoring_family("", "vl 1", "[without title] | Salve regina ; V (4), Coro, orch ; d")
+    t_unscored = _classify_scoring_family("", "vl 1", "[without title]")
+    assert t_basso == "vocal"
+    assert t_asolo == "vocal"
+    assert t_utitle == "vocal"
+    assert t_unscored == "unknown"
+    for tf in (t_basso, t_asolo, t_utitle, t_unscored):
+        assert not _is_cross_genre_vocal_mismatch(q_mass, tf)
+
+    # Instrumental "a 6 Voci" (= parts), Breitkopf "V, B", and "Sotto voce" must remain non-vocal
+    assert _classify_scoring_family("a 6 Voci. 2 Corni.", title="Sinfonia I. a 6 Voci. 2 Corni.") != "vocal"
+    assert _classify_scoring_family("2 Cor, 2 Ob, 2 Viol, V, B") != "vocal"
+    assert _classify_scoring_family("Quattro à Violini", title="294. Largetto. Sotto voce.") == "string"
+
+    # True vocal <-> instrumental collision must still veto
+    t_sinf = _classify_scoring_family("vl, 2, vla, 1, b, cor, cemb", "vl 1", "Sinfonia a 2 Corn 2 Violin")
+    assert _is_cross_genre_vocal_mismatch(q_mass, t_sinf)

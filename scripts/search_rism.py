@@ -111,6 +111,7 @@ def search_jsonl_catalog(
             continue
         composer = fields.get("composer") or ""
         year = extract_breitkopf_year(rec) or 1780
+        q_work_label = f"{fields.get('work_type') or (rec.get('metadata') or {}).get('work_type') or ''} | {fields.get('work_label') or ''}".strip(" |")
         hits = matcher.search_pae(
             pae,
             clef=fields.get("clef") or "G-2",
@@ -120,6 +121,7 @@ def search_jsonl_catalog(
             text_incipit=fields.get("text_incipit") or "",
             top_k=max(top_k * 3, 15),
             breitkopf_year=year,
+            work_label=q_work_label,
         )
         aliases = derive_composer_aliases(rec)
         clusters = cluster_witnesses(
