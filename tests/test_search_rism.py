@@ -232,3 +232,29 @@ def test_sacred_vocal_orchestral_not_cross_genre_vetoed():
     # True vocal <-> instrumental collision must still veto
     t_sinf = _classify_scoring_family("vl, 2, vla, 1, b, cor, cemb", "vl 1", "Sinfonia a 2 Corn 2 Violin")
     assert _is_cross_genre_vocal_mismatch(q_mass, t_sinf)
+
+
+def test_matcher_and_pae_review_regressions():
+    from rism_attribution.match import (
+        _classify_scoring_family,
+        check_chronological_plausibility,
+        text_incipit_similarity,
+    )
+    from rism_attribution.pae import parse_key_signature
+
+    # Free-text title "Sonata in B, 2 vl" must NOT match RISM vocal code B, 2
+    assert _classify_scoring_family("vl 1, vl 2, bc", "", "Sonata in B, 2 vl") == "string"
+    # Pure tempo heading in text_incipit must NOT force vocal family
+    assert _classify_scoring_family("pf", "", "Sonata", text_incipit="Allegro") == "keyboard_solo"
+    # parse_key_signature resets naturals in mixed signatures
+    ks = parse_key_signature("xFCnC")
+    assert ks["F"] == 1 and ks["C"] == 0
+    # Word-boundary safety on text_incipit_similarity
+    assert text_incipit_similarity("Salve", "Salveremo il mondo") < 1.0
+    # Multi-era chronology rejects modern 20th-c. date_min while allowing 19th-c. monastic copies
+    assert check_chronological_plausibility(1766, date_min=1835, date_max=1840, query_composer_birth=1693, query_composer_death=1766)[0] is True
+    assert check_chronological_plausibility(1766, date_min=1950, date_max=1960, query_composer_birth=1693, query_composer_death=1766)[0] is False
+    # Aligned raw grace-note interval vectors
+    p_grace = parse_pae("q8'G4A8BC4D", clef="G-2", key_sig="", time_sig="c")
+    rc, rd, rr = p_grace.raw_interval_vectors()
+    assert len(rc) == len(rd) == len(rr) == 4

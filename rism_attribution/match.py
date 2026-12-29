@@ -250,10 +250,37 @@ _TEXT_ONLY_ATTRIB_RE = re.compile(
     re.IGNORECASE,
 )
 _THEMATIC_CAT_RE = re.compile(
-    r"\b(?:brookb|breitkopf|bwv|hwv|twv|hob\.?|wq\.?|rv\s*\d|kv\.?|k\.\s*\d|"
-    r"graunwv|fawv|gluckwv|qv\s*\d|payp|zscp|iesp|jens|leen|talal|hans|wotg|hedc|grof)\b",
+    r"\b(?:brookb|breitkopf|bwv|hwv|twv|tvwv|hob\.?|wq\.?|rv\s*\d|kv\.?|k\.\s*\d|"
+    r"graunwv|fawv|gluckwv|qv\s*\d|payp|zscp|iesp|jens|leen|talal|hans|wotg|hedc|grof|"
+    r"werw|tumw|herey|mh\s*\d|fuxwv|schw|br-(?:cpeb|wfb|jcb)|wev)\b",
     re.IGNORECASE,
 )
+
+# Unambiguous thematic-catalog prefixes -> canonical composer surname (prevents e.g. BWV on Anonymus
+# from falsely marking a Werner query as ALREADY_NOTED_IN_RISM instead of ATTRIBUTION_CONFLICT)
+_THEMATIC_CAT_OWNER = {
+    "bwv": "bach",
+    "wq": "bach",
+    "br-cpeb": "bach",
+    "br-wfb": "bach",
+    "br-jcb": "bach",
+    "hwv": "handel",
+    "twv": "telemann",
+    "tvwv": "telemann",
+    "hob": "haydn",
+    "mh": "haydn",
+    "rv": "vivaldi",
+    "kv": "mozart",
+    "graunwv": "graun",
+    "fawv": "fasch",
+    "gluckwv": "gluck",
+    "werw": "werner",
+    "tumw": "tuma",
+    "herey": "eybler",
+    "fuxwv": "fux",
+    "schw": "scheibe",
+    "wev": "weber",
+}
 
 _VOCAL_STRONG_RE = re.compile(
     r"\b(coro|cori|ch[oöœ]r(?:e|es|o|i|us|al\w*)?|cantat\w*|messa|messe|missa\w*|mass(?:es)?|"
@@ -267,8 +294,16 @@ _VOCAL_STRONG_RE = re.compile(
     r"tantum\s+ergo|veni\s+sancte|pange\s+lingua|dies\s+irae|gaudeamus|christus|miserere|"
     r"requiem|psalm\w*|salm[oi]|antiphon\w*|antifon\w*|hymn\w*|lied\w*|gesang|"
     r"herr\s+gott|qui\s+sedes|oratori\w*|componimento\s+sacro|recitat\w*|duetto\s+voc|"
-    r"s\s*1|s\s*2)\b|"
-    r"(?:^|[,\s])(s|a|t|v),\s*\d",
+    r"s\s*1|s\s*2)\b",
+    re.IGNORECASE,
+)
+
+# Pure tempo / movement headings sometimes placed in 031$t or text_incipit on instrumental works
+_NON_VOCAL_TEMPO_TEXT_RE = re.compile(
+    r"^(?:allegr\w*|andant\w*|adagi\w*|prest\w*|larg\w*|moderat\w*|vivac\w*|menuett?\w*|minuett?\w*|"
+    r"grav\w*|lent\w*|maestos\w*|spiritos\w*|scherz\w*|rondo|rond[oò]|finale|thema|tema|"
+    r"introduz\w*|ouvert\w*|sinfonia|sonata|tempo\s+di\s+\w+|all\.?o|and\.?e)"
+    r"(?:\s+(?:assai|molto|non\s+troppo|ma\s+non\s+troppo|con\s+\w+|di\s+\w+|moderato|grazioso|vivace|brio|moto|spiritoso))*\.?$",
     re.IGNORECASE,
 )
 
@@ -379,8 +414,8 @@ def _interval_entropy(ivs: Sequence[int]) -> float:
 
 
 def extract_breitkopf_year(item: dict) -> int:
-    """Extract publication year from Breitkopf volume slug or metadata (default 1780)."""
-    if isinstance(item.get("breitkopf_year"), int) and 1750 <= item["breitkopf_year"] <= 1800:
+    """Extract publication/composition year from catalog metadata or volume slug (default 1780)."""
+    if isinstance(item.get("breitkopf_year"), int) and 1400 <= item["breitkopf_year"] <= 1950:
         return item["breitkopf_year"]
     src = item.get("source") if isinstance(item.get("source"), dict) else {}
     vol = str(item.get("volume") or src.get("volume") or item.get("tier") or "")
@@ -441,8 +476,29 @@ def text_incipit_similarity(query_text: str, target_text: str) -> float:
     qc = qn.replace(" ", "")
     tc = tn.replace(" ", "")
     shorter = min(len(qc), len(tc))
-    if shorter >= 5 and (tc.startswith(qc) or qc.startswith(tc)):
-        return 1.0
+    if shorter >= 5:
+        if qc == tc:
+            return 1.0
+        # Require word-boundary agreement (avoid 'salve' matching 'salveremo') while still
+        # permitting Breitkopf melisma/elision joins ('pe no in' vs 'peno in vederti')
+        if tn.startswith(qn + " ") or qn.startswith(tn + " "):
+            return 1.0
+        if (tc.startswith(qc) and len(qn.split()) >= 2 and (len(tc) == len(qc) or tn.replace(" ", "").startswith(qc))) or (
+            qc.startswith(tc) and len(tn.split()) >= 2
+        ):
+            # Confirm the prefix ends at a word boundary in the longer string (or spans >= 8 chars)
+            longer_str, short_c = (tn, qc) if len(tc) >= len(qc) else (qn, tc)
+            # Walk longer_str counting non-space chars to see if short_c ends at a space/end
+            non_sp = 0
+            end_at_boundary = False
+            for idx_c, ch in enumerate(longer_str):
+                if ch != " ":
+                    non_sp += 1
+                    if non_sp == len(short_c):
+                        end_at_boundary = (idx_c + 1 == len(longer_str)) or (longer_str[idx_c + 1] == " ")
+                        break
+            if end_at_boundary or shorter >= 8:
+                return 1.0
 
     qt = list(dict.fromkeys(qn.split()))
     tt = list(dict.fromkeys(tn.split()))
@@ -723,11 +779,16 @@ def _keysig_bonus(q_ks: str, t_ks: str) -> float:
 
 def _classify_scoring_family(scoring: str, voice_role: str = "", title: str = "", text_incipit: str = "") -> str:
     """Map Breitkopf/catalog or RISM instrumentation strings into broad compatible families."""
-    if text_incipit and len(text_incipit.strip()) >= 3:
+    ti = (text_incipit or "").strip()
+    if len(ti) >= 3 and not _NON_VOCAL_TEMPO_TEXT_RE.match(ti):
         return "vocal"
     raw_meta = f" {scoring or ''} | {title or ''} "
     raw_all = f" {scoring or ''} | {voice_role or ''} | {title or ''} "
-    if _RISM_VOCAL_CODE_RE.search(raw_meta):
+    # Apply case-sensitive RISM vocal part codes ONLY to structured scoring and semicolon-delimited
+    # uniform_title scoring segments (never free-text title prose like "Sonata in B, 2 vl")
+    ut_scoring_parts = [seg.strip() for seg in (title or "").split(";") if seg.strip()][1:]
+    structured_scoring = f" {scoring or ''} | {' ; '.join(ut_scoring_parts)} "
+    if _RISM_VOCAL_CODE_RE.search(structured_scoring):
         return "vocal"
     if voice_role and _RISM_VROLE_VOCAL_RE.match(voice_role.strip()):
         return "vocal"
@@ -795,15 +856,19 @@ def _scoring_bonus(
 
 
 def _voice_role_penalty(q_clef: str, q_instr: str, t_voice: str, t_clef: str) -> float:
-    """Penalize matching a treble/soprano Breitkopf melody against a bass/accompaniment part."""
+    """Penalize cross-register collisions (treble query vs bass part, or bass query vs pure treble)."""
     qc = (q_clef or "").strip().upper()
+    tc = (t_clef or "").strip().upper()
     qi = (q_instr or "").lower()
     tv = (t_voice or "").strip()
     if qc in ("G-2", "G-1", "C-1") and not re.search(r"\b(cello|violoncello|basso|fagott|viola|contrab)\b", qi):
         if tv and _BASS_OR_INNER_ROLE_RE.match(tv):
             return -0.10
-        if (t_clef or "").strip().upper().startswith("F") and not tv:
+        if tc.startswith("F") and (not tv or tv.lower() in ("org", "organo", "keyb", "b")):
             return -0.06
+    elif qc.startswith("F"):
+        if tc in ("G-2", "G-1", "C-1") and not (tv and _BASS_OR_INNER_ROLE_RE.match(tv)):
+            return -0.10
     return 0.0
 
 
@@ -814,16 +879,45 @@ def check_chronological_plausibility(
     date_min: Optional[int] = None,
     date_max: Optional[int] = None,
     brook_ref: str = "",
+    era_min: Optional[int] = None,
+    era_max: Optional[int] = None,
+    query_composer_birth: Optional[int] = None,
+    query_composer_death: Optional[int] = None,
 ) -> Tuple[bool, str]:
     """Return (is_plausible, reason). Rejects chronologically impossible attributions/sources.
 
-    Rules:
-    - Composer born after breitkopf_year + 5 (e.g. Françaix 1912, Mendelssohn 1809,
-      Donizetti 1797, Goller 1873) -> impossible!
-    - Source clearly dated >= 1830 with NO 18th-c evidence (no BrookB ref, and composer
-      either unknown/Anonymus or died >= 1830 / born >= 1785) -> impossible!
-    - Source clearly dated < 1680 (date_max < 1680) or composer died < 1670 (e.g. 1607 masque) -> impossible!
+    In default Breitkopf 18th-century mode (when era/query_composer bounds are omitted):
+    - Composer born after breitkopf_year + 5 -> impossible
+    - Source clearly dated >= 1830 without 18th-c evidence -> impossible
+    - Source clearly dated < 1680 or composer died < 1670 -> impossible
+
+    In multi-era mode (when era_min/era_max/query_composer_birth/query_composer_death are supplied,
+    e.g. Werkverzeichnisse, Renaissance JRP, 17th-c. French Baroque, or 19th-c. catalogs):
+    - Rejects target composers born after eff_max or dead well before eff_min, and sources
+      clearly predating eff_min, while allowing later 19th-c. monastic copies of earlier composers.
     """
+    if (
+        era_min is not None
+        or era_max is not None
+        or query_composer_birth is not None
+        or query_composer_death is not None
+    ):
+        eff_min = era_min if era_min is not None else (
+            (query_composer_birth + 10) if query_composer_birth is not None else 1400
+        )
+        eff_max = era_max if era_max is not None else (
+            (query_composer_death + 15) if query_composer_death is not None else 1920
+        )
+        if composer_birth is not None and composer_birth > eff_max:
+            return False, f"composer born {composer_birth} > query era_max {eff_max}"
+        if composer_death is not None and composer_death < eff_min - 60:
+            return False, f"composer died {composer_death} < query era_min {eff_min}-60"
+        if date_max is not None and date_max < eff_min - 15:
+            return False, f"source date_max {date_max} < query era_min {eff_min}-15"
+        if date_min is not None and date_min > max(eff_max + 120, 1920):
+            return False, f"source date_min {date_min} > upper cap {max(eff_max + 120, 1920)}"
+        return True, ""
+
     if composer_birth is not None and composer_birth > breitkopf_year + 5:
         return False, f"composer born {composer_birth} > Breitkopf {breitkopf_year}+5"
     if composer_death is not None and composer_death < 1670:
@@ -1067,12 +1161,7 @@ def _given_names_contradict(
     bf_dist = bf - {"johann"}
     rf_dist = rf - {"johann"}
     if bf_dist and rf_dist and bf_dist.isdisjoint(rf_dist):
-        # Also verify initials don't simply abbreviate each other
-        if not (set(bi) <= set(ri) or set(ri) <= set(bi)):
-            return True
-        # Same initial but different full names (e.g. 'friedrich' vs 'franz', 'georg' vs 'gottlieb')
-        if bf_dist and rf_dist and bf_dist.isdisjoint(rf_dist):
-            return True
+        return True
 
     # Subset check on initials (e.g. 'J.' vs 'J. C.', or 'G. F.' vs 'Georg Friedrich')
     bi_set, ri_set = set(bi), set(ri)
@@ -1399,20 +1488,30 @@ def is_witness_already_noted(
     """
     brook_ref = str(witness.get("brook_ref") or "").strip()
     cat_refs = str(witness.get("cat_refs") or "").strip()
+    utitle = str(witness.get("uniform_title") or "").strip()
     notes = str(witness.get("notes") or "").strip()
+    cat_blob = f"{cat_refs} {utitle}".strip()
 
     # 1. Direct Brook / Breitkopf reference
     if brook_ref:
         return True
-    if _BROOK_OR_BREITKOPF_RE.search(cat_refs) or _BROOK_OR_BREITKOPF_RE.search(notes):
+    if _BROOK_OR_BREITKOPF_RE.search(cat_blob) or _BROOK_OR_BREITKOPF_RE.search(notes):
         return True
 
-    # 2. Composer-specific thematic catalogue reference in 510 (on Anonymus or citing query composer)
-    if cat_refs and _THEMATIC_CAT_RE.search(cat_refs):
-        if witness.get("is_anonymus") or not expected_aliases:
-            return True
-        if composer_matches_rism(expected_aliases, cat_refs, query_composer=query_composer):
-            return True
+    # 2. Composer-specific thematic catalogue reference in 510 or 240 uniform_title
+    if cat_blob:
+        m_cat = _THEMATIC_CAT_RE.search(cat_blob)
+        if m_cat:
+            tok = re.sub(r"[^a-z-]", "", m_cat.group(0).lower().split()[0])
+            owner = _THEMATIC_CAT_OWNER.get(tok)
+            if not expected_aliases:
+                return True
+            if owner:
+                if composer_matches_rism(expected_aliases, owner, query_composer=query_composer):
+                    return True
+            else:
+                if witness.get("is_anonymus") or composer_matches_rism(expected_aliases, cat_blob, query_composer=query_composer):
+                    return True
 
     # 3. Structured 700$4=cmp|att added_composers naming the Breitkopf query composer
     added_cmps = parse_added_composers(witness)
@@ -1864,6 +1963,45 @@ def classify_entry(
     aliases = derive_composer_aliases(item)
     strong_clusters = [c for c in clusters if c.get("is_strong")]
 
+    def _extract_unattributed_anon_witnesses(cluster: Optional[dict]) -> List[dict]:
+        if not cluster:
+            return []
+        out: List[dict] = []
+        seen_rids: Set[str] = set()
+        for w in cluster.get("witnesses") or []:
+            rid = str(w.get("rism_id") or "")
+            if not rid or rid in seen_rids:
+                continue
+            if not w.get("is_anonymus"):
+                continue
+            if w.get("inherited_from_parent") or w.get("already_attributed"):
+                continue
+            if not w.get("is_strong_candidate"):
+                continue
+            if is_witness_already_noted(w, aliases, query_composer=q_comp):
+                continue
+            if get_competing_700_composers(w, aliases, query_composer=q_comp):
+                continue
+            seen_rids.add(rid)
+            out.append({
+                "rism_id": rid,
+                "siglum": w.get("siglum", ""),
+                "shelfmark": w.get("shelfmark", ""),
+                "score": w.get("score", 0.0),
+                "base_score": w.get("base_score", w.get("score", 0.0)),
+                "align_score": w.get("align_score", 0.0),
+                "rhythm_sim": w.get("rhythm_sim", 0.0),
+                "ngram_idf": w.get("ngram_idf", 0.0),
+                "title": w.get("title", ""),
+                "uniform_title": w.get("uniform_title", ""),
+                "scoring": w.get("scoring", ""),
+                "voice_role": w.get("voice_role", ""),
+                "date": w.get("date", ""),
+                "digital_url": w.get("digital_url", ""),
+                "movement": w.get("movement", ""),
+            })
+        return out
+
     def _result(
         bucket: str,
         reason: str,
@@ -1875,6 +2013,12 @@ def classify_entry(
         mixed_composers: bool = False,
         intra_family: bool = False,
     ) -> dict:
+        win_c = (
+            clusters[winning_cluster_idx]
+            if isinstance(winning_cluster_idx, int) and 0 <= winning_cluster_idx < len(clusters)
+            else None
+        )
+        co_anon = _extract_unattributed_anon_witnesses(win_c) if bucket == BUCKET_KNOWN_CONCORDANCE else []
         return {
             "bucket": bucket,
             "reason": reason,
@@ -1886,6 +2030,7 @@ def classify_entry(
             "already_noted_in_rism": already_noted,
             "has_mixed_composers": mixed_composers,
             "intra_family_conflict": intra_family,
+            "co_clustered_anonymus_witnesses": co_anon,
         }
 
     if is_anon:
@@ -1895,7 +2040,7 @@ def classify_entry(
             c0 = top_strong[0]
             amb, amb_reason, margin = _is_ambiguous_formula(c0, strong_clusters, n_docs=n_docs)
             if amb:
-                return _result(BUCKET_AMBIGUOUS_FORMULA, amb_reason, 0, None, c0["score"], TIER_C_LOW)
+                return _result(BUCKET_AMBIGUOUS_FORMULA, amb_reason, clusters.index(c0), None, c0["score"], TIER_C_LOW)
 
             for rank, c in enumerate(top_strong, start=1):
                 if c.get("has_named_composer") and (rank == 1 or (top_strong[0]["score"] - c["score"]) <= 0.05):
@@ -2430,14 +2575,18 @@ class RISMMatcher:
         strong_only: bool = False,
         breitkopf_year: int = 1780,
         work_label: str = "",
+        era_min: Optional[int] = None,
+        era_max: Optional[int] = None,
+        query_composer_birth: Optional[int] = None,
+        query_composer_death: Optional[int] = None,
+        anonymus_backfill: int = 15,
     ) -> List[dict]:
         """Blindly search ALL 2.15M RISM incipits for a PAEC (+ optional vocal text) query."""
         parsed = parse_pae(pae, clef=clef, key_sig=key_sig, time_sig=time_sig)
         feats = parsed.to_features()
         q_chrom = feats["chromatic_intervals"]
         q_diat = feats["diatonic_intervals"]
-        q_raw_chrom = feats["raw_chromatic_intervals"]
-        q_raw_diat = feats["raw_diatonic_intervals"]
+        q_raw_chrom, q_raw_diat, q_raw_dur = parsed.raw_interval_vectors()
         q_dur = feats["duration_ratios"]
         q_midis = feats["midi_pitches"]
         q_text_norm = normalize_vocal_text(text_incipit)
@@ -2682,11 +2831,22 @@ class RISMMatcher:
 
             # Grace-inclusive fallback alignment when either side has grace notes
             if (q_raw_chrom != q_chrom or t_raw_chrom != t_chrom) and align_norm < 0.94 and len(q_raw_chrom) >= 4:
-                al2, rhy2, ml2, off2 = _local_align_intervals(
-                    q_raw_chrom, t_raw_chrom, q_raw_diat, t_diat, q_dur, t_dur, max_target_len=max_t_len
-                )
-                if al2 > align_norm + 0.05:
-                    align_norm, rhythm_sim, match_len, start_off = al2, max(rhythm_sim, rhy2), ml2, off2
+                if t_raw_chrom != t_chrom and row["pae_raw"]:
+                    t_parsed_raw = parse_pae(
+                        row["pae_raw"],
+                        clef=row["clef"] or "G-2",
+                        key_sig=row["key_sig"] or "",
+                        time_sig=row["time_sig"] or "",
+                    )
+                    t_rc, t_rd, t_rr = t_parsed_raw.raw_interval_vectors()
+                else:
+                    t_rc, t_rd, t_rr = t_chrom, t_diat, t_dur
+                if t_rc:
+                    al2, rhy2, ml2, off2 = _local_align_intervals(
+                        q_raw_chrom, t_rc, q_raw_diat, t_rd, q_raw_dur, t_rr, max_target_len=max_t_len
+                    )
+                    if al2 > align_norm + 0.05:
+                        align_norm, rhythm_sim, match_len, start_off = al2, max(rhythm_sim, rhy2), ml2, off2
 
             # Compute true IDF for SQLite prefix-only candidates
             raw_idf = scores.get(row["incipit_id"], 0.0)
@@ -2708,6 +2868,10 @@ class RISMMatcher:
                 date_min=eff_date_min,
                 date_max=eff_date_max,
                 brook_ref=eff_brook,
+                era_min=era_min,
+                era_max=era_max,
+                query_composer_birth=query_composer_birth,
+                query_composer_death=query_composer_death,
             )
             chrono_pen = 0.0 if chrono_ok else -0.50
             lyric_pen = -0.45 if has_contradictory_lyrics else 0.0
@@ -2827,4 +2991,12 @@ class RISMMatcher:
         ranked.sort(key=lambda x: (x["score"], x["align_score"], x["ngram_idf"]), reverse=True)
         if strong_only:
             ranked = [r for r in ranked if r["is_strong_candidate"]]
-        return ranked[:top_k]
+        out = ranked[:top_k]
+        if anonymus_backfill > 0 and len(ranked) > top_k:
+            extra_anon = [
+                r for r in ranked[top_k:]
+                if r.get("is_anonymus") and r.get("is_strong_candidate")
+            ][:anonymus_backfill]
+            if extra_anon:
+                out = out + extra_anon
+        return out

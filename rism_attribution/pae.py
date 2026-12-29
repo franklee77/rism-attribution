@@ -78,6 +78,11 @@ class ParsedIncipit:
                 dur_ratios.append(0.0)
         return midis, chrom_iv, diat_iv, diat, dur_ratios
 
+    def raw_interval_vectors(self) -> Tuple[List[int], List[int], List[float]]:
+        """Return aligned (raw_chrom_iv, raw_diat_iv, raw_dur_ratios) across all notes incl. graces."""
+        _, all_chrom, all_diat, _, all_dur = self._extract_vectors(self.notes, use_ioi=False)
+        return all_chrom, all_diat, all_dur
+
     def to_features(self) -> dict:
         main_notes = [n for n in self.notes if not n.is_grace]
         _, all_chrom, all_diat, _, _ = self._extract_vectors(self.notes, use_ioi=True)
@@ -139,12 +144,12 @@ def normalize_pae_for_verovio(pae: str) -> str:
 
 
 def parse_key_signature(key_sig: str) -> dict:
-    """Parse PAEC key signature ($n), e.g. 'xFCG', 'bBEA', '[xF]' -> {letter: acc}."""
+    """Parse PAEC key signature ($n), e.g. 'xFCG', 'bBEA', '[xF]', 'xFCnC' -> {letter: acc}."""
     acc = {k: 0 for k in LETTER_TO_SEMITONE}
     if not key_sig:
         return acc
     s = key_sig.strip().replace("[", "").replace("]", "")
-    sign = 0
+    sign: Optional[int] = None
     for ch in s:
         if ch == "x":
             sign = 1
@@ -152,7 +157,7 @@ def parse_key_signature(key_sig: str) -> dict:
             sign = -1
         elif ch == "n":
             sign = 0
-        elif ch in acc and sign != 0:
+        elif ch in acc and sign is not None:
             acc[ch] = sign
     return acc
 
