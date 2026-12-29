@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audited Discoveries (18 Cases) &mdash; rism-attribution</title>
+  <meta name="description" content="Filter all 18 four-model-audited rediscovery leads, misattribution solves, and de-anonymized manuscripts with archival scans, Verovio RISM engravings, and WebAudio playback." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./assets/site/styles.css" />
+</head>
+<body data-page="discoveries">
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">&#119070;</span>
+        <span>rism-attribution</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-nav-links">
+        <a href="./index.html">Overview</a><a href="./discoveries.html" class="active">Discoveries</a><a href="./explorer.html">Explorer</a><a href="./methodology.html">Methodology</a><a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="nav-cta">GitHub &#8599;</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <div class="sec-kicker">Audited Attribution Ledger &middot; 4-Model Cross-Examined</div>
+      <h1 class="sec-title page-title">Audited Discoveries Archive</h1>
+      <p class="sec-sub">
+        All <strong>18</strong> four-model-audited case studies from our open thematic catalogs&mdash;complete with
+        original archival scan crops, Verovio-rendered RISM witnesses, real PAEC WebAudio playback, verification caveats,
+        and one-click BibTeX citations. Click any case to open its full dossier.
+      </p>
+    </div>
+  </header>
+
+  <main class="section section-compact">
+    <div class="container">
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="filter-group">
+            <span class="filter-label">Tier</span>
+            <div class="filter-pills" id="tier-filters" role="group" aria-label="Filter by finding tier">
+              <button class="pill-btn active" type="button" data-tier="all">All (18)</button>
+              <button class="pill-btn" type="button" data-tier="rediscovery">Rediscovery Lead (9)</button>
+              <button class="pill-btn" type="button" data-tier="conflict">Misattribution / Lost-Title (2)</button>
+              <button class="pill-btn" type="button" data-tier="attribution">Known-Work Attribution (6)</button>
+              <button class="pill-btn" type="button" data-tier="rejected">Probable Catalog Misattribution (1)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row filter-row-split">
+          <div class="filter-group">
+            <span class="filter-label">Source Catalog</span>
+            <div class="filter-pills" id="source-filters" role="group" aria-label="Filter by source catalog">
+              <button class="pill-btn active" type="button" data-source="all">All</button>
+              <button class="pill-btn" type="button" data-source="breitkopf">Breitkopf (15)</button>
+              <button class="pill-btn" type="button" data-source="ringmacher">Ringmacher (1)</button>
+              <button class="pill-btn" type="button" data-source="sarasin">Sarasin (2)</button>
+              <button class="pill-btn" type="button" data-source="dresden_church">Dresden (0)</button>
+            </div>
+          </div>
+
+          <div class="filter-controls-right">
+            <input type="search" id="disc-search" class="search-input" placeholder="Search composer, title, library, shelfmark, RISM ID, PAEC&hellip;" aria-label="Search discoveries" />
+            <div class="filter-pills" role="group" aria-label="Display mode">
+              <button class="pill-btn active" type="button" id="view-cards">Editorial Cards</button>
+              <button class="pill-btn" type="button" id="view-table">Scholarly Table</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-status-bar">
+          <span id="disc-result-count">Showing 18 of 18 audited findings</span>
+          <a href="https://github.com/franklee77/rism-attribution/blob/main/FINDINGS.md" target="_blank" rel="noopener" class="mono-link">View Markdown FINDINGS.md on GitHub &#8599;</a>
+        </div>
+      </div>
+
+      <div id="disc-container">
+        <div class="loading-placeholder">Loading 18 audited findings&hellip;</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">For Musicologists, Librarians &amp; Performers</h3>
+          <p class="footer-lead">
+            Every discovery is presented transparently as a strongly supported computational attribution pending
+            specialist archival review. If you can check an offline thematic catalog, inspect an undigitized source,
+            or spot a concordance or error, please open a GitHub Issue or reach out via
+            <a href="https://franklee.me" target="_blank" rel="noopener">franklee.me</a>.
+          </p>
+          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Open GitHub Repository &#8599;</a>
+        </div>
+        <div>
+          <h4 class="footer-subhead">Site Map</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries (18 Cases)</a></li>
+            <li><a href="./explorer.html">Interactive Catalog Explorer (15,145 Incipits)</a></li>
+            <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
+            <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-subhead">Open Data &amp; Licensing</h4>
+          <ul class="footer-links">
+            <li><a href="https://rism.info/" target="_blank" rel="noopener">RISM Open Data (CC BY 4.0) &#8599;</a></li>
+            <li><a href="https://www.digitale-sammlungen.de/" target="_blank" rel="noopener">BSB / MDZ Munich (NoC-NC/1.0) &#8599;</a></li>
+            <li><a href="https://www.e-manuscripta.ch/" target="_blank" rel="noopener">UB Basel / e-manuscripta (PD) &#8599;</a></li>
+            <li><a href="https://www.manuscriptorium.com/" target="_blank" rel="noopener">National Library of the Czech Republic &#8599;</a></li>
+            <li><a href="https://www.verovio.org/" target="_blank" rel="noopener">Verovio Engraving (LGPL-3.0) &#8599;</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Code: MIT &middot; Symbolic Datasets &amp; Findings: CC-BY-4.0 &middot; Third-party scan excerpts excluded (see LICENSE)</span>
+        <span>Static GitHub Pages &middot; Three.js &middot; Verovio WASM &middot; WebAudio</span>
+      </div>
+    </div>
+  </footer>
+  <!-- Shared Slide-Over Case Dossier Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Case Dossier"></aside>
+
+  <script src="./assets/site/audio.js" defer></script>
+  <script src="./assets/site/app.js" defer></script>
+</body>
+</html>
