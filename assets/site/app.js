@@ -261,7 +261,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
           </div>
           <p class="demo-caption">
             <strong>${esc(f.composer_short)}</strong> &mdash; ${esc(f.work_title)}.
-            <a href="${esc(f.scan_url)}" target="_blank" rel="noopener">${esc(f.scan_label)} &#8599;</a>
+            ${f.scan_url ? `<a href="${esc(f.scan_url)}" target="_blank" rel="noopener">${esc(f.scan_label)} &#8599;</a>` : ''}
           </p>
         </div>
 
@@ -414,16 +414,19 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
   function initDiscoveriesPage(data) {
     const FINDINGS = data.findings || [];
     let activeTier = 'all';
+    let activeWave = 'all';
     let activeSource = 'all';
     let viewMode = 'cards';
     let query = '';
     let sortKey = 'index';
     let sortDir = 1;
+    let visibleLimit = 24;
 
     const container = document.getElementById('disc-container');
     const countEl = document.getElementById('disc-result-count');
     const tierEl = document.getElementById('tier-filters');
-    const sourceEl = document.getElementById('source-filters');
+    const waveEl = document.getElementById('wave-filters');
+    const sourceSel = document.getElementById('source-select');
     const searchEl = document.getElementById('disc-search');
     const viewCardsBtn = document.getElementById('view-cards');
     const viewTableBtn = document.getElementById('view-table');
@@ -432,12 +435,16 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
       const q = query.trim().toLowerCase();
       const rows = FINDINGS.filter(f => {
         if (activeTier !== 'all' && f.tier !== activeTier) return false;
+        if (activeWave === 'highlights' && !f.is_flagship) return false;
+        if (activeWave === 'part1' && f.batch !== 'part1') return false;
+        if (activeWave === 'unanimous_high' && f.consensus !== 'unanimous_high') return false;
+        if (activeWave === 'confirmed' && f.consensus !== 'confirmed') return false;
         if (activeSource !== 'all' && f.source_catalog !== activeSource) return false;
         if (q) {
           const hay = [
             f.composer_display, f.composer_short, f.work_title, f.rism_library,
             f.rism_shelfmark, f.rism_id, f.rism_pae, f.catalog_pae, f.catalog_heading,
-            f.catalog_citation, f.rism_text, f.jsonl_id, f.tier_label
+            f.catalog_citation, f.rism_text, f.jsonl_id, f.tier_label, f.source_label, f.badge_label
           ].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
         }
@@ -459,10 +466,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
         countEl.textContent = `Showing ${list.length} of ${FINDINGS.length} audited findings`;
       }
       if (!list.length) {
-        const extraNote = activeSource === 'dresden_church'
-          ? ' Dresden Catholic Court Church (1,298 incipits) is published in the Interactive Explorer and validated against Stockigt; its first anonymous leads (Czerwenka, Teller) are currently undergoing 4-model adversarial audit.'
-          : '';
-        container.innerHTML = `<div class="loading-placeholder">No audited findings match the current filter.${extraNote}</div>`;
+        container.innerHTML = '<div class="loading-placeholder">No audited findings match the current filter.</div>';
         return;
       }
 
@@ -475,7 +479,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
                 <tr>
                   <th class="sortable" data-sort="index">#${arrow('index')}</th>
                   <th class="sortable" data-sort="composer_short">Composer &amp; Work${arrow('composer_short')}</th>
-                  <th class="sortable" data-sort="tier">Tier${arrow('tier')}</th>
+                  <th class="sortable" data-sort="tier">Tier &amp; Audit${arrow('tier')}</th>
                   <th class="sortable" data-sort="source_label">Source Catalog${arrow('source_label')}</th>
                   <th class="sortable" data-sort="rism_shelfmark">RISM Archive &amp; ID${arrow('rism_shelfmark')}</th>
                   <th>Actions</th>
@@ -486,7 +490,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
                   <tr id="row-${esc(f.anchor)}">
                     <td class="mono-meta">${f.index}</td>
                     <td><strong>${esc(f.composer_short)}</strong><br><span style="color:var(--ink-muted);">${esc(f.work_title)}</span></td>
-                    <td><span class="badge ${esc(f.badge_class)}">${esc(f.tier_label)}</span></td>
+                    <td><span class="badge ${esc(f.badge_class)}">${esc(f.tier_label)}</span><br><span class="mono-meta">${esc(f.badge_label)}</span></td>
                     <td class="mono-meta">${esc(f.catalog_citation)}<br><code>${esc(f.jsonl_id)}</code></td>
                     <td class="mono-meta"><strong>${esc(f.rism_shelfmark)}</strong><br>${esc(f.rism_library)}<br><a href="${esc(f.rism_url)}" target="_blank" rel="noopener">${esc(f.rism_id)} &#8599;</a></td>
                     <td style="white-space:nowrap;">
@@ -510,7 +514,19 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
         return;
       }
 
-      container.innerHTML = `<div class="cards-grid">${list.map(renderCaseCardHtml).join('')}</div>`;
+      const slice = list.slice(0, visibleLimit);
+      const remaining = list.length - slice.length;
+      const moreHtml = remaining > 0 ? `
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn-outline" id="disc-load-more">Show ${Math.min(24, remaining)} More (${remaining} remaining)</button>
+          <button type="button" class="btn btn-ghost" id="disc-show-all">Show All ${list.length}</button>
+        </div>
+      ` : '';
+      container.innerHTML = `<div class="cards-grid">${slice.map(renderCaseCardHtml).join('')}</div>${moreHtml}`;
+      const moreBtn = document.getElementById('disc-load-more');
+      if (moreBtn) moreBtn.onclick = () => { visibleLimit += 24; render(); };
+      const allBtn = document.getElementById('disc-show-all');
+      if (allBtn) allBtn.onclick = () => { visibleLimit = list.length; render(); };
     }
 
     if (tierEl) {
@@ -520,22 +536,32 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
         tierEl.querySelectorAll('.pill-btn').forEach(x => x.classList.remove('active'));
         b.classList.add('active');
         activeTier = b.dataset.tier || 'all';
+        visibleLimit = 24;
         render();
       });
     }
-    if (sourceEl) {
-      sourceEl.addEventListener('click', e => {
+    if (waveEl) {
+      waveEl.addEventListener('click', e => {
         const b = e.target.closest('.pill-btn');
         if (!b) return;
-        sourceEl.querySelectorAll('.pill-btn').forEach(x => x.classList.remove('active'));
+        waveEl.querySelectorAll('.pill-btn').forEach(x => x.classList.remove('active'));
         b.classList.add('active');
-        activeSource = b.dataset.source || 'all';
+        activeWave = b.dataset.wave || 'all';
+        visibleLimit = 24;
+        render();
+      });
+    }
+    if (sourceSel) {
+      sourceSel.addEventListener('change', e => {
+        activeSource = e.target.value || 'all';
+        visibleLimit = 24;
         render();
       });
     }
     if (searchEl) {
       searchEl.addEventListener('input', e => {
         query = e.target.value;
+        visibleLimit = 24;
         render();
       });
     }
@@ -557,12 +583,14 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
     function handleHashDeepLink() {
       const rawHash = decodeURIComponent((window.location.hash || '').replace(/^#/, ''));
       if (!rawHash || !FINDING_BY_ANCHOR.has(rawHash)) return;
-      // Ensure card is visible by resetting filters if needed
       activeTier = 'all';
+      activeWave = 'all';
       activeSource = 'all';
       query = '';
+      visibleLimit = FINDINGS.length;
       if (tierEl) tierEl.querySelectorAll('.pill-btn').forEach(x => x.classList.toggle('active', x.dataset.tier === 'all'));
-      if (sourceEl) sourceEl.querySelectorAll('.pill-btn').forEach(x => x.classList.toggle('active', x.dataset.source === 'all'));
+      if (waveEl) waveEl.querySelectorAll('.pill-btn').forEach(x => x.classList.toggle('active', x.dataset.wave === 'all'));
+      if (sourceSel) sourceSel.value = 'all';
       if (searchEl) searchEl.value = '';
       render();
       const targetCard = document.getElementById(`card-${rawHash}`) || document.getElementById(`row-${rawHash}`);

@@ -29,7 +29,7 @@
       <div class="sec-kicker">Architecture &middot; Empirical Calibration &middot; Independent Validation</div>
       <h1 class="sec-title page-title">Methodology &amp; Scientific Validation</h1>
       <p class="sec-sub">
-        How we bridge 18th-century thematic catalogs (15,145 published symbolic incipits) to 2.15M RISM incipits
+        How we bridge 18th-century thematic catalogs (19,141 published symbolic incipits) to 2.15M RISM incipits
         using strictly blind Vision OMR, deterministic Verovio validation, calibrated multi-signal alignment, a 116k-tune
         Cantus-Firmus shield, and four-model adversarial auditing.
       </p>
@@ -75,8 +75,8 @@
           <!-- Track A Nodes -->
           <rect x="34" y="50" width="492" height="68" rx="10" fill="#fffdf9" stroke="#d9cfc0" stroke-width="1.4"/>
           <text x="50" y="70" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600" fill="#b88738">INPUT &middot; ARCHIVAL IIIF SCANS</text>
-          <text x="50" y="89" font-family="Fraunces, Georgia, serif" font-size="14" font-weight="600" fill="#1c1917">4 Published Thematic Catalogs (15,145 Incipits)</text>
-          <text x="50" y="107" font-family="Inter, sans-serif" font-size="11" fill="#57514b">Breitkopf (22 vols) &middot; Sarasin Basel &middot; Dresden 1765/1780 &middot; Ringmacher 1773</text>
+          <text x="50" y="89" font-family="Fraunces, Georgia, serif" font-size="14" font-weight="600" fill="#1c1917">12 Published Thematic Catalogs (19,141 Incipits)</text>
+          <text x="50" y="107" font-family="Inter, sans-serif" font-size="11" fill="#57514b">Breitkopf &middot; Sarasin &middot; Dresden &middot; Ringmacher &middot; Brtnice &middot; Ústí &middot; CPE Bach &middot; Munich &middot; +4</text>
 
           <line x1="280" y1="118" x2="280" y2="134" stroke="#78716a" stroke-width="1.7" marker-end="url(#arw-ink)"/>
 
@@ -343,6 +343,42 @@
     </div>
   </section>
 
+  <!-- ==================== PART 2 MULTI-CORPUS EXPANSION ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-kicker">Part 2 Expansion &middot; All 14 ROI-Ranked Incipit Sources Completed</div>
+      <h2 class="sec-title">Scaling Across 12 Historical Catalogs &amp; 5 Symbolic/API Corpora</h2>
+      <p class="sec-sub" style="margin-bottom:28px;">
+        Following our Breitkopf/Ringmacher/Sarasin/Dresden foundation, we systematically executed all 14 ROI-ranked
+        incipit sources spanning 1500&ndash;1840&mdash;combining 8 new blind-OMR catalogs with zero-OMR-noise scholarly
+        <code>**kern</code>, MEI, RDF, and national-catalog REST APIs through our two-stage adversarial audit funnel.
+      </p>
+
+      <div class="rigor-grid">
+        <div class="rigor-card">
+          <div class="rigor-num green">3,996 / 3,996</div>
+          <div class="rigor-label">New Blind-OMR Incipits</div>
+          <p class="rigor-note">Extracted across 8 handwritten &amp; digital catalogs (Brtnice, Ústí, C. P. E. Bach, Munich 1648, Lang, Schaffgotsch, Fuchs Haydn, Scheibe SchW) at 100.0% Verovio 0-warning parity.</p>
+        </div>
+        <div class="rigor-card">
+          <div class="rigor-num">24,558</div>
+          <div class="rigor-label">Symbolic &amp; API Queries</div>
+          <p class="rigor-note">Structured queries across Esser-Skala (2,030), curated <code>**kern</code> (11,758), Open Werkverzeichnisse (4,295), OPAC SBN + Telemann (3,627), and CMBV Philidor (2,848) + 145.5k opera openings.</p>
+        </div>
+        <div class="rigor-card">
+          <div class="rigor-num">91 / 145</div>
+          <div class="rigor-label">All-Model Confirmed (Part 2)</div>
+          <p class="rigor-note">184 Stage-1 Carbon High survivors &rarr; 145 Stage-2 Claude Opus 4.6 + GPT Astra 5.3 audits &rarr; 39 Unanimous High + 52 Confirmed w/ caveats (plus 44 Majority, 0 unanimous rejects).</p>
+        </div>
+        <div class="rigor-card">
+          <div class="rigor-num green">109</div>
+          <div class="rigor-label">Total Published Findings</div>
+          <p class="rigor-note">18 Part 1 showcase cases + 91 Part 2 all-model-confirmed findings unified in our interactive Discoveries Archive with Verovio notation, WebAudio playback, and BibTeX.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== 4-MODEL ADVERSARIAL AUDIT & PROTOCOL ==================== -->
   <section class="section section-alt">
     <div class="container">
@@ -394,8 +430,8 @@
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
             <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (18 Cases)</a></li>
-            <li><a href="./explorer.html">Interactive Catalog Explorer (15,145 Incipits)</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
           </ul>

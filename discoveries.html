@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Audited Discoveries (18 Cases) &mdash; rism-attribution</title>
-  <meta name="description" content="Filter all 18 four-model-audited rediscovery leads, misattribution solves, and de-anonymized manuscripts with archival scans, Verovio RISM engravings, and WebAudio playback." />
+  <title>Audited Discoveries (109 Cases) &mdash; rism-attribution</title>
+  <meta name="description" content="Filter all 109 multi-model-audited rediscovery leads, misattribution solves, and de-anonymized manuscripts with archival scans, Verovio engravings, and WebAudio playback." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./assets/site/styles.css" />
 </head>
@@ -26,12 +26,12 @@
 
   <header class="page-hero">
     <div class="container">
-      <div class="sec-kicker">Audited Attribution Ledger &middot; 4-Model Cross-Examined</div>
+      <div class="sec-kicker">Audited Attribution Ledger &middot; Multi-Model Cross-Examined (Part 1 + Part 2)</div>
       <h1 class="sec-title page-title">Audited Discoveries Archive</h1>
       <p class="sec-sub">
-        All <strong>18</strong> four-model-audited case studies from our open thematic catalogs&mdash;complete with
-        original archival scan crops, Verovio-rendered RISM witnesses, real PAEC WebAudio playback, verification caveats,
-        and one-click BibTeX citations. Click any case to open its full dossier.
+        All <strong>109</strong> all-model-confirmed case studies across 12 open thematic catalogs and 5 symbolic/API
+        corpora (18 Part 1 showcase + 39 Part 2 Unanimous High + 52 Part 2 Confirmed)&mdash;with
+        Verovio engravings, real PAEC WebAudio playback, verification caveats, and one-click BibTeX citations. Click any case to open its full dossier.
       </p>
     </div>
   </header>
@@ -43,25 +43,50 @@
           <div class="filter-group">
             <span class="filter-label">Tier</span>
             <div class="filter-pills" id="tier-filters" role="group" aria-label="Filter by finding tier">
-              <button class="pill-btn active" type="button" data-tier="all">All (18)</button>
-              <button class="pill-btn" type="button" data-tier="rediscovery">Rediscovery Lead (9)</button>
-              <button class="pill-btn" type="button" data-tier="conflict">Misattribution / Lost-Title (2)</button>
-              <button class="pill-btn" type="button" data-tier="attribution">Known-Work Attribution (6)</button>
-              <button class="pill-btn" type="button" data-tier="rejected">Probable Catalog Misattribution (1)</button>
+              <button class="pill-btn active" type="button" data-tier="all">All (109)</button>
+              <button class="pill-btn" type="button" data-tier="rediscovery">Rediscovery Lead (13)</button>
+              <button class="pill-btn" type="button" data-tier="conflict">Misattribution / Lost-Title (29)</button>
+              <button class="pill-btn" type="button" data-tier="attribution">Known-Work Attribution (66)</button>
+              <button class="pill-btn" type="button" data-tier="rejected">Catalog Misattribution (1)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-group">
+            <span class="filter-label">Consensus &amp; Wave</span>
+            <div class="filter-pills" id="wave-filters" role="group" aria-label="Filter by audit wave and consensus">
+              <button class="pill-btn active" type="button" data-wave="all">All Confirmed (109)</button>
+              <button class="pill-btn" type="button" data-wave="highlights">Crown-Jewel Highlights (34)</button>
+              <button class="pill-btn" type="button" data-wave="part1">Part 1 Showcase (18)</button>
+              <button class="pill-btn" type="button" data-wave="unanimous_high">Part 2 Unanimous High (39)</button>
+              <button class="pill-btn" type="button" data-wave="confirmed">Part 2 Confirmed (52)</button>
             </div>
           </div>
         </div>
 
         <div class="filter-row filter-row-split">
           <div class="filter-group">
-            <span class="filter-label">Source Catalog</span>
-            <div class="filter-pills" id="source-filters" role="group" aria-label="Filter by source catalog">
-              <button class="pill-btn active" type="button" data-source="all">All</button>
-              <button class="pill-btn" type="button" data-source="breitkopf">Breitkopf (15)</button>
-              <button class="pill-btn" type="button" data-source="ringmacher">Ringmacher (1)</button>
-              <button class="pill-btn" type="button" data-source="sarasin">Sarasin (2)</button>
-              <button class="pill-btn" type="button" data-source="dresden_church">Dresden (0)</button>
-            </div>
+            <span class="filter-label">Source Catalog / Corpus</span>
+            <select id="source-select" class="exp-select filter-select" aria-label="Filter by source catalog or corpus">
+              <option value="all">All Sources (109)</option>
+              <option value="breitkopf">Breitkopf (1762–87) (15)</option>
+              <option value="curated_kern">Curated **kern (14)</option>
+              <option value="werkverzeichnisse">Open Werkverzeichnisse (12)</option>
+              <option value="philidor">CMBV Philidor &amp; IReMus (11)</option>
+              <option value="opac_sbn">OPAC SBN Musica (10)</option>
+              <option value="munich_1648">Munich Court (1648) (9)</option>
+              <option value="opera_libretti">Corago Opera Libretti (7)</option>
+              <option value="fuchs_haydn">Fuchs Haydn Anhang (5)</option>
+              <option value="usti">Ústí / Hnilička (5)</option>
+              <option value="cpe_bach">C. P. E. Bach (4)</option>
+              <option value="schaffgotsch">Schaffgotsch (Silesia) (4)</option>
+              <option value="brtnice">Brtnice / Collalto (4)</option>
+              <option value="scheibe_schw">Scheibe SchW (3)</option>
+              <option value="esser_skala">Edition Esser-Skala (3)</option>
+              <option value="sarasin">Sarasin (Basel) (2)</option>
+              <option value="ringmacher">Ringmacher (1773) (1)</option>
+            </select>
           </div>
 
           <div class="filter-controls-right">
@@ -74,13 +99,13 @@
         </div>
 
         <div class="filter-status-bar">
-          <span id="disc-result-count">Showing 18 of 18 audited findings</span>
+          <span id="disc-result-count">Showing 109 of 109 audited findings</span>
           <a href="https://github.com/franklee77/rism-attribution/blob/main/FINDINGS.md" target="_blank" rel="noopener" class="mono-link">View Markdown FINDINGS.md on GitHub &#8599;</a>
         </div>
       </div>
 
       <div id="disc-container">
-        <div class="loading-placeholder">Loading 18 audited findings&hellip;</div>
+        <div class="loading-placeholder">Loading 109 audited findings&hellip;</div>
       </div>
     </div>
   </main>
@@ -102,8 +127,8 @@
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
             <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (18 Cases)</a></li>
-            <li><a href="./explorer.html">Interactive Catalog Explorer (15,145 Incipits)</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
           </ul>

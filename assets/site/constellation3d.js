@@ -6,12 +6,25 @@ window.initRismConstellation = function initRismConstellation(siteData) {
   const FINDINGS = siteData.findings;
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Source catalog hubs on left hemisphere
+  // Source catalog & corpus hubs on left hemisphere (all Part 1 + Part 2 hubs)
   const SOURCE_HUBS = {
-    breitkopf:      { x: -13.2, y:  3.0, z:  2.4, label: 'Breitkopf (1762–87)', color: 0xe3b35c },
-    ringmacher:     { x: -12.4, y:  0.2, z:  4.6, label: 'Ringmacher (1773)',   color: 0xe3b35c },
-    sarasin:        { x: -12.9, y: -2.8, z:  2.8, label: 'Sarasin (Basel)',     color: 0xe3b35c },
-    dresden_church: { x: -11.6, y: -5.4, z: -1.4, label: 'Dresden Church',      color: 0x34c2a7 }
+    breitkopf:         { x: -13.4, y:  4.2, z:  2.4, label: 'Breitkopf (1762–87)', color: 0xe3b35c },
+    ringmacher:        { x: -12.6, y:  2.4, z:  4.4, label: 'Ringmacher (1773)',   color: 0xe3b35c },
+    sarasin:           { x: -13.0, y:  0.8, z:  2.6, label: 'Sarasin (Basel)',     color: 0xe3b35c },
+    dresden_church:    { x: -11.8, y: -0.6, z: -1.4, label: 'Dresden Church',      color: 0x34c2a7 },
+    brtnice:           { x: -12.4, y: -2.0, z:  3.6, label: 'Brtnice (1752)',      color: 0xe3b35c },
+    munich_1648:       { x: -13.2, y: -3.4, z:  1.2, label: 'Munich Court (1648)', color: 0xe3b35c },
+    schaffgotsch:      { x: -11.6, y: -4.6, z:  3.0, label: 'Schaffgotsch',        color: 0x34c2a7 },
+    usti:              { x: -12.8, y: -5.6, z: -0.4, label: 'Ústí / Hnilička',     color: 0x34c2a7 },
+    fuchs_haydn:       { x: -11.2, y:  5.4, z: -1.6, label: 'Fuchs Haydn',         color: 0xa78bfa },
+    cpe_bach:          { x: -12.0, y:  3.6, z: -2.8, label: 'C. P. E. Bach',       color: 0x34c2a7 },
+    scheibe_schw:      { x: -11.0, y:  1.8, z: -3.4, label: 'Scheibe SchW',        color: 0xe3b35c },
+    opac_sbn:          { x: -13.6, y: -1.0, z: -2.6, label: 'OPAC SBN (Italy)',    color: 0xa78bfa },
+    philidor:          { x: -13.8, y:  1.6, z: -0.8, label: 'CMBV Philidor',       color: 0xa78bfa },
+    werkverzeichnisse: { x: -11.8, y: -3.0, z: -3.2, label: 'Werkverzeichnisse',   color: 0x34c2a7 },
+    curated_kern:      { x: -12.2, y:  5.8, z:  1.2, label: 'Curated **kern',      color: 0x34c2a7 },
+    esser_skala:       { x: -11.4, y: -5.8, z:  1.6, label: 'Esser-Skala',         color: 0x34c2a7 },
+    opera_libretti:    { x: -13.0, y: -4.2, z: -2.4, label: 'Corago Libretti',     color: 0x34c2a7 }
   };
 
   const TIER_COLORS = {
@@ -42,8 +55,13 @@ window.initRismConstellation = function initRismConstellation(siteData) {
   const hudPrev    = document.getElementById('hud-prev');
   const hudNext    = document.getElementById('hud-next');
 
-  // Show 6 diverse quick-pick pills spanning all tiers + prev/next to step through all 18
-  const QUICK_INDICES = [1, 0, 7, 8, 9, 10].filter(i => i < FINDINGS.length);
+  // Show 6 diverse quick-pick pills spanning Part 1 + Part 2 crown jewels, plus prev/next across all findings
+  const quickPickList = [1, 0];
+  ['R9-02', 'munich_1648:p056_r01', 'munich_1648:p051_r02', 'R10-05', 'dime:3842:u3_opening'].forEach(jid => {
+    const found = FINDINGS.findIndex(x => x.jsonl_id === jid);
+    if (found >= 0 && !quickPickList.includes(found)) quickPickList.push(found);
+  });
+  const QUICK_INDICES = quickPickList.slice(0, 6).filter(i => i < FINDINGS.length);
 
   let rerenderStatic = null;
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>rism-attribution &mdash; Computational Attribution for Historical Music Manuscripts</title>
-  <meta name="description" content="Open symbolic datasets of 15,145 historical thematic catalog incipits, a 100% offline 2.15M-incipit RISM melodic matcher, and 18 four-model-audited discoveries." />
+  <meta name="description" content="Open symbolic datasets of 19,141 historical thematic catalog incipits, a 100% offline 2.15M-incipit RISM melodic matcher, and 109 four-model-audited discoveries." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./assets/site/styles.css" />
   <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
@@ -45,13 +45,13 @@
           lost-work leads, resolving historical misattributions, and de-anonymizing manuscripts across European archives.
         </p>
         <div class="hero-actions">
-          <a href="./discoveries.html" class="btn btn-gold">Explore 18 Audited Discoveries &rarr;</a>
-          <a href="./explorer.html" class="btn btn-ghost-dark">Search 15,145 Incipits</a>
+          <a href="./discoveries.html" class="btn btn-gold">Explore 109 Audited Discoveries &rarr;</a>
+          <a href="./explorer.html" class="btn btn-ghost-dark">Search 19,141 Incipits</a>
         </div>
 
         <div class="mode-bar" role="group" aria-label="3D Constellation View Mode">
-          <button class="mode-btn active" type="button" data-mode="all">All Streams (18)</button>
-          <button class="mode-btn" type="button" data-mode="lost">Lost-Work Arcs (9)</button>
+          <button class="mode-btn active" type="button" data-mode="all">All Streams (109)</button>
+          <button class="mode-btn" type="button" data-mode="lost">Lost-Work Arcs (13)</button>
           <button class="mode-btn" type="button" data-mode="timeline">1500&ndash;1830 Orbit</button>
         </div>
       </div>
@@ -80,7 +80,7 @@
 
         <div class="hud-nav-row">
           <button type="button" class="hud-step-btn" id="hud-prev" aria-label="Previous finding">&larr;</button>
-          <span class="hud-counter" id="hud-counter">1 / 18</span>
+          <span class="hud-counter" id="hud-counter">1 / 109</span>
           <button type="button" class="hud-step-btn" id="hud-next" aria-label="Next finding">&rarr;</button>
           <div class="hud-pills" id="hud-pills"></div>
         </div>
@@ -90,16 +90,16 @@
     <div class="hero-metrics">
       <div class="container metrics-grid metrics-grid-4">
         <div class="metric-cell">
-          <div class="metric-num">15,145</div>
-          <div class="metric-label">Published thematic catalog incipits (4 open catalogs)</div>
+          <div class="metric-num">19,141</div>
+          <div class="metric-label">Published thematic catalog incipits (12 open catalogs)</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">2.15<span>M</span></div>
           <div class="metric-label">RISM incipits indexed locally (350k Anonymus sources)</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-num">18</div>
-          <div class="metric-label">Four-model-audited showcase findings</div>
+          <div class="metric-num">109</div>
+          <div class="metric-label">Multi-model-audited discoveries (all model families confirmed)</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">100<span>%</span></div>
@@ -142,19 +142,19 @@
             de-anonymized copies of known works, and historical publisher errors caught during adversarial review.
           </p>
         </div>
-        <a href="./discoveries.html" class="btn btn-ink">View All 18 Audited Findings &rarr;</a>
+        <a href="./discoveries.html" class="btn btn-ink">View All 109 Audited Findings &rarr;</a>
       </div>
 
       <div class="tiers-strip">
         <div class="tier-box">
-          <div class="tier-count">9</div>
-          <div class="tier-name">Preliminary Lost-Work Rediscovery Leads</div>
-          <p class="tier-desc">Zero named concordances in the Dec 2026 RISM snapshot&mdash;an anonymous manuscript is the sole RISM-indexed musical witness (Agnesi, Fasch, Carl Stamitz, Enderle, Höckh, Fiorillo, Querfurth, Schale, Bernasconi).</p>
+          <div class="tier-count">13</div>
+          <div class="tier-name">Lost-Work &amp; Missing-Parts Rediscovery Leads</div>
+          <p class="tier-desc">Primary witnesses for works long considered lost or incomplete&mdash;including Agnesi&rsquo;s G-major Sonata, Fasch&rsquo;s 1763 <em>Musique de Table</em>, Carl Stamitz&rsquo;s bassoon concerto, Bernasconi&rsquo;s 1745 <em>Antigono</em>, Scolari&rsquo;s Fritzlar contrafactum, and Scheibe&rsquo;s reunited Pentecost cantata parts.</p>
         </div>
         <div class="tier-box t-verdigris">
-          <div class="tier-count">8</div>
+          <div class="tier-count">95</div>
           <div class="tier-name">Misattribution Solves &amp; Known-Work Attributions</div>
-          <p class="tier-desc">2 landmark solves (de-attributing &ldquo;Mozart&rdquo; KV deest to Anton Stamitz &amp; naming a lost Telemann cantata) plus 6 de-anonymized MSS including Dresden Schrank II PS-66 (Scaccia) and Philidor.</p>
+          <p class="tier-desc">29 overturned misattributions (Lombardini Sirmen, Telemann/Scheibe <code>TWV 43:d 2</code>, J. C. Bach Op. 8, Rebel&rsquo;s <em>Ulysse</em>, Marais&rsquo;s <em>Alcide</em>, &ldquo;Signor de Haver&rdquo;, Anton Stamitz) plus 66 de-anonymized manuscripts across Europe (Mozart, Tartini, Gluck, C. P. E. Bach, Danzi, Pleyel).</p>
         </div>
         <div class="tier-box t-audit">
           <div class="tier-count">1</div>
@@ -173,19 +173,20 @@
       <div class="sec-header">
         <div>
           <div class="sec-kicker">Open Research Corpus</div>
-          <h2 class="sec-title">Published thematic catalogs &amp; R&amp;D pipeline</h2>
+          <h2 class="sec-title">Published thematic catalogs &amp; symbolic corpora</h2>
           <p class="sec-sub">
-            Four 18th-century European thematic catalogs (15,145 symbolic incipits) are published openly as
-            Verovio-validated JSONL&mdash;with new archival catalogs and zero-noise symbolic corpora actively in our pipeline.
+            All <strong>12</strong> historical European thematic catalogs (<strong>19,141</strong> symbolic incipits)
+            are published openly as Verovio-validated JSONL&mdash;alongside 5 completed symbolic/API corpora
+            and our 118k-tune Cantus-Firmus &amp; French Timbre shield.
           </p>
         </div>
         <a href="./explorer.html" class="btn btn-outline">Open Interactive Catalog Explorer &rarr;</a>
       </div>
 
-      <div class="shelf-group-title">Published Open Datasets &middot; 15,145 Symbolic Incipits (4 Catalogs &middot; CC-BY-4.0)</div>
+      <div class="shelf-group-title">Published Open OMR Datasets &middot; 19,141 Symbolic Incipits (12 Catalogs &middot; 100% Verovio Clean)</div>
       <div class="shelf-grid" id="catalog-shelf"></div>
 
-      <div class="shelf-group-title">In Pipeline / Preview Corpora &amp; Active Safeguards</div>
+      <div class="shelf-group-title">Completed Part 2 Symbolic &amp; API Corpora &middot; Active Safeguards</div>
       <div class="shelf-grid" id="corpus-shelf"></div>
     </div>
   </section>
@@ -247,8 +248,8 @@
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
             <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (18 Cases)</a></li>
-            <li><a href="./explorer.html">Interactive Catalog Explorer (15,145 Incipits)</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
           </ul>

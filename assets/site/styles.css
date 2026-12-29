@@ -1338,26 +1338,52 @@ code {
 .copy-btn:hover { background: var(--parchment-deep); }
 .copy-btn.copied { background: var(--verdigris); color: #fff; border-color: var(--verdigris); }
 
+.filter-select {
+  min-width: 240px;
+}
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ink-muted);
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.btn-ghost:hover {
+  color: var(--ink);
+  background: var(--parchment-deep);
+}
+
 /* ==================== EXPLORER PAGE ==================== */
 .catalog-switcher {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 22px;
+  gap: 8px;
+  margin-top: 20px;
 }
 .cat-tab {
   border: 1px solid var(--hairline-strong);
   background: var(--ivory);
   color: var(--ink);
   border-radius: 10px;
-  padding: 10px 16px;
+  padding: 8px 13px;
   cursor: pointer;
   text-align: left;
   transition: all 0.15s;
   display: flex;
   flex-direction: column;
   gap: 2px;
-  min-width: 185px;
+  min-width: 162px;
 }
 .cat-tab:hover { border-color: var(--ultramarine); }
 .cat-tab.active {

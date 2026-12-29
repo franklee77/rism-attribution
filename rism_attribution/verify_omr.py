@@ -167,10 +167,11 @@ def extract_record_fields(rec: dict) -> dict:
     if not isinstance(composer_aliases, list):
         composer_aliases = meta.get("composer_aliases") if isinstance(meta.get("composer_aliases"), list) else []
 
-    work_label = str(rec.get("work_label") or "").strip()
+    work_type = str(rec.get("work_type") or meta.get("work_type") or "").strip()
+    work_label = str(rec.get("work_label") or meta.get("work_label") or "").strip()
     if not work_label:
         parts = [
-            meta.get("work_type") or "",
+            work_type,
             meta.get("index_in_set") or "",
             meta.get("instrumentation") or "",
             meta.get("collection_label") or "",
@@ -206,6 +207,7 @@ def extract_record_fields(rec: dict) -> dict:
         "composer": composer,
         "composer_raw": composer_raw,
         "composer_aliases": [str(a) for a in composer_aliases if a],
+        "work_type": work_type,
         "work_label": work_label,
         "instrumentation": instrumentation,
         "set_id": set_id,
