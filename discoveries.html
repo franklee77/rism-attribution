@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Audited Discoveries (109 Cases) &mdash; rism-attribution</title>
-  <meta name="description" content="Filter all 109 multi-model-audited rediscovery leads, misattribution solves, and de-anonymized manuscripts with archival scans, Verovio engravings, and WebAudio playback." />
+  <title>Audited Attribution Leads (109 Cases) &mdash; rism-attribution</title>
+  <meta name="description" content="Explore all 109 multi-model-audited lost-work leads, misattribution solves, and newly identified historical manuscripts with sheet music, audio playback, and archival citations." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./assets/site/styles.css" />
+  <link rel="stylesheet" href="./assets/site/styles.css?v=9300f6f4" />
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
 </head>
 <body data-page="discoveries">
-  <nav class="site-nav" aria-label="Primary">
+  <nav class="site-nav nav-dark" aria-label="Primary">
     <div class="container nav-inner">
       <a class="brand" href="./index.html">
         <span class="brand-mark" aria-hidden="true">&#119070;</span>
@@ -24,24 +25,65 @@
     </div>
   </nav>
 
-  <header class="page-hero">
-    <div class="container">
-      <div class="sec-kicker">Audited Attribution Ledger &middot; Multi-Model Cross-Examined (Part 1 + Part 2)</div>
-      <h1 class="sec-title page-title">Audited Discoveries Archive</h1>
-      <p class="sec-sub">
-        All <strong>109</strong> all-model-confirmed case studies across 12 open thematic catalogs and 5 symbolic/API
-        corpora (18 Part 1 showcase + 39 Part 2 Unanimous High + 52 Part 2 Confirmed)&mdash;with
-        Verovio engravings, real PAEC WebAudio playback, verification caveats, and one-click BibTeX citations. Click any case to open its full dossier.
-      </p>
+  <header class="page-hero page-hero-constellation">
+    <canvas id="constellation-canvas" aria-label="Interactive 3D constellation background connecting known historical catalog works on the left to a dense cluster of anonymous white library manuscripts on the right"></canvas>
+    <div class="disc-hero-scrim" aria-hidden="true"></div>
+    <div class="container disc-hero-inner">
+      <div class="disc-hero-copy">
+        <div class="sec-kicker disc-kicker">109 Audited Attribution Leads &middot; Pending Specialist Archival Review</div>
+        <h1 class="sec-title page-title disc-title">Audited Discoveries Archive</h1>
+        <p class="sec-sub disc-sub">
+          Every lead below passed independent adversarial review across separate AI model families&mdash;from lost-work candidates
+          and overturned misattributions to newly identified anonymous copies across European and American libraries.
+          Formal verification belongs to musicologists and holding archives; click any case to hear both the catalog extract and manuscript match, compare sheet music, and inspect the full dossier.
+        </p>
+        <div class="disc-hero-meta">
+          <div class="hero-flow-caption" aria-label="Background constellation key">
+            <span class="leg-dot leg-gold"></span> Left: Catalog Works &rarr;
+            <span class="leg-dot leg-white"></span> Right: Anonymous Manuscripts
+            <span class="flow-count" id="stage-match-count">0 connected</span>
+          </div>
+          <div class="disc-legend-row">
+            <span class="legend-item"><span class="leg-dot leg-gold"></span>Rediscovery Lead</span>
+            <span class="legend-item"><span class="leg-dot leg-conflict"></span>Misattribution Solve</span>
+            <span class="legend-item"><span class="leg-dot leg-verdigris"></span>Known-Work Match</span>
+            <span class="legend-item"><span class="leg-dot leg-white"></span>Anonymous Manuscript</span>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="section section-compact">
     <div class="container">
+      <details class="glossary-bar glossary-bar-main">
+        <summary>Quick Guide: What are RISM, Incipits, PAE &amp; our 4 Discovery Tiers?</summary>
+        <div class="glossary-grid">
+          <div class="glossary-col">
+            <h4>Key Terms</h4>
+            <ul>
+              <li><strong>RISM</strong> (<em>Répertoire International des Sources Musicales</em>): the global union catalog of surviving historical music manuscripts, holding 2.15 million musical entries.</li>
+              <li><strong>Incipit:</strong> the opening few bars of a musical work, used as a melodic fingerprint to identify pieces across archives.</li>
+              <li><strong>Plaine &amp; Easie (PAE):</strong> RISM&rsquo;s compact text notation encoding musical incipits as searchable strings.</li>
+              <li><strong>Concordance:</strong> a verified match between two independently surviving copies of the same composition.</li>
+            </ul>
+          </div>
+          <div class="glossary-col">
+            <h4>Discovery Tiers &amp; Consensus</h4>
+            <ul>
+              <li><strong>Rediscovery Lead:</strong> a work listed as lost or missing its performing parts in standard catalogs, for which an anonymous manuscript appears to be a surviving witness.</li>
+              <li><strong>Misattribution / Lost-Title:</strong> corrects a wrong composer name on a manuscript or catalog (e.g., restoring a woman composer or exposing a piracy) or supplies a missing title.</li>
+              <li><strong>Known-Work Attribution:</strong> identifies an unattributed library copy of an already-known composition, mapping how the piece circulated.</li>
+              <li><strong>Catalog Misattribution:</strong> published for transparency when review catches a historical publisher error in the catalog itself.</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+
       <div class="filter-panel">
         <div class="filter-row">
           <div class="filter-group">
-            <span class="filter-label">Tier</span>
+            <span class="filter-label">Discovery Tier</span>
             <div class="filter-pills" id="tier-filters" role="group" aria-label="Filter by finding tier">
               <button class="pill-btn active" type="button" data-tier="all">All (109)</button>
               <button class="pill-btn" type="button" data-tier="rediscovery">Rediscovery Lead (13)</button>
@@ -54,21 +96,25 @@
 
         <div class="filter-row">
           <div class="filter-group">
-            <span class="filter-label">Consensus &amp; Wave</span>
-            <div class="filter-pills" id="wave-filters" role="group" aria-label="Filter by audit wave and consensus">
-              <button class="pill-btn active" type="button" data-wave="all">All Confirmed (109)</button>
-              <button class="pill-btn" type="button" data-wave="highlights">Crown-Jewel Highlights (34)</button>
-              <button class="pill-btn" type="button" data-wave="part1">Part 1 Showcase (18)</button>
-              <button class="pill-btn" type="button" data-wave="unanimous_high">Part 2 Unanimous High (39)</button>
-              <button class="pill-btn" type="button" data-wave="confirmed">Part 2 Confirmed (52)</button>
+            <span class="filter-label">Editorial Selection &amp; Audit Consensus</span>
+            <div class="filter-pills" id="wave-filters" role="group" aria-label="Filter by audit consensus">
+              <button class="pill-btn active" type="button" data-wave="all">All Audited Leads (109)</button>
+              <button class="pill-btn" type="button" data-wave="highlights">Curated Highlights (34)</button>
+              <button class="pill-btn" type="button" data-wave="unanimous_high">Unanimous High Consensus (57)</button>
+              <button class="pill-btn" type="button" data-wave="confirmed">Supported w/ Caveats (52)</button>
+            </div>
+            <div class="filter-hint">
+              <strong>Curated Highlights</strong> select standout lost-work leads, major misattribution overturns, and notable recoveries.
+              <strong>Unanimous High Consensus</strong> means every auditing model family rated the case high confidence;
+              <strong>Supported w/ Caveats</strong> means all models supported the match while noting specific archival checks (<a href="./methodology.html#audit-protocol">how we adjudicate &rarr;</a>).
             </div>
           </div>
         </div>
 
         <div class="filter-row filter-row-split">
           <div class="filter-group">
-            <span class="filter-label">Source Catalog / Corpus</span>
-            <select id="source-select" class="exp-select filter-select" aria-label="Filter by source catalog or corpus">
+            <span class="filter-label">Source Catalog or Database</span>
+            <select id="source-select" class="exp-select filter-select" aria-label="Filter by source catalog or database">
               <option value="all">All Sources (109)</option>
               <option value="breitkopf">Breitkopf (1762–87) (15)</option>
               <option value="curated_kern">Curated **kern (14)</option>
@@ -90,7 +136,7 @@
           </div>
 
           <div class="filter-controls-right">
-            <input type="search" id="disc-search" class="search-input" placeholder="Search composer, title, library, shelfmark, RISM ID, PAEC&hellip;" aria-label="Search discoveries" />
+            <input type="search" id="disc-search" class="search-input" placeholder="Search composer, work title, library, shelfmark, RISM ID, or PAE&hellip;" aria-label="Search discoveries" />
             <div class="filter-pills" role="group" aria-label="Display mode">
               <button class="pill-btn active" type="button" id="view-cards">Editorial Cards</button>
               <button class="pill-btn" type="button" id="view-table">Scholarly Table</button>
@@ -121,13 +167,13 @@
             or spot a concordance or error, please open a GitHub Issue or reach out via
             <a href="https://franklee.me" target="_blank" rel="noopener">franklee.me</a>.
           </p>
-          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Open GitHub Repository &#8599;</a>
+          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-footer-cta btn-sm">Open GitHub Repository &#8599;</a>
         </div>
         <div>
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
-            <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./index.html">Overview &amp; Top 10 Spotlight</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries &amp; 3D Constellation (109 Cases)</a></li>
             <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
@@ -154,7 +200,8 @@
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
   <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Case Dossier"></aside>
 
-  <script src="./assets/site/audio.js" defer></script>
-  <script src="./assets/site/app.js" defer></script>
+  <script src="./assets/site/audio.js?v=394dbf2f" defer></script>
+  <script src="./assets/site/constellation3d.js?v=3e4542e3" defer></script>
+  <script src="./assets/site/app.js?v=4642b7f0" defer></script>
 </body>
 </html>

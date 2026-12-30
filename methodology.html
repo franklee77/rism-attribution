@@ -6,7 +6,7 @@
   <title>Methodology &amp; Scientific Validation &mdash; rism-attribution</title>
   <meta name="description" content="Dual-track blind OMR + offline RISM indexing architecture, Brook calibration benchmarks, Dresden 1765 vs. Janice Stockigt validation, Cantus-Firmus Mask, and 4-model adversarial audit protocol." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./assets/site/styles.css" />
+  <link rel="stylesheet" href="./assets/site/styles.css?v=9300f6f4" />
 </head>
 <body data-page="methodology">
   <nav class="site-nav" aria-label="Primary">
@@ -26,12 +26,12 @@
 
   <header class="page-hero">
     <div class="container">
-      <div class="sec-kicker">Architecture &middot; Empirical Calibration &middot; Independent Validation</div>
+      <div class="sec-kicker">How It Works &middot; Calibration &middot; Independent Validation</div>
       <h1 class="sec-title page-title">Methodology &amp; Scientific Validation</h1>
       <p class="sec-sub">
-        How we bridge 18th-century thematic catalogs (19,141 published symbolic incipits) to 2.15M RISM incipits
-        using strictly blind Vision OMR, deterministic Verovio validation, calibrated multi-signal alignment, a 116k-tune
-        Cantus-Firmus shield, and four-model adversarial auditing.
+        How we turn scanned 18th-century catalogs (19,141 opening melodies) into searchable sheet-music notation,
+        match them locally against 2.15M RISM manuscript entries, filter out shared hymns and folk tunes, and
+        cross-examine every lead across independent AI model families.
       </p>
       <div class="hero-actions" style="margin-top:20px;margin-bottom:0;">
         <a href="https://github.com/franklee77/rism-attribution/blob/main/docs/pipeline.md" target="_blank" rel="noopener" class="btn btn-ink btn-sm">Read Full Technical Spec (docs/pipeline.md) &#8599;</a>
@@ -163,6 +163,7 @@
       <div class="meth-two-col">
         <div class="panel-card">
           <h3 class="panel-title">Calibration Benchmark Results</h3>
+          <div class="table-wrap">
           <table class="scholarly-table table-compact">
             <thead>
               <tr><th>Benchmark</th><th>Result</th><th>Scope &amp; Caveat</th></tr>
@@ -195,6 +196,7 @@
               </tr>
             </tbody>
           </table>
+          </div>
         </div>
 
         <div class="panel-card">
@@ -277,6 +279,7 @@
         </div>
       </div>
 
+      <div class="table-wrap">
       <table class="scholarly-table">
         <thead>
           <tr><th>Validation Dimension</th><th>Result</th><th>Significance</th></tr>
@@ -304,6 +307,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
   </section>
 
@@ -343,50 +347,55 @@
     </div>
   </section>
 
-  <!-- ==================== PART 2 MULTI-CORPUS EXPANSION ==================== -->
+  <!-- ==================== MULTI-CORPUS EXPANSION ==================== -->
   <section class="section">
     <div class="container">
-      <div class="sec-kicker">Part 2 Expansion &middot; All 14 ROI-Ranked Incipit Sources Completed</div>
-      <h2 class="sec-title">Scaling Across 12 Historical Catalogs &amp; 5 Symbolic/API Corpora</h2>
+      <div class="sec-kicker">Corpus Scale &middot; 12 Historical Catalogs &amp; 5 Scholarly Databases</div>
+      <h2 class="sec-title">Scaling Across 12 Thematic Catalogs &amp; 5 Scholarly Databases</h2>
       <p class="sec-sub" style="margin-bottom:28px;">
-        Following our Breitkopf/Ringmacher/Sarasin/Dresden foundation, we systematically executed all 14 ROI-ranked
-        incipit sources spanning 1500&ndash;1840&mdash;combining 8 new blind-OMR catalogs with zero-OMR-noise scholarly
-        <code>**kern</code>, MEI, RDF, and national-catalog REST APIs through our two-stage adversarial audit funnel.
+        Alongside Breitkopf, Ringmacher, Sarasin, and Dresden, we expanded across eight additional historical thematic catalogs
+        and five open scholarly music databases spanning 1500&ndash;1840&mdash;combining blind optical music recognition (OMR)
+        with structured scholarly encodings through the same adversarial review funnel.
       </p>
 
       <div class="rigor-grid">
         <div class="rigor-card">
           <div class="rigor-num green">3,996 / 3,996</div>
-          <div class="rigor-label">New Blind-OMR Incipits</div>
-          <p class="rigor-note">Extracted across 8 handwritten &amp; digital catalogs (Brtnice, Ústí, C. P. E. Bach, Munich 1648, Lang, Schaffgotsch, Fuchs Haydn, Scheibe SchW) at 100.0% Verovio 0-warning parity.</p>
+          <div class="rigor-label">Additional Blind-OMR Openings</div>
+          <p class="rigor-note">Transcribed across 8 handwritten &amp; digital catalogs (Brtnice, Ústí, C. P. E. Bach, Munich 1648, Lang, Schaffgotsch, Fuchs Haydn, Scheibe SchW) with zero Verovio engraving warnings.</p>
         </div>
         <div class="rigor-card">
           <div class="rigor-num">24,558</div>
-          <div class="rigor-label">Symbolic &amp; API Queries</div>
-          <p class="rigor-note">Structured queries across Esser-Skala (2,030), curated <code>**kern</code> (11,758), Open Werkverzeichnisse (4,295), OPAC SBN + Telemann (3,627), and CMBV Philidor (2,848) + 145.5k opera openings.</p>
+          <div class="rigor-label">Scholarly Database Queries</div>
+          <p class="rigor-note">Structured melodies across Esser-Skala (2,030), curated <code>**kern</code> (11,758), Open Werkverzeichnisse (4,295), Italian OPAC SBN + Telemann (3,627), and CMBV Philidor (2,848), plus 145.5k Italian opera openings.</p>
         </div>
         <div class="rigor-card">
           <div class="rigor-num">91 / 145</div>
-          <div class="rigor-label">All-Model Confirmed (Part 2)</div>
-          <p class="rigor-note">184 Stage-1 Carbon High survivors &rarr; 145 Stage-2 Claude Opus 4.6 + GPT Astra 5.3 audits &rarr; 39 Unanimous High + 52 Confirmed w/ caveats (plus 44 Majority, 0 unanimous rejects).</p>
+          <div class="rigor-label">Multi-Model Consensus Expansion</div>
+          <p class="rigor-note">184 first-stage audited survivors &rarr; 145 independent Claude Opus 4.6 + GPT Astra 5.3 audits &rarr; 39 Unanimous High Consensus + 52 Supported w/ caveats (plus 44 Majority, 0 unanimous rejects).</p>
         </div>
         <div class="rigor-card">
           <div class="rigor-num green">109</div>
-          <div class="rigor-label">Total Published Findings</div>
-          <p class="rigor-note">18 Part 1 showcase cases + 91 Part 2 all-model-confirmed findings unified in our interactive Discoveries Archive with Verovio notation, WebAudio playback, and BibTeX.</p>
+          <div class="rigor-label">Total Audited Leads</div>
+          <p class="rigor-note">All 109 strong candidate leads unified in our Discoveries Archive with plain-English stories, sheet music, WebAudio playback, archival caveats, and copy-ready BibTeX.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 4-MODEL ADVERSARIAL AUDIT & PROTOCOL ==================== -->
-  <section class="section section-alt">
+  <!-- ==================== MULTI-MODEL ADVERSARIAL AUDIT & PROTOCOL ==================== -->
+  <section class="section section-alt" id="audit-protocol">
     <div class="container">
-      <div class="sec-kicker">Stage 7 &middot; Epistemic Honesty &amp; Peer Verification</div>
-      <h2 class="sec-title">Four-Model Adversarial Audit &amp; Verification Protocol</h2>
+      <div class="sec-kicker">Independent Verification &middot; What We Can and Cannot Prove</div>
+      <h2 class="sec-title">Multi-Model Adversarial Review &amp; Adjudication Rules</h2>
       <p class="sec-sub" style="margin-bottom:28px;">
-        Automated retrieval produces a shortlist, never proof of loss. Every published case study is cross-examined
-        independently by four distinct frontier model families instructed to <em>try to disprove</em> the attribution.
+        Automated retrieval produces a shortlist, never proof of loss. Every published case is cross-examined independently
+        by separate frontier AI model families (Gemini Neon, Gemini Carbon, Claude Opus 4.6, and GPT Astra 5.3) instructed
+        to <em>try to disprove</em> the attribution. Initial showcase cases were audited by all four families; subsequent
+        expansion cohorts run through a two-stage funnel (Gemini Carbon High pixel/source audit &rarr; independent Claude Opus
+        + GPT Astra cross-examination). A case is published as <strong>Unanimous High</strong> only when all auditing models
+        independently agree at high confidence (including unanimous de-attributions where every model rejects a false catalog claim
+        in favor of the documented composer, as in Scheibe <code>SchW A4:400</code> &rarr; Telemann <code>TWV 43:d 2</code>).
       </p>
 
       <div class="meth-two-col">
@@ -424,13 +433,13 @@
             or spot a concordance or error, please open a GitHub Issue or reach out via
             <a href="https://franklee.me" target="_blank" rel="noopener">franklee.me</a>.
           </p>
-          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Open GitHub Repository &#8599;</a>
+          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-footer-cta btn-sm">Open GitHub Repository &#8599;</a>
         </div>
         <div>
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
-            <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./index.html">Overview &amp; Top 10 Spotlight</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries &amp; 3D Constellation (109 Cases)</a></li>
             <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
@@ -454,6 +463,6 @@
     </div>
   </footer>
 
-  <script src="./assets/site/app.js" defer></script>
+  <script src="./assets/site/app.js?v=4642b7f0" defer></script>
 </body>
 </html>

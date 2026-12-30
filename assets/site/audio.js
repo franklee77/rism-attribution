@@ -18,62 +18,57 @@ window.RISM_AUDIO = (() => {
 
   let audioCtx = null;
   let activeNodes = [];
-  let stopTimer = null;
+  let stopTimers = [];
+  let activeCleanup = null;
 
-  function stopAudio() {
-    if (stopTimer) {
-      clearTimeout(stopTimer);
-      stopTimer = null;
-    }
+  function stopAudio(completedNaturally = false) {
+    stopTimers.forEach(id => clearTimeout(id));
+    stopTimers = [];
     activeNodes.forEach(node => {
       try { node.stop(); } catch (_) {}
       try { node.disconnect(); } catch (_) {}
     });
     activeNodes = [];
+    if (typeof activeCleanup === 'function') {
+      const fn = activeCleanup;
+      activeCleanup = null;
+      try { fn(completedNaturally); } catch (_) {}
+    }
     document.querySelectorAll('.play-btn.playing').forEach(btn => {
       btn.classList.remove('playing');
       btn.innerHTML = btn.dataset.idleLabel || '&#9654; Play';
     });
   }
 
-  function playNotes(notes, btnEl, opts = {}) {
-    if (!Array.isArray(notes) || !notes.length) return;
-    if (btnEl && btnEl.classList.contains('playing')) {
-      stopAudio();
-      return;
-    }
-    stopAudio();
-
-    const AudioCtor = window.AudioContext || window.webkitAudioContext;
-    if (!AudioCtor) return;
-    if (!audioCtx) audioCtx = new AudioCtor();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    if (btnEl) {
-      if (!btnEl.dataset.idleLabel) btnEl.dataset.idleLabel = btnEl.innerHTML;
-      btnEl.classList.add('playing');
-      btnEl.innerHTML = '&#9632; Stop';
-    }
-
-    const bpm = Number(opts.bpm) > 0 ? Number(opts.bpm) : 108;
-    const secPerBeat = 60.0 / bpm;
-
+  function scheduleNotes(notes, startAt, bpm) {
+    const secPerBeat = 60.0 / (Number(bpm) > 0 ? Number(bpm) : 108);
     const master = audioCtx.createGain();
-    master.gain.setValueAtTime(0.82, audioCtx.currentTime);
+    master.gain.setValueAtTime(0.82, startAt);
     master.connect(audioCtx.destination);
 
-    let t = audioCtx.currentTime + 0.04;
-    notes.forEach(ev => {
+    // Trim leading rests so playback starts promptly
+    let firstPitch = 0;
+    while (firstPitch < notes.length) {
+      const ev = notes[firstPitch];
+      const m = ev && typeof ev === 'object' && !Array.isArray(ev) ? ev.midi : (Array.isArray(ev) ? ev[0] : null);
+      if (m !== null && m !== undefined && Number.isFinite(Number(m))) break;
+      firstPitch += 1;
+    }
+    const trimmed = notes.slice(firstPitch);
+
+    let t = startAt;
+    trimmed.forEach(ev => {
       const midi = ev && typeof ev === 'object' && !Array.isArray(ev) ? ev.midi : (Array.isArray(ev) ? ev[0] : null);
-      const beats = ev && typeof ev === 'object' && !Array.isArray(ev) ? Number(ev.beats) : (Array.isArray(ev) ? Number(ev[1]) : 0.5);
+      const rawBeats = ev && typeof ev === 'object' && !Array.isArray(ev) ? Number(ev.beats) : (Array.isArray(ev) ? Number(ev[1]) : 0.5);
       const isGrace = Boolean(ev && ev.grace);
-      const dur = Math.max((Number.isFinite(beats) ? beats : 0.5) * secPerBeat, isGrace ? 0.06 : 0.08);
+      const safeBeats = Number.isFinite(rawBeats) ? rawBeats : 0.5;
 
       if (midi === null || midi === undefined || !Number.isFinite(Number(midi))) {
-        t += dur;
+        t += Math.max(Math.min(safeBeats, 2.0) * secPerBeat, 0.08);
         return;
       }
 
+      const dur = Math.max(safeBeats * secPerBeat, isGrace ? 0.06 : 0.08);
       const freq = 440 * Math.pow(2, (Number(midi) - 69) / 12);
       const osc1 = audioCtx.createOscillator();
       const osc2 = audioCtx.createOscillator();
@@ -113,15 +108,94 @@ window.RISM_AUDIO = (() => {
       t += dur;
     });
 
-    const totalMs = Math.max(200, Math.round((t - audioCtx.currentTime) * 1000) + 140);
-    stopTimer = setTimeout(() => {
-      if (btnEl && btnEl.classList.contains('playing')) {
-        btnEl.classList.remove('playing');
-        btnEl.innerHTML = btnEl.dataset.idleLabel || '&#9654; Play';
+    return Math.max(0.2, t - startAt);
+  }
+
+  function ensureAudioReady(cb) {
+    const AudioCtor = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtor) return;
+    if (!audioCtx) audioCtx = new AudioCtor();
+    if (audioCtx.state === 'suspended') {
+      const p = audioCtx.resume();
+      if (p && typeof p.then === 'function') {
+        p.then(() => cb()).catch(() => cb());
+        return;
       }
-      activeNodes = [];
-      stopTimer = null;
-    }, totalMs);
+    }
+    cb();
+  }
+
+  function playNotes(notes, btnEl, opts = {}) {
+    if (!Array.isArray(notes) || !notes.length) return;
+    if (btnEl && btnEl.classList.contains('playing')) {
+      stopAudio();
+      return;
+    }
+    stopAudio();
+
+    if (btnEl) {
+      if (!btnEl.dataset.idleLabel) btnEl.dataset.idleLabel = btnEl.innerHTML;
+      btnEl.classList.add('playing');
+      btnEl.innerHTML = '&#9632; Stop';
+    }
+
+    ensureAudioReady(() => {
+      if (btnEl && !btnEl.classList.contains('playing')) return;
+      const startAt = audioCtx.currentTime + 0.05;
+      const durSec = scheduleNotes(notes, startAt, opts.bpm);
+      const totalMs = Math.max(220, Math.round(durSec * 1000) + 180);
+      stopTimers.push(setTimeout(() => {
+        stopAudio();
+      }, totalMs));
+    });
+  }
+
+  function playSequence(steps, btnEl, opts = {}) {
+    const valid = (steps || []).filter(s => s && Array.isArray(s.notes) && s.notes.length);
+    if (!valid.length) return;
+    if (btnEl && btnEl.classList.contains('playing')) {
+      stopAudio();
+      return;
+    }
+    stopAudio();
+
+    if (btnEl) {
+      if (!btnEl.dataset.idleLabel) btnEl.dataset.idleLabel = btnEl.innerHTML;
+      btnEl.classList.add('playing');
+      btnEl.innerHTML = opts.playingLabel || '&#9632; Stop';
+    }
+    if (typeof opts.onCleanup === 'function') {
+      activeCleanup = opts.onCleanup;
+    }
+
+    ensureAudioReady(() => {
+      if (btnEl && !btnEl.classList.contains('playing')) return;
+      const gapSec = Number(opts.gapSec) > 0 ? Number(opts.gapSec) : 0.36;
+      const baseTime = audioCtx.currentTime + 0.05;
+      let cursor = baseTime;
+
+      valid.forEach((step, idx) => {
+        const startDelayMs = Math.max(0, Math.round((cursor - audioCtx.currentTime) * 1000));
+        const durSec = scheduleNotes(step.notes, cursor, step.bpm || opts.bpm);
+        const endDelayMs = Math.max(startDelayMs + 120, Math.round((cursor + durSec - audioCtx.currentTime) * 1000) + 60);
+
+        if (typeof step.onStart === 'function') {
+          stopTimers.push(setTimeout(() => step.onStart(idx), startDelayMs));
+        }
+        if (typeof step.onEnd === 'function') {
+          stopTimers.push(setTimeout(() => step.onEnd(idx), endDelayMs));
+        }
+        cursor += durSec + gapSec;
+      });
+
+      const totalMs = Math.max(250, Math.round((cursor - gapSec - audioCtx.currentTime) * 1000) + 200);
+      stopTimers.push(setTimeout(() => {
+        stopAudio(true);
+        if (typeof opts.onComplete === 'function') {
+          try { opts.onComplete(); } catch (_) {}
+        }
+      }, totalMs));
+    });
   }
 
   function normalizePae(pae) {
@@ -496,5 +570,9 @@ window.RISM_AUDIO = (() => {
     </svg>`;
   }
 
-  return { playNotes, stopAudio, parsePaeToNotes, normalizePae, inferBpm, renderContourSVG };
+  function isPlaying() {
+    return stopTimers.length > 0 || activeNodes.length > 0 || Boolean(document.querySelector('.play-btn.playing'));
+  }
+
+  return { playNotes, playSequence, stopAudio, stopAll: stopAudio, isPlaying, parsePaeToNotes, normalizePae, inferBpm, renderContourSVG };
 })();

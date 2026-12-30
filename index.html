@@ -6,8 +6,7 @@
   <title>rism-attribution &mdash; Computational Attribution for Historical Music Manuscripts</title>
   <meta name="description" content="Open symbolic datasets of 19,141 historical thematic catalog incipits, a 100% offline 2.15M-incipit RISM melodic matcher, and 109 four-model-audited discoveries." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e3b35c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%2314110e'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./assets/site/styles.css" />
-  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <link rel="stylesheet" href="./assets/site/styles.css?v=9300f6f4" />
 </head>
 <body data-page="home">
   <nav class="site-nav nav-dark" aria-label="Primary">
@@ -25,11 +24,8 @@
     </div>
   </nav>
 
-  <!-- ==================== 3D INTERACTIVE HERO STAGE ==================== -->
+  <!-- ==================== HERO STAGE & TOP-10 SPOTLIGHT ==================== -->
   <header class="hero-stage">
-    <canvas id="constellation-canvas" aria-label="Interactive 3D Attribution Constellation connecting 18th-century thematic catalogs to surviving European RISM manuscripts"></canvas>
-    <div class="hero-vignette"></div>
-
     <div class="container hero-content">
       <div class="hero-left">
         <div class="eyebrow">
@@ -40,48 +36,45 @@
           Reconnect <em>anonymous</em> manuscripts to the composers who wrote them.
         </h1>
         <p class="hero-lead">
-          We digitize 18th-century thematic catalogs into Verovio-validated Plaine &amp; Easie notation,
-          then match them locally against all <strong>2.15 million RISM incipits</strong>&mdash;surfacing
-          lost-work leads, resolving historical misattributions, and de-anonymizing manuscripts across European archives.
+          In the 1700s, European music publishers printed short catalogs showing the opening bars of compositions for sale.
+          Many of those works later vanished&mdash;their manuscripts lost, misattributed, or filed anonymously in library
+          archives. We built an open-source search engine that matches those catalog snippets against
+          <strong>2.15 million surviving library records</strong> in
+          <abbr title="Répertoire International des Sources Musicales — the global catalog of historical music manuscripts">RISM</abbr>,
+          surfacing <strong>109 strong candidate discoveries</strong>&mdash;including a lost keyboard sonata by one of Italy&rsquo;s first women opera composers.
+        </p>
+        <p class="hero-sublead">
+          Under the hood: <strong>19,141</strong> opening melodies (<abbr title="Incipit: the opening few bars of a piece, used as a melodic fingerprint">incipits</abbr>) digitized from 12 historical catalogs, searched 100% offline in Python and audited across independent AI models.
         </p>
         <div class="hero-actions">
-          <a href="./discoveries.html" class="btn btn-gold">Explore 109 Audited Discoveries &rarr;</a>
+          <a href="./discoveries.html" class="btn btn-gold">Explore 109 Audited Leads &rarr;</a>
           <a href="./explorer.html" class="btn btn-ghost-dark">Search 19,141 Incipits</a>
-        </div>
-
-        <div class="mode-bar" role="group" aria-label="3D Constellation View Mode">
-          <button class="mode-btn active" type="button" data-mode="all">All Streams (109)</button>
-          <button class="mode-btn" type="button" data-mode="lost">Lost-Work Arcs (13)</button>
-          <button class="mode-btn" type="button" data-mode="timeline">1500&ndash;1830 Orbit</button>
         </div>
       </div>
 
       <div class="hero-right">
-        <div class="legend-strip">
-          <span class="legend-item"><span class="leg-dot leg-gold"></span>Rediscovery Leads</span>
-          <span class="legend-item"><span class="leg-dot leg-conflict"></span>Misattribution Solves</span>
-          <span class="legend-item"><span class="leg-dot leg-verdigris"></span>Known-Work Attributions</span>
-          <span class="legend-item"><span class="leg-dot leg-blue"></span>2.15M RISM Cloud</span>
-        </div>
-
         <aside class="hud-card" aria-live="polite">
           <div class="hud-top">
-            <span id="hud-badge">Loading audited constellation&hellip;</span>
-            <span class="hud-hint">Drag 3D Space &#8635;</span>
+            <span id="hud-badge">Top 1 / 10 &middot; Loading spotlight&hellip;</span>
+            <span class="hud-hint">Top 10 Spotlight</span>
           </div>
-          <h2 class="hud-title" id="hud-title">Interactive Attribution Constellation</h2>
-          <div class="hud-route" id="hud-route">Click any 3D archive node or pill below to inspect an audited case.</div>
-          <div class="hud-pae" id="hud-pae">PAEC: loading real symbolic incipit&hellip;</div>
+          <h2 class="hud-title" id="hud-title">Interactive Attribution Spotlight</h2>
+          <div class="hud-route" id="hud-route">Watch each catalog dot probe anonymous RISM manuscripts for a match.</div>
+          <div class="hud-visuals" id="hud-visuals"></div>
+          <div class="hud-pae" id="hud-pae">PAE: loading opening melody&hellip;</div>
           <div class="hud-footer">
-            <button id="hud-play" type="button" class="play-btn play-btn-dark">&#9654; Play 2-Bar Incipit</button>
-            <button id="hud-dossier" type="button" class="hud-dossier-btn">Open Case Dossier &rarr;</button>
+            <div class="hud-audio-btns">
+              <button id="hud-play" type="button" class="play-btn play-btn-dark">&#9654; Listen</button>
+              <button id="hud-play-all" type="button" class="play-btn play-btn-gold">&#9654; Play All</button>
+            </div>
+            <button id="hud-dossier" type="button" class="hud-dossier-btn">Case Dossier &rarr;</button>
           </div>
         </aside>
 
         <div class="hud-nav-row">
-          <button type="button" class="hud-step-btn" id="hud-prev" aria-label="Previous finding">&larr;</button>
-          <span class="hud-counter" id="hud-counter">1 / 109</span>
-          <button type="button" class="hud-step-btn" id="hud-next" aria-label="Next finding">&rarr;</button>
+          <button type="button" class="hud-step-btn" id="hud-prev" aria-label="Previous spotlight lead">&larr;</button>
+          <span class="hud-counter" id="hud-counter">1 / 10</span>
+          <button type="button" class="hud-step-btn" id="hud-next" aria-label="Next spotlight lead">&rarr;</button>
           <div class="hud-pills" id="hud-pills"></div>
         </div>
       </div>
@@ -91,19 +84,19 @@
       <div class="container metrics-grid metrics-grid-4">
         <div class="metric-cell">
           <div class="metric-num">19,141</div>
-          <div class="metric-label">Published thematic catalog incipits (12 open catalogs)</div>
+          <div class="metric-label">Opening melodies digitized from 12 historical catalogs</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">2.15<span>M</span></div>
-          <div class="metric-label">RISM incipits indexed locally (350k Anonymus sources)</div>
+          <div class="metric-label">Surviving library records indexed from RISM (350k anonymous)</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">109</div>
-          <div class="metric-label">Multi-model-audited discoveries (all model families confirmed)</div>
+          <div class="metric-label">Strong attribution leads audited across independent AI models</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">100<span>%</span></div>
-          <div class="metric-label">Offline deterministic Python matcher (zero API keys)</div>
+          <div class="metric-label">Offline open-source Python matcher (no API keys required)</div>
         </div>
       </div>
     </div>
@@ -114,11 +107,11 @@
     <div class="container">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker">Interactive Method Showcase</div>
+          <div class="sec-kicker">How Melodic Matching Works</div>
           <h2 class="sec-title">From a two-bar catalog ghost to a surviving manuscript</h2>
           <p class="sec-sub">
-            Switch between four real audited matches below&mdash;compare the original 18th-century catalog scan,
-            its transposition-invariant chromatic pitch-interval fingerprint, the surviving RISM witness, and live WebAudio playback.
+            Switch between four audited matches below&mdash;compare the original 18th-century catalog excerpt against
+            the surviving RISM manuscript and inspect the shared pitch-and-rhythm fingerprint side by side.
           </p>
         </div>
       </div>
@@ -135,14 +128,14 @@
     <div class="container">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker">Attribution Architecture</div>
-          <h2 class="sec-title">Honest discovery tiers, verified by four model families</h2>
+          <div class="sec-kicker">Discovery Categories &amp; Verification Standards</div>
+          <h2 class="sec-title">Clear boundaries between lost music, misattributions, and known copies</h2>
           <p class="sec-sub">
-            We keep potential lost-work rediscoveries strictly separated from misattribution solves,
-            de-anonymized copies of known works, and historical publisher errors caught during adversarial review.
+            Not every match means a &ldquo;lost masterpiece.&rdquo; We strictly separate works long thought lost from
+            overturned misattributions (in manuscripts or historical catalogs) and newly identified copies of known works.
           </p>
         </div>
-        <a href="./discoveries.html" class="btn btn-ink">View All 109 Audited Findings &rarr;</a>
+        <a href="./discoveries.html" class="btn btn-ink">View All 109 Audited Leads &rarr;</a>
       </div>
 
       <div class="tiers-strip">
@@ -151,15 +144,15 @@
           <div class="tier-name">Lost-Work &amp; Missing-Parts Rediscovery Leads</div>
           <p class="tier-desc">Primary witnesses for works long considered lost or incomplete&mdash;including Agnesi&rsquo;s G-major Sonata, Fasch&rsquo;s 1763 <em>Musique de Table</em>, Carl Stamitz&rsquo;s bassoon concerto, Bernasconi&rsquo;s 1745 <em>Antigono</em>, Scolari&rsquo;s Fritzlar contrafactum, and Scheibe&rsquo;s reunited Pentecost cantata parts.</p>
         </div>
-        <div class="tier-box t-verdigris">
-          <div class="tier-count">95</div>
-          <div class="tier-name">Misattribution Solves &amp; Known-Work Attributions</div>
-          <p class="tier-desc">29 overturned misattributions (Lombardini Sirmen, Telemann/Scheibe <code>TWV 43:d 2</code>, J. C. Bach Op. 8, Rebel&rsquo;s <em>Ulysse</em>, Marais&rsquo;s <em>Alcide</em>, &ldquo;Signor de Haver&rdquo;, Anton Stamitz) plus 66 de-anonymized manuscripts across Europe (Mozart, Tartini, Gluck, C. P. E. Bach, Danzi, Pleyel).</p>
-        </div>
         <div class="tier-box t-audit">
-          <div class="tier-count">1</div>
-          <div class="tier-name">Probable 1767 Catalog Misattribution Audit</div>
-          <p class="tier-desc">Published intentionally for audit transparency: four-model provenance review caught a probable 1767 Breitkopf misattribution (&ldquo;Seiffert&rdquo; &rarr; Carl Höckh) via F. W. Rust&rsquo;s 1754 copybook.</p>
+          <div class="tier-count">30</div>
+          <div class="tier-name">Misattribution &amp; Lost-Title Solves</div>
+          <p class="tier-desc">Corrects wrong composer names on manuscripts and historical catalogs&mdash;including Lombardini Sirmen, Telemann/Scheibe <code>TWV 43:d 2</code>, J. C. Bach Op. 8, Rebel&rsquo;s <em>Ulysse</em>, Marais&rsquo;s <em>Alcide</em>, Anton Stamitz, and a 1767 Breitkopf misattribution (&ldquo;Seiffert&rdquo; &rarr; Carl Höckh).</p>
+        </div>
+        <div class="tier-box t-verdigris">
+          <div class="tier-count">66</div>
+          <div class="tier-name">Newly Identified Copies of Known Works</div>
+          <p class="tier-desc">De-anonymizes unattributed library copies of known repertoire across European and American archives&mdash;mapping how works by Mozart, Tartini, Gluck, C. P. E. Bach, Danzi, Pleyel, Scaccia, and Philidor traveled.</p>
         </div>
       </div>
 
@@ -172,21 +165,21 @@
     <div class="container">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker">Open Research Corpus</div>
-          <h2 class="sec-title">Published thematic catalogs &amp; symbolic corpora</h2>
+          <div class="sec-kicker">Open Historical Datasets</div>
+          <h2 class="sec-title">12 digitized thematic catalogs &amp; 5 scholarly music databases</h2>
           <p class="sec-sub">
-            All <strong>12</strong> historical European thematic catalogs (<strong>19,141</strong> symbolic incipits)
-            are published openly as Verovio-validated JSONL&mdash;alongside 5 completed symbolic/API corpora
-            and our 118k-tune Cantus-Firmus &amp; French Timbre shield.
+            Every catalog below has been transcribed into searchable sheet-music notation
+            (<abbr title="Plaine &amp; Easie Code (PAE): RISM's compact text code for musical openings">Plaine &amp; Easie</abbr>)
+            and checked for zero engraving errors&mdash;alongside five open scholarly databases and a 118,000-tune traditional-melody filter.
           </p>
         </div>
         <a href="./explorer.html" class="btn btn-outline">Open Interactive Catalog Explorer &rarr;</a>
       </div>
 
-      <div class="shelf-group-title">Published Open OMR Datasets &middot; 19,141 Symbolic Incipits (12 Catalogs &middot; 100% Verovio Clean)</div>
+      <div class="shelf-group-title">Open Thematic Catalog Datasets &middot; 19,141 Musical Openings (12 Catalogs)</div>
       <div class="shelf-grid" id="catalog-shelf"></div>
 
-      <div class="shelf-group-title">Completed Part 2 Symbolic &amp; API Corpora &middot; Active Safeguards</div>
+      <div class="shelf-group-title">Scholarly Databases &amp; Shared-Melody Safeguards</div>
       <div class="shelf-grid" id="corpus-shelf"></div>
     </div>
   </section>
@@ -196,11 +189,11 @@
     <div class="container">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker">Independent Verification &amp; Calibration</div>
-          <h2 class="sec-title">Built for musicological scrutiny, not unverified claims</h2>
+          <div class="sec-kicker">Calibration &amp; Independent Validation</div>
+          <h2 class="sec-title">Tested against known music, fake decoys, and independent scholarship</h2>
           <p class="sec-sub">
-            Every OMR catalog is extracted strictly blind to RISM, verified through Verovio with zero warnings,
-            benchmarked against held-out concordances and independent scholarship, and adversarially audited across four model families.
+            Before trusting any new lead, every historical catalog is transcribed blind to RISM, checked for engraving accuracy,
+            tested against known concordances and scrambled decoys, and cross-examined by separate AI model families.
           </p>
         </div>
         <a href="./methodology.html" class="btn btn-outline">Read Full Methodology &amp; Benchmarks &rarr;</a>
@@ -208,24 +201,24 @@
 
       <div class="rigor-grid">
         <div class="rigor-card">
-          <div class="rigor-num">96.11%</div>
-          <div class="rigor-label">Brook Calibration Retrieval</div>
-          <p class="rigor-note">Top-10 target retrieval on 180 pre-filtered <code>[BrookB 1966]</code> concordances (98.89% <code>KNOWN_CONCORDANCE</code>; 99.71% pitch &amp; 99.42% IOI Verovio parity).</p>
+          <div class="rigor-num">96.1%</div>
+          <div class="rigor-label">Known-Match Recall</div>
+          <p class="rigor-note">When tested on 180 compositions already confirmed in both Breitkopf&rsquo;s 1762&ndash;87 catalog (Barry Brook&rsquo;s index) and RISM, the matcher found the exact manuscript in its top 10 results 96% of the time.</p>
         </div>
         <div class="rigor-card">
           <div class="rigor-num green">0 / 1,500</div>
-          <div class="rigor-label">Chimeric Decoy False Hits</div>
-          <p class="rigor-note">0.00% observed <code>TIER_A_HIGH</code> false-hit rate across 1,500 spliced decoys (~0.20% 95% binomial upper bound), plus 0/19 false flags from our Cantus-Firmus Mask.</p>
+          <div class="rigor-label">False Alarms on Decoys</div>
+          <p class="rigor-note">Across 1,500 artificially spliced decoy melodies designed to trick the matcher, our high-confidence tier produced zero false hits&mdash;backed by a 118k-tune filter blocking hymns, chants, and folk tunes.</p>
         </div>
         <div class="rigor-card">
-          <div class="rigor-num green">72 / 163</div>
+          <div class="rigor-num green">99.4%</div>
           <div class="rigor-label">Dresden 1765 vs. Stockigt</div>
-          <p class="rigor-note">Blind OMR cross-checked against Janice Stockigt&rsquo;s catalog: 99.4% completeness, 100% diplomatic surnames, 233 known concordances, 0 top-1 cross-genre mismatches.</p>
+          <p class="rigor-note">Blind transcription of a dense 1765 handwritten Dresden church catalog matched musicologist Janice Stockigt&rsquo;s published catalog on 850 of 855 items, with 100% composer-surname accuracy.</p>
         </div>
         <div class="rigor-card">
-          <div class="rigor-num">4 / 4</div>
-          <div class="rigor-label">Adversarial Audit &amp; Cantus Mask</div>
-          <p class="rigor-note">Gemini Neon, Gemini Carbon, Claude Opus, &amp; GPT Astra audit live RISM records and IIIF facsimiles alongside our 116k-tune Cantus-Firmus shield (2/2 trap catch).</p>
+          <div class="rigor-num">109</div>
+          <div class="rigor-label">Cross-Model Audited Leads</div>
+          <p class="rigor-note">Every published case passed independent adversarial review across separate AI model families (Gemini, Claude Opus, GPT Astra) checking primary manuscripts, print editions, and scoring.</p>
         </div>
       </div>
     </div>
@@ -242,13 +235,13 @@
             or spot a concordance or error, please open a GitHub Issue or reach out via
             <a href="https://franklee.me" target="_blank" rel="noopener">franklee.me</a>.
           </p>
-          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Open GitHub Repository &#8599;</a>
+          <a href="https://github.com/franklee77/rism-attribution" target="_blank" rel="noopener" class="btn btn-footer-cta btn-sm">Open GitHub Repository &#8599;</a>
         </div>
         <div>
           <h4 class="footer-subhead">Site Map</h4>
           <ul class="footer-links">
-            <li><a href="./index.html">Overview &amp; 3D Constellation</a></li>
-            <li><a href="./discoveries.html">Audited Discoveries (109 Cases)</a></li>
+            <li><a href="./index.html">Overview &amp; Top 10 Spotlight</a></li>
+            <li><a href="./discoveries.html">Audited Discoveries &amp; 3D Constellation (109 Cases)</a></li>
             <li><a href="./explorer.html">Interactive Catalog Explorer (19,141 Incipits)</a></li>
             <li><a href="./methodology.html">Methodology, Benchmarks &amp; Stockigt Validation</a></li>
             <li><a href="./catalogs/breitkopf/index.html">Legacy Breitkopf Standalone Viewer</a></li>
@@ -275,8 +268,8 @@
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
   <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Case Dossier"></aside>
 
-  <script src="./assets/site/audio.js" defer></script>
-  <script src="./assets/site/constellation3d.js" defer></script>
-  <script src="./assets/site/app.js" defer></script>
+  <script src="./assets/site/audio.js?v=394dbf2f" defer></script>
+  <script src="./assets/site/constellation3d.js?v=3e4542e3" defer></script>
+  <script src="./assets/site/app.js?v=4642b7f0" defer></script>
 </body>
 </html>

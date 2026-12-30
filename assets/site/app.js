@@ -116,25 +116,37 @@
         ${textMeta}
       </div>
 
-      <div class="drawer-section-label"><span>Evidence Summary (4-Model Audited)</span></div>
+      <div class="drawer-section-label"><span>Key Evidence</span></div>
+      ${f.musical_significance ? `<div class="significance-box"><strong>Why It Matters:</strong> ${esc(f.musical_significance)}</div>` : ''}
       <ul class="drawer-evidence">
-        ${f.evidence_bullets_html.map(([k, v]) => `<li><strong>${esc(k)}:</strong> ${v}</li>`).join('')}
+        ${(f.plain_evidence_html && f.plain_evidence_html.length ? f.plain_evidence_html : f.evidence_bullets_html).map(([k, v]) => `<li><strong>${esc(k)}:</strong> ${v}</li>`).join('')}
       </ul>
 
       <div class="verify-box">
-        <strong>Verification Status &amp; Remaining Offline Checks:</strong> ${f.verification_html}
+        <strong>What Still Needs Archival Checking:</strong> ${f.verification_html}
       </div>
 
-      <div class="drawer-section-label"><span>Symbolic PAEC &amp; Pitch-Interval Fingerprint</span></div>
-      <div class="bibtex-box" style="margin-bottom:14px;">${esc(f.paec_label)}: ${esc(f.catalog_pae)}
-RISM PAEC (${esc(f.rism_clef)} ${esc(f.rism_key_sig || 'nat')} ${esc(f.rism_time_sig)}): ${esc(f.rism_pae)}
+      <details class="tech-accordion">
+        <summary>Technical Match Data, Model Audit Logs &amp; BibTeX</summary>
+        <div class="tech-accordion-body">
+          ${(f.technical_bullets_html && f.technical_bullets_html.length) ? `
+            <div class="drawer-section-label"><span>Verbatim Model Audit Critiques</span></div>
+            <ul class="drawer-evidence drawer-evidence-tech">
+              ${f.technical_bullets_html.map(([k, v]) => `<li><strong>${esc(k)}:</strong> ${v}</li>`).join('')}
+            </ul>
+          ` : ''}
+          <div class="drawer-section-label"><span>Plaine &amp; Easie (PAE) &amp; Pitch-Interval Fingerprint</span></div>
+          <div class="bibtex-box" style="margin-bottom:14px;">${esc(f.paec_label)}: ${esc(f.catalog_pae)}
+RISM PAE (${esc(f.rism_clef)} ${esc(f.rism_key_sig || 'nat')} ${esc(f.rism_time_sig)}): ${esc(f.rism_pae)}
 Chromatic Intervals: [${esc(ivStr)}]</div>
 
-      <div class="drawer-section-label">
-        <span>Citation (BibTeX)</span>
-        <button type="button" class="copy-btn" id="drawer-copy-bib">Copy BibTeX</button>
-      </div>
-      <div class="bibtex-box" id="drawer-bibtex">${esc(f.bibtex)}</div>
+          <div class="drawer-section-label">
+            <span>Citation (BibTeX)</span>
+            <button type="button" class="copy-btn" id="drawer-copy-bib">Copy BibTeX</button>
+          </div>
+          <div class="bibtex-box" id="drawer-bibtex">${esc(f.bibtex)}</div>
+        </div>
+      </details>
     `;
 
     document.getElementById('close-drawer-btn').onclick = closeCaseDrawer;
@@ -189,12 +201,57 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
 
   window.RISM_APP = { openCaseDrawer, closeCaseDrawer };
 
-  // Global delegated click handlers for Play and Open Case Dossier
+  function clearAllCardHighlights() {
+    document.querySelectorAll('.case-visual-pane.pane-playing, .case-visual-pane.pane-playing-rism, .case-visual-pane.pane-dimmed').forEach(el => {
+      el.classList.remove('pane-playing', 'pane-playing-rism', 'pane-dimmed');
+      const chip = el.querySelector('.pane-chip');
+      if (chip && chip.dataset.idleChip) chip.textContent = chip.dataset.idleChip;
+    });
+  }
+
+  // Global delegated click handlers for sequential Catalog->RISM Play and Open Case Dossier
   document.body.addEventListener('click', e => {
     const playEl = e.target.closest('.play-btn[data-anchor]');
     if (playEl && window.RISM_AUDIO) {
       const f = FINDING_BY_ANCHOR.get(playEl.dataset.anchor);
-      if (f) window.RISM_AUDIO.playNotes(f.notes, playEl, { bpm: f.bpm });
+      if (!f) return;
+      const card = playEl.closest('.case-card');
+      const catPane = card ? card.querySelector('.case-visual-pane[data-pane="catalog"]') : null;
+      const rismPane = card ? card.querySelector('.case-visual-pane[data-pane="rism"]') : null;
+      const setPaneState = (activePane, otherPane, cls, activeText) => {
+        clearAllCardHighlights();
+        if (activePane) {
+          const chip = activePane.querySelector('.pane-chip');
+          if (chip && !chip.dataset.idleChip) chip.dataset.idleChip = chip.textContent;
+          activePane.classList.add(cls);
+          if (chip && activeText) chip.textContent = activeText;
+        }
+        if (otherPane) otherPane.classList.add('pane-dimmed');
+      };
+
+      if (!card) {
+        window.RISM_AUDIO.playSequence([{
+          notes: f.notes,
+          bpm: f.bpm,
+          onStart: () => setPaneState(rismPane, catPane, 'pane-playing-rism', '▶ Playing RISM'),
+          onEnd: () => clearAllCardHighlights()
+        }], playEl, { bpm: f.bpm, onCleanup: clearAllCardHighlights });
+      } else {
+        window.RISM_AUDIO.playSequence([
+          {
+            notes: f.catalog_notes || f.notes,
+            bpm: f.bpm,
+            onStart: () => setPaneState(catPane, rismPane, 'pane-playing', '▶ Playing Catalog'),
+            onEnd: () => clearAllCardHighlights()
+          },
+          {
+            notes: f.notes,
+            bpm: f.bpm,
+            onStart: () => setPaneState(rismPane, catPane, 'pane-playing-rism', '▶ Playing RISM'),
+            onEnd: () => clearAllCardHighlights()
+          }
+        ], playEl, { bpm: f.bpm, onCleanup: clearAllCardHighlights });
+      }
       return;
     }
     const openEl = e.target.closest('[data-open-anchor]');
@@ -252,7 +309,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
         <div class="demo-panel">
           <div>
             <div class="demo-step-label">
-              <span class="demo-step-num">01 &middot; Archival Excerpt</span>
+              <span class="demo-step-num">01 &middot; Archival Catalog Excerpt</span>
               <span>${esc(f.catalog_citation)}</span>
             </div>
             <div class="scan-frame">
@@ -268,8 +325,8 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
         <div class="demo-panel">
           <div>
             <div class="demo-step-label">
-              <span class="demo-step-num">02 &middot; Symbolic DNA</span>
-              <span>pae.py + Verovio</span>
+              <span class="demo-step-num">02 &middot; Shared Melodic Bridge</span>
+              <span>PAE + Intervals</span>
             </div>
             <div class="dna-box">
               <div class="dna-pae">${esc(f.rism_pae)}</div>
@@ -279,37 +336,30 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
                 <span class="dna-chip">Clef ${esc(f.rism_clef)}</span>
                 <span class="dna-chip">${esc(f.key_label)}</span>
                 <span class="dna-chip">${esc(f.rism_time_sig)}</span>
-                <span class="dna-chip">${f.note_count} notes</span>
+                <span class="dna-chip">${f.bpm} BPM</span>
               </div>
             </div>
           </div>
-          <div class="demo-actions-row">
-            <button type="button" class="play-btn" id="demo-play-btn">&#9654; Play 2-Bar Incipit</button>
-            <span class="mono-meta">${f.bpm} BPM &middot; Rest-aware IOI</span>
-          </div>
+          <p class="demo-caption">Interval sequences match the <strong>Catalog Extract</strong> (left) to the <strong>RISM Manuscript</strong> (right)&mdash;even when transposed to another key or clef.</p>
         </div>
 
         <div class="demo-panel">
           <div>
             <div class="demo-step-label">
-              <span class="demo-step-num">03 &middot; RISM Witness</span>
+              <span class="demo-step-num">03 &middot; Surviving RISM Witness</span>
               ${toggleBtn}
             </div>
             <div class="scan-frame ${useFac ? '' : 'scan-frame-white'}">
               <img src="${esc(rightImg)}" alt="${esc(rightAlt)}" />
             </div>
           </div>
+          <p class="demo-caption">${rightCap}</p>
           <div class="demo-actions-row">
-            <p class="demo-caption" style="flex:1;">${rightCap}</p>
-            <button type="button" class="case-link" data-open-anchor="${esc(f.anchor)}">Dossier &rarr;</button>
+            <button type="button" class="case-link" data-open-anchor="${esc(f.anchor)}">Open Full Case Dossier &rarr;</button>
           </div>
         </div>
       `;
 
-      const pbtn = document.getElementById('demo-play-btn');
-      if (pbtn && window.RISM_AUDIO) {
-        pbtn.onclick = () => window.RISM_AUDIO.playNotes(f.notes, pbtn, { bpm: f.bpm });
-      }
       const fbtn = document.getElementById('demo-fac-toggle');
       if (fbtn) {
         fbtn.onclick = () => {
@@ -338,14 +388,20 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
       featEl.innerHTML = featured.map(renderCaseCardHtml).join('');
     }
 
-    // 3. Catalog & Pipeline Corpus Shelves
+    // 3. Catalog & Scholarly Database Shelves (each with archival scan snippet or Verovio preview)
     const catShelf = document.getElementById('catalog-shelf');
     if (catShelf) {
       catShelf.innerHTML = (data.catalogs || []).map(c => `
         <article class="shelf-card shelf-card-published">
+          ${c.preview_img ? `
+            <div class="shelf-preview ${c.preview_is_scan ? 'shelf-preview-scan' : 'shelf-preview-svg'}">
+              <img src="${esc(c.preview_img)}" alt="${esc(c.preview_caption || c.name)}" loading="lazy" />
+              <span class="shelf-preview-cap">${esc(c.preview_caption || '')}</span>
+            </div>
+          ` : ''}
           <div class="shelf-top">
             <span class="shelf-era">${esc(c.era)} &middot; ${esc(c.place)}</span>
-            <span class="badge badge-verdigris">Published</span>
+            <span class="badge badge-verdigris">Open Dataset</span>
           </div>
           <h3 class="shelf-name">${esc(c.name)}</h3>
           <div class="shelf-stat">${c.records.toLocaleString()} incipits <span>&middot; ${c.volumes} ${c.volumes === 1 ? 'vol' : 'vols'} &middot; ${c.composers.toLocaleString()} composers</span></div>
@@ -363,6 +419,12 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
     if (corpShelf) {
       corpShelf.innerHTML = (data.pipeline_corpora || []).map(c => `
         <article class="shelf-card shelf-card-pipeline">
+          ${c.preview_img ? `
+            <div class="shelf-preview shelf-preview-svg">
+              <img src="${esc(c.preview_img)}" alt="${esc(c.preview_caption || c.name)}" loading="lazy" />
+              <span class="shelf-preview-cap">${esc(c.preview_caption || '')}</span>
+            </div>
+          ` : ''}
           <div class="shelf-top">
             <span class="shelf-era">${esc(c.era)}</span>
             <span class="badge ${esc(c.status_class || 'badge-pipeline')}">${esc(c.status)}</span>
@@ -380,11 +442,11 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
     return `
       <article class="case-card" id="card-${esc(f.anchor)}" data-anchor="${esc(f.anchor)}">
         <div class="case-visual">
-          <div class="case-visual-pane pane-parchment">
+          <div class="case-visual-pane pane-parchment" data-pane="catalog">
             <span class="pane-chip">${esc(f.source_label)}</span>
             <img src="${esc(f.excerpt_img)}" alt="${esc(f.excerpt_title)} for ${esc(f.composer_short)}" loading="lazy" />
           </div>
-          <div class="case-visual-pane">
+          <div class="case-visual-pane" data-pane="rism">
             <span class="pane-chip">${esc(f.rism_shelfmark.split(' ')[0])} RISM</span>
             <img src="${esc(f.rism_img)}" alt="RISM incipit for ${esc(f.rism_shelfmark)}" loading="lazy" />
           </div>
@@ -412,6 +474,9 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
 
   // ==================== DISCOVERIES PAGE RENDERER ====================
   function initDiscoveriesPage(data) {
+    if (typeof window.initRismConstellation === 'function') {
+      window.initRismConstellation(data);
+    }
     const FINDINGS = data.findings || [];
     let activeTier = 'all';
     let activeWave = 'all';
@@ -436,8 +501,7 @@ Chromatic Intervals: [${esc(ivStr)}]</div>
       const rows = FINDINGS.filter(f => {
         if (activeTier !== 'all' && f.tier !== activeTier) return false;
         if (activeWave === 'highlights' && !f.is_flagship) return false;
-        if (activeWave === 'part1' && f.batch !== 'part1') return false;
-        if (activeWave === 'unanimous_high' && f.consensus !== 'unanimous_high') return false;
+        if (activeWave === 'unanimous_high' && f.consensus !== 'unanimous_high' && f.consensus !== 'part1_flagship') return false;
         if (activeWave === 'confirmed' && f.consensus !== 'confirmed') return false;
         if (activeSource !== 'all' && f.source_catalog !== activeSource) return false;
         if (q) {
