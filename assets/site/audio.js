@@ -20,6 +20,91 @@ window.RISM_AUDIO = (() => {
   let activeNodes = [];
   let stopTimers = [];
   let activeCleanup = null;
+  let silentAudioEl = null;
+  let silentPauseTimer = null;
+
+  function createSilentWavUrl() {
+    // Minimal valid 0.5s 8kHz 8-bit mono silent PCM WAV (switches iOS audio session to Playback)
+    const numSamples = 4000;
+    const buf = new ArrayBuffer(44 + numSamples);
+    const v = new DataView(buf);
+    const writeStr = (off, s) => { for (let i = 0; i < s.length; i += 1) v.setUint8(off + i, s.charCodeAt(i)); };
+    writeStr(0, 'RIFF');
+    v.setUint32(4, 36 + numSamples, true);
+    writeStr(8, 'WAVE');
+    writeStr(12, 'fmt ');
+    v.setUint32(16, 16, true);
+    v.setUint16(20, 1, true);     // PCM
+    v.setUint16(22, 1, true);     // mono
+    v.setUint32(24, 8000, true);  // sample rate
+    v.setUint32(28, 8000, true);  // byte rate
+    v.setUint16(32, 1, true);     // block align
+    v.setUint16(34, 8, true);     // bits per sample
+    writeStr(36, 'data');
+    v.setUint32(40, numSamples, true);
+    for (let i = 0; i < numSamples; i += 1) v.setUint8(44 + i, 128); // 8-bit unsigned silence = 128
+    return URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+  }
+
+  function unlockMobileAudioSync() {
+    // 1. Modern Safari/iOS 16.4+ Audio Session API: bypass hardware Ring/Silent mute switch
+    try {
+      if (typeof navigator !== 'undefined' && navigator.audioSession && navigator.audioSession.type !== 'playback') {
+        navigator.audioSession.type = 'playback';
+      }
+    } catch (_) {}
+
+    // 2. Universal iOS WebKit fallback: play a tiny silent HTML5 <audio> element synchronously inside the tap
+    try {
+      if (silentPauseTimer) {
+        clearTimeout(silentPauseTimer);
+        silentPauseTimer = null;
+      }
+      if (!silentAudioEl) {
+        silentAudioEl = document.createElement('audio');
+        silentAudioEl.setAttribute('playsinline', '');
+        silentAudioEl.setAttribute('webkit-playsinline', '');
+        silentAudioEl.setAttribute('x-webkit-airplay', 'deny');
+        silentAudioEl.preload = 'auto';
+        silentAudioEl.loop = true;
+        silentAudioEl.volume = 0.01;
+        silentAudioEl.src = createSilentWavUrl();
+      }
+      if (silentAudioEl.paused) {
+        const p = silentAudioEl.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+    } catch (_) {}
+
+    // 3. Synchronously create/resume AudioContext + fire 1-sample silent buffer inside user gesture
+    const AudioCtor = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtor) return;
+    if (!audioCtx || audioCtx.state === 'closed') {
+      audioCtx = new AudioCtor();
+    }
+    try {
+      if (audioCtx.state !== 'running') {
+        const r = audioCtx.resume();
+        if (r && typeof r.catch === 'function') r.catch(() => {});
+      }
+      const b = audioCtx.createBuffer(1, 1, audioCtx.sampleRate || 22050);
+      const src = audioCtx.createBufferSource();
+      src.buffer = b;
+      src.connect(audioCtx.destination);
+      src.start(0);
+    } catch (_) {}
+  }
+
+  function scheduleSilentPause() {
+    if (silentPauseTimer) clearTimeout(silentPauseTimer);
+    // Keep session alive briefly so Play All transitions seamlessly on iOS, then release cleanly
+    silentPauseTimer = setTimeout(() => {
+      silentPauseTimer = null;
+      if (silentAudioEl && !silentAudioEl.paused && !isPlaying()) {
+        try { silentAudioEl.pause(); } catch (_) {}
+      }
+    }, 1500);
+  }
 
   function stopAudio(completedNaturally = false) {
     stopTimers.forEach(id => clearTimeout(id));
@@ -38,6 +123,7 @@ window.RISM_AUDIO = (() => {
       btn.classList.remove('playing');
       btn.innerHTML = btn.dataset.idleLabel || '&#9654; Play';
     });
+    scheduleSilentPause();
   }
 
   function scheduleNotes(notes, startAt, bpm) {
@@ -111,16 +197,40 @@ window.RISM_AUDIO = (() => {
     return Math.max(0.2, t - startAt);
   }
 
+  // Early-prime iOS Audio Session on first touch/click anywhere on the page
+  try {
+    const primeSession = () => {
+      try {
+        if (typeof navigator !== 'undefined' && navigator.audioSession && navigator.audioSession.type !== 'playback') {
+          navigator.audioSession.type = 'playback';
+        }
+      } catch (_) {}
+    };
+    window.addEventListener('touchstart', primeSession, { once: true, passive: true });
+    window.addEventListener('pointerdown', primeSession, { once: true, passive: true });
+  } catch (_) {}
+
   function ensureAudioReady(cb) {
-    const AudioCtor = window.AudioContext || window.webkitAudioContext;
-    if (!AudioCtor) return;
-    if (!audioCtx) audioCtx = new AudioCtor();
-    if (audioCtx.state === 'suspended') {
-      const p = audioCtx.resume();
-      if (p && typeof p.then === 'function') {
-        p.then(() => cb()).catch(() => cb());
-        return;
-      }
+    unlockMobileAudioSync();
+    if (!audioCtx) return;
+    if (audioCtx.state !== 'running') {
+      let called = false;
+      const fire = () => {
+        if (called) return;
+        called = true;
+        cb();
+      };
+      try {
+        const p = audioCtx.resume();
+        if (p && typeof p.then === 'function') {
+          p.then(fire).catch(fire);
+          // Safety fallback in case an in-app mobile WebView delays resolving resume()
+          setTimeout(fire, 180);
+          return;
+        }
+      } catch (_) {}
+      fire();
+      return;
     }
     cb();
   }
